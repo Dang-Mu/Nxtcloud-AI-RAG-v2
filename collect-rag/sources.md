@@ -1,5 +1,16 @@
 # 출처 목록
 
+## 2026-11-28 일일 누적 추가 출처 (3건, 루프 #164)
+
+### 글로벌 — 프로덕션아키텍처·리랭킹·이기종리랭커조합·Cache-Pointwise·Cache-Shapley·NoLiMa·속도향상 (arXiv:2611.33844, 2026-11-25)
+- [arXiv:2611.33844 — When Rerankers Work Together: Better and Faster Reranking without Joint Training](https://arxiv.org/abs/2611.33844) — 2026-11-25 제출 · cs.CL · [architecture][reranking][multi-stage-rag][coarse-scorer][cache-pointwise][cache-shapley][joint-training-free][nolima][gemma][crossencoder][provence][colbertv2][reciprocal-rank-fusion][online-pruning][accuracy][speedup][yanqiao-chen][dongsheng-hou][yuhan-rui] · Yanqiao Chen, Dongsheng Hou, Yuhan Rui. 멀티스테이지 RAG 파이프라인에서 공동 학습 없이 이기종 리랭커를 조합하는 방법론. 경량 조잡 채점기 Cache-Pointwise·Cache-Shapley를 도입해 NoLiMa 32K + Gemma에서 답변 정확도 +4.02~+9.43 포인트, 속도 1.57–1.88배 향상. "리랭커 품질 ≠ 파이프라인 가치" 역설 정량화. (snippet-verified: arxiv.org/abs/2611.33844 + arxiv.org/html/2611.33844 + bytez.com/docs/arxiv/2611.33844/paper + aiwiki.equalexperts.ai 4개 이상 독립 출처; 직접 URL 접근 불가)
+
+### 한국 — 의료·병원·폐쇄망LLM·RAG에이전트·용인세브란스·Y-Aid·AX-DX어워드 (2026-09-01 오픈, 2026-11 수상)
+- [라포르시안 — 연세대 용인세브란스병원, AI 에이전트 플랫폼 'Y-Aid' 오픈](https://www.rapportian.com/news/articleView.html?idxno=239893) · [뉴데일리 경기](https://gg.newdaily.co.kr/site/data/html/2026/09/01/2026090100203.html) · [메디팜헬스뉴스](https://www.medipharmhealth.co.kr/news/article.html?no=119205) · [용인일보](https://www.yonginilbo.com/news/article.html?no=110562) · [메디파나뉴스](https://www.medipana.com/news/articleView.html?idxno=421087) · [메디칼업저버](https://www.monews.co.kr/news/articleView.html?idxno=415152) — 2026-09-01 오픈·2026-11-04/05 수상 보도 · [korean][medical][hospital][closed-network][private-llm][rag][ai-agent][yongin-severance][y-aid][ai-native-hospital][pubmed][institutional-evaluation][it-failure-response][digital-medical-industry-center][ax-dx-award][world-grand-prix][5-consecutive-years][ontology-agentic] · 연세대 용인세브란스병원 디지털의료산업센터. 폐쇄망 프라이빗 LLM + RAG 기반 의료 AI 에이전트 플랫폼 'Y-Aid' 구축·운영. 1차 3종(의료기관평가·전산장애 대응·의학 문헌 검색) → 2026년 11월 7개 분야로 확대. 2026 AX·DX 서비스어워드 종합병원 부문 월드 그랑프리 5년 연속 수상. (snippet-verified: rapportian.com + gg.newdaily.co.kr + medipharmhealth.co.kr + yonginilbo.com + medipana.com + monews.co.kr 6개 이상 독립 출처; 직접 URL 접근 불가)
+
+### 글로벌 — 산업별사례·의료·적응형검색역설·신뢰도보정실패·AUROC·전문가QA·BIBM2027 (arXiv:2611.33210, 2026-11-23)
+- [arXiv:2611.33210 — Confidence-Based Adaptive Retrieval Fails Where It Matters Most: A Paradox in Biomedical Question Answering](https://arxiv.org/abs/2611.33210) — 2026-11-23 제출 · BIBM2027 Workshop 채택 · [medical][adaptive-retrieval][confidence-calibration][auroc][specialist-questions][always-retrieve][paradox][biomedical-qa][uncertainty][five-signals][patient-safety][chengying-she][siyu-deng][haiyan-ge][lizhuang-liu] · Chengying She, Siyu Deng, Haiyan Ge, Lizhuang Liu. 신뢰도 기반 적응형 RAG가 의료 도메인에서 "가장 도움이 필요한 전문가 수준 질문에서 AUROC 0.506(무작위)"으로 실패함을 실증. 항상-검색(always-retrieve)이 더 안전. (snippet-verified: arxiv.org/abs/2611.33210 + arxiv.org/html/2611.33210 + arxiv.org/pdf/2611.33210 3개 이상 독립 출처; 직접 URL 접근 불가)
+
 ## 2026-11-27 일일 누적 추가 출처 (1건, 루프 #163)
 
 ### 글로벌 — 산업별사례·제조·생산라인·하이브리드그래프RAG·서브그래프유사성·유지보수·보쉬·IEEE-ICKG-2026 (arXiv:2611.30588, 2026-11-23)

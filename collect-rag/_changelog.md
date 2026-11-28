@@ -1,5 +1,26 @@
 # 업데이트 로그
 
+## 2026-11-28 (일일 루프 #164)
+- **신규 사례 3건** (WebFetch 직접 접근 불가 — arxiv.org ENOTFOUND, snippet-verified 전건; 한국 사례: 1건 달성)
+
+| ID | 제목 | 도메인 | 파일 |
+|----|------|--------|------|
+| GL-2026-11-28-01 | arXiv:2611.33844 — "When Rerankers Work Together": Cache-Pointwise·Cache-Shapley 조잡 채점기 조합으로 멀티스테이지 RAG 리랭킹 +4.02~+9.43 포인트, 1.57–1.88× 속도향상; Yanqiao Chen·Dongsheng Hou·Yuhan Rui; cs.CL; 2026-11-25 | 프로덕션아키텍처·리랭킹·이기종리랭커조합·속도향상 | 02-프로덕션-아키텍처.md |
+| KR-2026-11-28-01 | 용인세브란스병원 Y-Aid — 폐쇄망 프라이빗 LLM + RAG 기반 AI 에이전트 플랫폼; 의료기관평가·전산장애·의학문헌 검색 3종 → 7개 확장; 2026 AX·DX 어워드 월드 그랑프리 5년 연속; 2026-09-01 오픈 | 의료·병원·에이전트·폐쇄망·한국 | 04-산업별-사례.md (의료→한국) |
+| GL-2026-11-28-02 | arXiv:2611.33210 — 신뢰도 기반 적응형 RAG의 역설: 전문가 수준 의료 QA에서 신뢰도 AUROC 0.506(무작위), "항상 검색"이 더 안전; Chengying She·Siyu Deng·Haiyan Ge·Lizhuang Liu; BIBM2027 Workshop; 2026-11-23 | 산업별사례·의료·적응형검색역설·신뢰도보정실패 | 04-산업별-사례.md (의료→글로벌 연구 말미) |
+
+- **검증 결과**: 3건 5점 자가검증 전원 통과; snippet-verified 전건
+  1. **GL-2026-11-28-01 (arXiv:2611.33844, 2026-11-25)**: "When Rerankers Work Together: Better and Faster Reranking without Joint Training" — Yanqiao Chen, Dongsheng Hou, Yuhan Rui (cs.CL). 멀티스테이지 RAG 파이프라인에서 공동 학습 없이 이기종 리랭커 조합. Cache-Pointwise·Cache-Shapley 경량 조잡 채점기를 CrossEncoder/Provence 앞단에 배치. NoLiMa 32K + Gemma에서 +4.02~+9.43 포인트, 1.57–1.88× 속도 향상. snippet-verified: arxiv.org/abs/2611.33844 + arxiv.org/html/2611.33844 + bytez.com/docs/arxiv/2611.33844/paper + aiwiki.equalexperts.ai 4개 이상 독립 출처; 직접 URL 접근 불가. sources.md 중복 없음(2611.33844 미수록 확인). → `02-프로덕션-아키텍처.md` GL-2026-11-26-01 뒤에 추가.
+  2. **KR-2026-11-28-01 (2026-09-01 오픈, 2026-11-04/05 수상 보도)**: 연세대 용인세브란스병원 디지털의료산업센터. 폐쇄망 프라이빗 LLM + RAG 기반 AI 에이전트 플랫폼 'Y-Aid'. 의료기관평가·전산장애 대응·의학 문헌 검색 에이전트 3종으로 2026-09-01 오픈 → 2026년 11월 기준 7개 분야. 2026 AX·DX 서비스어워드 종합병원 부문 월드 그랑프리 5년 연속 수상. snippet-verified: rapportian.com + gg.newdaily.co.kr + medipharmhealth.co.kr + yonginilbo.com + medipana.com + monews.co.kr 6개 이상 독립 출처; 직접 URL 접근 불가. sources.md 중복 없음(용인세브란스·Y-Aid 미수록 확인). → `04-산업별-사례.md` ARMED 뒤(LG CNS 앞)에 추가.
+  3. **GL-2026-11-28-02 (arXiv:2611.33210, 2026-11-23)**: "Confidence-Based Adaptive Retrieval Fails Where It Matters Most: A Paradox in Biomedical Question Answering" — Chengying She, Siyu Deng, Haiyan Ge, Lizhuang Liu. BIBM2027 Workshop 채택. 신뢰도 기반 적응형 RAG가 전문가 수준 의료 QA에서 AUROC 0.506(무작위 수준)으로 실패. 5가지 불확실성 측정 지표 모두 동일 패턴. "항상 검색"이 더 안전한 의료 RAG 전략. snippet-verified: arxiv.org/abs/2611.33210 + arxiv.org/html/2611.33210 + arxiv.org/pdf/2611.33210 3개 이상 독립 출처; 직접 URL 접근 불가. sources.md 중복 없음(2611.33210 미수록 확인). → `04-산업별-사례.md` GL-2026-11-19-02 뒤(실패·논란 사례 앞)에 추가.
+
+- `sources.md`에 3개 출처 추가 (## 2026-11-28 섹션 신설, 파일 최상단)
+- `02-프로덕션-아키텍처.md` GL-2026-11-28-01(멀티스테이지 리랭커 조합) 신규 항목 추가
+- `04-산업별-사례.md` KR-2026-11-28-01(용인세브란스 Y-Aid) 신규 항목 추가
+- `04-산업별-사례.md` GL-2026-11-28-02(신뢰도 기반 적응형 검색의 의료 역설) 신규 항목 추가
+- **한국 사례**: 1건 (**목표 달성**)
+- **글로벌 사례**: 2건
+
 ## 2026-11-27 (일일 루프 #163)
 - **신규 사례 1건** (WebFetch 직접 접근 불가 — arxiv.org ENOTFOUND, snippet-verified 전건; 한국 사례: 0건 — 2026-11-20 ~ 11-27 범위 내 한국 RAG 사례 미발굴 [목표 미달])
 
