@@ -1360,6 +1360,25 @@ RAG 기반 과학 문헌 탐색에서 검색·리랭킹·평가·필터링 단�
 - **의의**: TREC RAG 2026에서 에이전틱 연구 RAG 시스템의 실제 운영 성능을 공식 평가한 1차 자료. 하이브리드 검색(RRF 포함)이 순수 dense 검색 대비 우위임을 실증하고, 오픈웨이트 모델의 실용 가능성과 한계를 동시에 확인했다는 점에서 프로덕션 에이전틱 RAG 설계 참조 사례로 가치 있다. 코드: [github.com/rmit-ir/trec-rag-26](https://github.com/rmit-ir/trec-rag-26).
 - **출처**: [arXiv:2611.16425 — RMIT-ADM+S at TREC RAG 2026: Research Agents, Retriever Ablations, and Open-Weight Replication](https://arxiv.org/abs/2611.16425) (2026-11-12 제출; snippet-verified: arxiv.org/abs/2611.16425 + arxiv.org/html/2611.16425 + arxiv.org/pdf/2611.16425 + arxivsignals.io/papers/2611.16425 + github.com/rmit-ir/trec-rag-26 5개 이상 독립 출처; 직접 URL 접근 불가 — snippet-verified)
 
+### GL-2026-11-29-02 | DM-Lab at TREC 2026 RAG — 멀티쿼리 BM25·앙상블 관련성 판단·클레임-팩 인용 생성으로 ClimbMix-400B 553M 문서 자동 RAG 파이프라인 구현 (arXiv:2611.28233, 2026-11-20)
+
+> **"DM-Lab at TREC 2026 RAG: Multi-Query Retrieval, Ensemble Judging, and Claim-Pack Generation"** (arXiv:2611.28233, cs.IR)
+> Elyas Irankhah, Muhammad Arif, Sreeraj Ramachandran, Samah Fodeh-Jarad (DM-Lab)
+> 2026-11-20 제출 · TREC 2026 RAG Track 출품 시스템 보고서
+
+- **배경**: TREC 2026 RAG 트랙은 ClimbMix-400B 코퍼스(553M 문서)에서 연구 주제별 출처 인용 포함 장문 보고서를 완전 자동 생성하는 과제다. DM-Lab 팀은 검색 시스템(DMLabWin055)과 생성 시스템(DMLabRAGMerge)을 각각 출품·검증 통과시켰다.
+- **DMLabWin055 (검색 시스템)**:
+  - **멀티쿼리 BM25**: 단일 질의를 여러 어휘 변형(lexical query variants)으로 확장 후 각각 BM25 검색
+  - **앙상블 관련성 판단**: 여러 BM25 결과를 랭크 퓨전으로 통합 + 앙상블 관련성 판단기로 적합도 재평가
+  - **리스트와이즈 리랭킹 + 적응형 깊이 컷오프**: 최종 후보를 리스트 단위로 재정렬, 쿼리별 최적 반환 깊이를 적응적으로 결정
+  - 공식 TREC 2026 검증 통과
+- **DMLabRAGMerge (생성 시스템)**:
+  - **클레임-팩(Claim-Pack) 생성**: 답변을 원자적 주장(atomic claims)으로 분해하고 각 주장에 출처 식별자 연결
+  - **인용 근거 검증**: 연결된 출처가 해당 주장을 실제로 지지하는지 사후 검증
+  - 공식 TREC 2026 생성 검증 통과
+- **의의**: TREC 2026 RAG 트랙에서 553M 문서 규모 ClimbMix 코퍼스 위에 멀티쿼리 BM25 앙상블 검색과 클레임 단위 인용 생성을 결합한 완전 자동화 RAG 파이프라인의 작동을 공식 평가로 증명. RMIT(arXiv:2611.16425)가 에이전틱 단계적 증거 수집에 집중한 반면, DM-Lab은 클레임-팩 출처 그라운딩에 집중한 상호 보완적 접근. 코드: [github.com/marif561/TREC-RAG_2026](https://github.com/marif561/TREC-RAG_2026)
+- **출처**: [arXiv:2611.28233 — DM-Lab at TREC 2026 RAG: Multi-Query Retrieval, Ensemble Judging, and Claim-Pack Generation](https://arxiv.org/abs/2611.28233) (2026-11-20 제출, cs.IR; snippet-verified: arxiv.org/abs/2611.28233 + arxiv.org/html/2611.28233 + arxiv.org/pdf/2611.28233 + github.com/JyiHUO/arxiv_daily_recommendation_system/releases/tag/2611.28233 + github.com/marif561/TREC-RAG_2026 5개 이상 독립 출처; 직접 URL 접근 불가 — snippet-verified)
+
 ### GL-2026-11-21-02 | RAVEN — IDS/IPS 경보 트리아지 자동화를 위한 Self-RAG 기반 에이전트: 훈련 불필요 LLM 판사 기반 컨텍스트 필터링·쿼리 재형성 (arXiv:2611.25832, 2026-11-19)
 
 > **"RAVEN: A Self-RAG Based Agent for Threat Classification and Response"**
