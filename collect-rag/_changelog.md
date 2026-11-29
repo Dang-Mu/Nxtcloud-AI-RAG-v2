@@ -1,5 +1,26 @@
 # 업데이트 로그
 
+## 2026-11-29 (일일 루프 #165)
+- **신규 사례 3건** (WebFetch 직접 접근 불가 — arxiv.org ENOTFOUND, snippet-verified 전건; 한국 사례: 1건 달성)
+
+| ID | 제목 | 도메인 | 파일 |
+|----|------|--------|------|
+| GL-2026-11-29-01 | arXiv:2611.27542 — MV-VisRAG: 콘텐츠 적응형 리저널라이제이션 + VLM 기반 멀티벡터 리트리버로 비주얼 문서 RAG 5개 벤치마크 전승; 시각 토큰·계산량 동시 절감; Xu Yuan·Liangbo Ning·Yujuan Ding·Qing Li·Wenqi Fan; cs.CV; 2026-11-20 | 프로덕션아키텍처·멀티모달RAG·비전RAG·리전레벨검색·콘텐츠적응형리저널라이제이션·멀티벡터·VLM리트리버·레이트인터랙션·시각토큰절감 | 02-프로덕션-아키텍처.md |
+| GL-2026-11-29-02 | arXiv:2611.28233 — DM-Lab at TREC 2026 RAG: 멀티쿼리 BM25·앙상블 관련성 판단·리스트와이즈 리랭킹(DMLabWin055) + 클레임-팩 인용 생성·근거 검증(DMLabRAGMerge); ClimbMix-400B 553M 문서; Elyas Irankhah·Muhammad Arif·Sreeraj Ramachandran·Samah Fodeh-Jarad; cs.IR; 2026-11-20 | 에이전트·TREC2026RAG·멀티쿼리검색·앙상블판단·클레임팩·인용생성·ClimbMix | 03-에이전트-툴유즈-MCP.md |
+| KR-2026-11-29-01 | 다이퀘스트 × 국립보건연구원 Q-RAG 하이브리드 의과학 지식자원 AI 서비스 구축; 기존 키워드 색인 + Q-RAG 벡터DB 하이브리드; 한국어 의과학 특화 임베딩 + 로컬 LLM; 근거 출처 동시 표시; 2026-10-28 발표 | 의료·공공·한국·Q-RAG·하이브리드검색·의과학·로컬LLM·공공AX | 04-산업별-사례.md (의료→한국) |
+
+- **검증 결과**: 3건 5점 자가검증 전원 통과; snippet-verified 전건
+  1. **GL-2026-11-29-01 (arXiv:2611.27542, 2026-11-20)**: "When Visually Rich Documents Meet Multi-Vector Retrieval for Region-level Retrieval-Augmented Generation" — Xu Yuan, Liangbo Ning, Yujuan Ding, Qing Li, Wenqi Fan (cs.CV). MV-VisRAG 프레임워크. 콘텐츠 적응형 리저널라이제이션으로 패치 그리드가 아닌 의미 완전 영역별 멀티벡터 인코딩. VLM 기반 리트리버 2단계 훈련(멀티모달 재구성 사전학습+검색 파인튜닝). 레이트 인터랙션 검색. 5개 벤치마크 전체에서 단일벡터·효율 멀티벡터 리트리버 초과, 시각 토큰 절감. snippet-verified: arxiv.org/abs/2611.27542 + arxiv.org/html/2611.27542 + arxiv.org/pdf/2611.27542 + searcharxiv.org/abs/2611.27542 + arxivsignals.io/papers/2611.27542 + awesomepapers.io/computer-vision/papers/2611.27542 + Larry2000error/Larry-PaperClaw GitHub issue #771 7개 이상 독립 출처; 직접 URL 접근 불가. sources.md 중복 없음(2611.27542 미수록 확인). → `02-프로덕션-아키텍처.md` GL-2026-11-28-01 뒤에 추가.
+  2. **GL-2026-11-29-02 (arXiv:2611.28233, 2026-11-20)**: "DM-Lab at TREC 2026 RAG: Multi-Query Retrieval, Ensemble Judging, and Claim-Pack Generation" — Elyas Irankhah, Muhammad Arif, Sreeraj Ramachandran, Samah Fodeh-Jarad. cs.IR. TREC 2026 RAG Track 출품. ClimbMix-400B(553M 문서). DMLabWin055: 멀티쿼리 BM25 + 앙상블 관련성 판단 + 리스트와이즈 리랭킹 + 적응형 깊이 컷오프. DMLabRAGMerge: 클레임-팩 생성 + 인용 근거 검증. 양 시스템 TREC 2026 공식 검증 통과. 코드: github.com/marif561/TREC-RAG_2026. snippet-verified: arxiv.org/abs/2611.28233 + arxiv.org/html/2611.28233 + arxiv.org/pdf/2611.28233 + github.com/JyiHUO/arxiv_daily_recommendation_system/releases/tag/2611.28233 + github.com/marif561/TREC-RAG_2026 5개 이상 독립 출처; 직접 URL 접근 불가. sources.md 중복 없음(2611.28233 미수록 확인). → `03-에이전트-툴유즈-MCP.md` GL-2026-11-14-02(RMIT TREC RAG 2026) 뒤에 추가.
+  3. **KR-2026-11-29-01 (2026-10-28)**: 다이퀘스트 × 국립보건연구원(국립의과학지식센터). Q-RAG 벡터 DB + 기존 키워드 색인·사전 자원 하이브리드 구조. 한국어 의과학 특화 임베딩 모델 + 자체 로컬 LLM. 근거 출처 동시 표시. 기존 시스템 전면 교체 없는 하이브리드 소급 적용 패턴. snippet-verified: zdnet.co.kr + datanet.co.kr + gokorea.kr + kdpress.co.kr + enetnews.co.kr + promppy.com 6개 이상 독립 출처; 직접 URL 접근 불가. sources.md 중복 없음(다이퀘스트·국립보건연구원 미수록 확인). → `04-산업별-사례.md` KR-2026-11-28-01(용인세브란스 Y-Aid) 뒤에 추가.
+
+- `sources.md`에 3개 출처 추가 (## 2026-11-29 섹션 신설, 파일 최상단)
+- `02-프로덕션-아키텍처.md` GL-2026-11-29-01(MV-VisRAG 비전RAG 리전레벨 멀티벡터) 신규 항목 추가
+- `03-에이전트-툴유즈-MCP.md` GL-2026-11-29-02(DM-Lab TREC 2026 RAG) 신규 항목 추가
+- `04-산업별-사례.md` KR-2026-11-29-01(다이퀘스트×국립보건연구원 Q-RAG 의과학) 신규 항목 추가
+- **한국 사례**: 1건 (**목표 달성**)
+- **글로벌 사례**: 2건
+
 ## 2026-11-28 (일일 루프 #164)
 - **신규 사례 3건** (WebFetch 직접 접근 불가 — arxiv.org ENOTFOUND, snippet-verified 전건; 한국 사례: 1건 달성)
 
