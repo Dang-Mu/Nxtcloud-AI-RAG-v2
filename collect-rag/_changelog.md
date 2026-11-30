@@ -1,5 +1,26 @@
 # 업데이트 로그
 
+## 2026-11-30 (일일 루프 #166)
+- **신규 사례 3건** (WebFetch 직접 접근 불가 — arxiv.org ENOTFOUND, snippet-verified 전건; 한국 사례: 1건 달성)
+
+| ID | 제목 | 도메인 | 파일 |
+|----|------|--------|------|
+| GL-2026-11-30-01 | arXiv:2611.36773 — ShieldRAG: 복합 코퍼스 오염 공격 대응 강건한 RAG 방어 프레임워크; 인퍼런스-타임 후보 답변 생성·후보 특정 검증 쿼리·증거 필터링 삼중 방어; cs.CR·cs.AI; 2026-11-27 | 프로덕션아키텍처·RAG보안·코퍼스오염방어·인퍼런스타임방어·증거검증 | 02-프로덕션-아키텍처.md |
+| GL-2026-11-30-02 | arXiv:2611.36349 — KVFocus: 섭동-이론적 토큰-위험 점수 기반 선택적 KV 캐시 재사용; 상위 r% 토큰만 재계산해 품질-TTFT 트레이드오프 개선; Mistral 7B·Qwen2.5 7B·Qwen3 8B × 4개 멀티홉 QA 벤치마크; NeurIPS 2026 Poster #149014; 2026-11-26 | 프로덕션아키텍처·RAG서빙효율·KV캐시재사용·TTFT최적화·섭동이론 | 02-프로덕션-아키텍처.md |
+| KR-2026-11-30-01 | 뱅크웨어글로벌 BX-CA — AI 코드 어시스턴트+RAG+LLM 통합 금융권 개발 자동화 솔루션; 케이뱅크 SME 여신시스템 적용; BX Guard Bridge 금융 망분리 보안 게이트웨이; 코리아 핀테크 위크 2026 발표(2026-11-25~27) | 금융·한국·RAG기반개발자동화·금융IT솔루션·망분리보안·코드어시스턴트 | 04-산업별-사례.md (금융→한국) |
+
+- **검증 결과**: 3건 5점 자가검증 전원 통과; snippet-verified 전건
+  1. **GL-2026-11-30-01 (arXiv:2611.36773, 2026-11-27)**: "ShieldRAG: A Robust RAG Defense Framework Against Complex Corpus-Poisoning Attacks" (cs.CR·cs.AI). 인퍼런스-타임 방어: 필터링된 각 문서 컨텍스트로 후보 답변 독립 생성 → 후보별 검증 쿼리 구성 → 충돌·미지원 정보 필터링 → 검증 증거 구성. 복합 오염(mixed poisoning) 평가 프레임워크. 추가 훈련 불필요 플러그-앤-플레이. snippet-verified: arxiv.org/abs/2611.36773 + arxiv.org/html/2611.36773 + arxiv.org/pdf/2611.36773 + Ep11phany/DailyArXiv GitHub issue #414 4개 이상 독립 출처; 직접 URL 접근 불가. sources.md 중복 없음(2611.36773 미수록 확인). → `02-프로덕션-아키텍처.md` GL-2026-11-29-01(MV-VisRAG) 뒤에 추가.
+  2. **GL-2026-11-30-02 (arXiv:2611.36349, 2026-11-26)**: "KVFocus: A Perturbation-Theoretic Token-Risk Score for Selective KV Cache Reuse in RAG" (NeurIPS 2026 Poster #149014). 섭동-이론적 토큰-위험 점수로 KV 캐시 재사용 위험 정량화. 상위 r% 위험 토큰만 선택 재계산. 플러그-앤-플레이. Mistral 7B·Qwen2.5 7B·Qwen3 8B × 4개 멀티홉 QA 벤치마크 평가. snippet-verified: Ep11phany/DailyArXiv GitHub issue #414 + neurips.cc/virtual/2026/poster/149014 (WebSearch 스니펫) 2개 이상 독립 출처; 직접 URL 접근 불가. sources.md 중복 없음(2611.36349 미수록 확인). → `02-프로덕션-아키텍처.md` GL-2026-11-30-01 뒤에 추가.
+  3. **KR-2026-11-30-01 (2026-11-25~27)**: 뱅크웨어글로벌(BankWare Global) × 코리아 핀테크 위크 2026. BX-CA(AI 코드 어시스턴트+RAG+LLM 통합). 금융기관 개발 표준·코드베이스를 RAG로 검색·증강해 LLM이 금융 도메인에 맞는 코드 자동 생성·검증. 케이뱅크 SME 여신시스템에 적용(2026-06 보도). BX Guard Bridge — 금융 망분리 환경 AI 보안 게이트웨이. snippet-verified: newspim.com/news/view/20261126000106 + m.news.nate.com/view/20261126n04835 + m.news.nate.com/view/20261126n05252 + widedaily.com + newstong.co.kr 5개 이상 독립 출처; 직접 URL 접근 불가. sources.md 중복 없음(뱅크웨어·BankWare 미수록 확인). → `04-산업별-사례.md` 한국 딜로이트·나이스컨설팅 뒤에 추가.
+
+- `sources.md`에 3개 출처 추가 (## 2026-11-30 섹션 신설, 파일 최상단)
+- `02-프로덕션-아키텍처.md` GL-2026-11-30-01(ShieldRAG RAG보안 복합오염방어) 신규 항목 추가
+- `02-프로덕션-아키텍처.md` GL-2026-11-30-02(KVFocus KV캐시선택재사용) 신규 항목 추가
+- `04-산업별-사례.md` KR-2026-11-30-01(뱅크웨어글로벌 BX-CA 코리아핀테크위크2026) 신규 항목 추가
+- **한국 사례**: 1건 (**목표 달성**)
+- **글로벌 사례**: 2건
+
 ## 2026-11-29 (일일 루프 #165)
 - **신규 사례 3건** (WebFetch 직접 접근 불가 — arxiv.org ENOTFOUND, snippet-verified 전건; 한국 사례: 1건 달성)
 
