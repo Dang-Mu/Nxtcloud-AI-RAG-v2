@@ -1,5 +1,16 @@
 # 출처 목록
 
+## 2026-12-01 일일 누적 추가 출처 (3건, 루프 #167)
+
+### 한국 — 엔터프라이즈사내지식·에이전트·AgentCore·GitLabMR·코드문서동기화·Trust Boundary (라인게임즈 Nexus AI Phase 2, Games on AWS 2026, 2026-10-27)
+- [테크M — [게임즈 온 AWS 26] 라인게임즈, AI 기술 노하우 공개](https://www.techm.kr/news/articleView.html?idxno=156609) · [아이뉴스24](https://www.inews24.com/view/2019945) · [경향게임스](https://www.khgames.co.kr/news/articleView.html?idxno=309770) · [뉴스핌](https://www.newspim.com/news/view/20261028001334) · [이디스이즈게임](https://www.thisisgame.com/articles/431458) · [네이트뉴스](https://news.nate.com/view/20261028n29388) — 2026-10-28 보도 (Games on AWS 2026: 2026-10-27, 경기 성남 더블트리 바이 힐튼 서울 판교) · [korean][enterprise-knowledge][rag][agent][bedrock-agentcore][gitlab-mr][code-review][doc-automation][trust-boundary][nexus-ai][line-games][phase-2][코드문서동기화][지식베이스환류] · 라인게임즈 Nexus AI Phase 2. Amazon Bedrock AgentCore 도입; GitLab MR 단계에서 코드 변경 감지 → 관련 기술 문서 수정안 자동 생성 → 담당자 승인 후 반영 → 갱신 문서 Nexus AI KB 환류; Trust Boundary(신뢰 경계) 개념 적용. (snippet-verified: thisisgame.com + inews24.com + khgames.co.kr + newspim.com + techm.kr + news.nate.com 6개 이상 독립 출처; 직접 URL 접근 불가)
+
+### 글로벌 — 금융·테이블QA·오픈도메인·SQL·ReAct·NAACL2027IndustryTrack (arXiv:2611.36856, 2026-11-27)
+- [arXiv:2611.36856 — OpenTableRAG: Open-Domain Table Question Answering over Enterprise-Scale Database through Interactive Reasoning](https://arxiv.org/abs/2611.36856) — 2026-11-27 제출 · cs.AI·cs.CL · NAACL 2027 Industry Track · [finance][table-qa][open-domain][enterprise-db][5-stage-pipeline][table-retrieval][schema-retrieval][cell-retrieval][table-reasoning][answer-aggregation][react][multi-round-sql][sql-error-handling][40pp-improvement][gpt-6.1-terra][qwen3.8-27b][full-table-export-prohibited][resource-constrained] · OpenTableRAG. 금융 엔터프라이즈 DB 오픈 도메인 테이블 QA. 전체 테이블 내보내기 금지·SQL 자원 제약 환경. 5단계 파이프라인 + ReAct 멀티라운드 SQL. Top-1 대비 40pp 이상 향상. (snippet-verified: arxiv.org/abs + arxiv.org/html + arcxiv.org/abs + searcharxiv.org/abs + syncai.news + arxiv.science 5개 이상 독립 출처; 직접 URL 접근 불가)
+
+### 글로벌 — 프로덕션아키텍처·청킹·top-k·ESG·KPI완전성최적화·그리드서치 (arXiv:2611.41053, 2026-11-30)
+- [arXiv:2611.41053 — Optimizing RAG for ESG KPI Extraction: A Study on Chunk Size and Top-k Parameter](https://arxiv.org/abs/2611.41053) · [modelscope.cn/papers/2611.41053](https://modelscope.cn/papers/2611.41053) — 2026-11-30 제출 · cs.IR · [architecture][rag-tuning][chunk-size][top-k][esg][kpi][completeness][grid-search][reference-free-metric][qwen3-8b][docling][european-sustainability-reports][chunk-1024-top-k-40][24pp-band][48.7-to-73.2] · ESG KPI 완전성 최적화. 청크 크기(256-512-1024-2048) × top-k(10-20-30-40) 16셀 그리드. 완전성 48.7%→73.2%(24pp 밴드). 프로덕션 권장: chunk 1024 + top-k 40. 참조 없는 완전성 지표. (snippet-verified: arxiv.org/abs/2611.41053 + modelscope.cn/papers/2611.41053 2개 독립 도메인; 직접 URL 접근 불가)
+
 ## 2026-11-30 일일 누적 추가 출처 (3건, 루프 #166)
 
 ### 글로벌 — 프로덕션아키텍처·RAG보안·코퍼스오염방어·인퍼런스타임방어·증거검증·복합오염 (arXiv:2611.36773, 2026-11-27)

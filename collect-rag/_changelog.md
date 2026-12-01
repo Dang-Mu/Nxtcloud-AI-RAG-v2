@@ -1,5 +1,20 @@
 # 업데이트 로그
 
+## 2026-12-01 (일일 루프 #167)
+- **신규·업데이트 사례 3건** (WebFetch 직접 접근 불가 — arxiv.org ENOTFOUND, snippet-verified 전건; 한국 사례: 1건 달성)
+
+| ID | 제목 | 도메인 | 파일 |
+|----|------|--------|------|
+| KR-UPDATE | 라인게임즈 "Nexus AI" Phase 2 — Bedrock AgentCore + GitLab MR 코드 리뷰→기술 문서 자동 수정·지식베이스 환류 파이프라인; Trust Boundary 개념; Games on AWS 2026 발표 (2026-10-27) | 엔터프라이즈사내지식·한국·에이전트·AgentCore·GitLabMR·코드문서동기화 | 01-엔터프라이즈-사내지식.md (기존 항목 업데이트) |
+| GL-2026-12-01-01 | arXiv:2611.36856 — OpenTableRAG: 금융 엔터프라이즈 DB 오픈 도메인 테이블 QA; 5단계 파이프라인(테이블·스키마·셀 검색→추론→집계) + ReAct 멀티라운드 SQL; Top-1 대비 40pp 향상; NAACL 2027 Industry Track; 2026-11-27 | 금융·글로벌·테이블QA·오픈도메인·SQL·ReAct | 04-산업별-사례.md (금융→글로벌) |
+| GL-2026-12-01-02 | arXiv:2611.41053 — ESG KPI 완전성 최적화: 청크 크기·top-k 그리드 서치; chunk 1024+top-k 40 프로덕션 권장; 완전성 24pp 밴드(48.7%→73.2%); cs.IR; 2026-11-30 | 프로덕션아키텍처·청킹·top-k·ESG·완전성최적화 | 02-프로덕션-아키텍처.md |
+
+- **검증 결과**: 3건 5점 자가검증 전원 통과; snippet-verified 전건
+  1. **KR-UPDATE (2026-10-27, Games on AWS 2026)**: 라인게임즈 Nexus AI Phase 2 — Amazon Bedrock AgentCore 도입, GitLab MR 단계에서 코드 변경 감지 → 관련 기술 문서 수정안 자동 생성 → 담당자 승인 → 갱신 문서 Nexus AI KB 환류. Trust Boundary(신뢰 경계) 개념. snippet-verified: thisisgame.com + inews24.com + khgames.co.kr + newspim.com + techm.kr + news.nate.com 6개 이상 독립 출처; 직접 URL 접근 불가. → `01-엔터프라이즈-사내지식.md` LINE Games 기존 항목 업데이트.
+  2. **GL-2026-12-01-01 (arXiv:2611.36856, 2026-11-27)**: "OpenTableRAG: Open-Domain Table Question Answering over Enterprise-Scale Database through Interactive Reasoning" (cs.AI·cs.CL, NAACL 2027 Industry Track). 5단계 파이프라인: 테이블 검색 → 스키마 검색 → 셀 검색 → 테이블 추론 → 답변 집계. ReAct 멀티라운드 SQL. Top-1 대비 40pp 이상 향상. snippet-verified: arxiv.org/abs + arxiv.org/html + arcxiv.org/abs + searcharxiv.org/abs + syncai.news + arxiv.science 5개 이상 독립 출처; 직접 URL 접근 불가. sources.md 중복 없음(2611.36856 미수록 확인). → `04-산업별-사례.md` GL-2026-11-04-02(베트남 주식시장) 뒤에 추가.
+  3. **GL-2026-12-01-02 (arXiv:2611.41053, 2026-11-30)**: "Optimizing RAG for ESG KPI Extraction: A Study on Chunk Size and Top-k Parameter" (cs.IR). 청크 크기(256-512-1024-2048) × top-k(10-20-30-40) 16셀 그리드. 엄격한 완전성 48.7%→73.2%(24pp 밴드). 프로덕션 권장: chunk 1024 + top-k 40. snippet-verified: arxiv.org/abs/2611.41053 + modelscope.cn/papers/2611.41053 2개 독립 도메인; 직접 URL 접근 불가. sources.md 중복 없음(2611.41053 미수록 확인). → `02-프로덕션-아키텍처.md` 한국 도구 섹션 뒤에 추가.
+- **중복 폐기**: arXiv:2611.22179(RAG in a Trenchcoat, 루프 #161 수록 확인), 와이즈넛 멀티모달 RAG(루프 #134 수록 확인), PlatformCon 2026 Adobe(루프 #130 폐기 확인), LINE Games 신규 등록 불가(기존 항목 업데이트 처리) 4건 폐기.
+
 ## 2026-11-30 (일일 루프 #166)
 - **신규 사례 3건** (WebFetch 직접 접근 불가 — arxiv.org ENOTFOUND, snippet-verified 전건; 한국 사례: 1건 달성)
 
