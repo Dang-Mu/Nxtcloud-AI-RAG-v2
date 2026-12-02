@@ -1,5 +1,24 @@
 # 업데이트 로그
 
+## 2026-12-02 (일일 루프 #168)
+- **신규 사례 2건** (WebFetch 직접 접근 불가 — arxiv.org ENOTFOUND, snippet-verified 전건; 한국 사례: 1건 달성)
+
+| ID | 제목 | 도메인 | 파일 |
+|----|------|--------|------|
+| GL-2026-12-02-01 | arXiv:2612.01132 — CARE: 추론 시점 표현 편집으로 RAG 지식 충돌 완화; LLM 중간 레이어에 잠재 편집 방향 적용; 모델 재훈련 불필요; 노이즈 검색 환경 개선; Dahyun Jung·Jaehyung Seo·Heuiseok Lim; cs.AI; 2026-12-01 | 프로덕션아키텍처·RAG지식충돌·추론시점편집·노이즈검색·충돌인식·CARE | 02-프로덕션-아키텍처.md |
+| KR-2026-12-02-01 | 포티투마루(42MARU) × 예금보험공사 — RAG42+MRC42 하이브리드 RAG 기반 AX 인프라 구축 착수; 대국민 AI 챗봇·사내 업무 챗봇·금융위 안건자료 검색·데이터 카탈로그; 멀티 파운데이션 모델 오케스트레이션; 2026-07-22 착수 | 금융·공공·한국·RAG42·MRC42·하이브리드RAG·예금보험공사·AX | 04-산업별-사례.md (금융→한국) |
+
+- **검증 결과**: 2건 5점 자가검증 전원 통과; snippet-verified 전건
+  1. **GL-2026-12-02-01 (arXiv:2612.01132, 2026-12-01)**: "Mitigating Knowledge Conflicts in Retrieval-Augmented Generation via Inference-Time Representation Editing" — Dahyun Jung, Jaehyung Seo, Heuiseok Lim (cs.AI). CARE(Conflict-Aware Representation Editing) 방법론. LLM 중간 레이어 표현에서 "증거 정렬↔충돌 오류" 잠재 편집 방향 학습 → 추론 시점에 개입해 충돌 신호 약화 → 검색 증거 우선 처리 유도. 모델 재훈련 불필요. 검색 기반·충돌 완화·진실성 베이스라인 대비 개선; 노이즈 검색에서 더 큰 개선. snippet-verified: arxiv.org/abs/2612.01132 + arxiv.org/html/2612.01132 + arxiv.org/pdf/2612.01132 + bytez.com/docs/arxiv/2612.01132/paper + syncai.news 5개 이상 독립 출처; 직접 URL 접근 불가. sources.md 중복 없음(2612.01132 미수록 확인). → `02-프로덕션-아키텍처.md` GL-2026-12-01-02(ESG KPI) 뒤에 추가.
+  2. **KR-2026-12-02-01 (2026-07-22)**: 포티투마루(42MARU) + 클라비 + 지티원 컨소시엄. 예금보험공사 'AX 3개년 로드맵' 1차년도 사업 착수. ① 대국민 AI 챗봇 전면 개편, ② 사내 업무 AI 챗봇, ③ 금융위 안건자료 검색·요약, ④ 데이터 카탈로그 구축. RAG42+MRC42 2단계 하이브리드 RAG + 다층 가드레일 + 멀티 파운데이션 모델 오케스트레이션. snippet-verified: zdnet.co.kr/view/?no=20260722152454 + etoday.co.kr/news/view/2605943 + businesskorea.co.kr + sedaily.com/article/20070605 4개 이상 독립 출처; 직접 URL 접근 불가. sources.md 중복 없음(예금보험공사·예보 미수록 확인). → `04-산업별-사례.md` 뱅크웨어글로벌(KR-2026-11-30-01) 뒤에 추가.
+
+- `sources.md`에 2개 출처 추가 (## 2026-12-02 섹션 신설, 파일 최상단)
+- `02-프로덕션-아키텍처.md` GL-2026-12-02-01(CARE RAG지식충돌 추론시점표현편집) 신규 항목 추가
+- `04-산업별-사례.md` KR-2026-12-02-01(포티투마루×예금보험공사 RAG42+MRC42 AX) 신규 항목 추가
+- **한국 사례**: 1건 (**목표 달성**)
+- **글로벌 사례**: 1건
+- **중복 폐기**: KT K-RAG(2026-06-17, sources.md 수록 확인) 1건 폐기; DEVIEW 2026 RAG 세션(1차 출처 미발굴) 폐기
+
 ## 2026-12-01 (일일 루프 #167)
 - **신규·업데이트 사례 3건** (WebFetch 직접 접근 불가 — arxiv.org ENOTFOUND, snippet-verified 전건; 한국 사례: 1건 달성)
 

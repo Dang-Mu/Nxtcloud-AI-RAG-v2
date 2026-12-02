@@ -1,5 +1,13 @@
 # 출처 목록
 
+## 2026-12-02 일일 누적 추가 출처 (2건, 루프 #168)
+
+### 글로벌 — 프로덕션아키텍처·RAG지식충돌·추론시점표현편집·파라메트릭지식·노이즈검색·충돌인식·CARE (arXiv:2612.01132, 2026-12-01)
+- [arXiv:2612.01132 — Mitigating Knowledge Conflicts in Retrieval-Augmented Generation via Inference-Time Representation Editing](https://arxiv.org/abs/2612.01132) — 2026-12-01 제출 · cs.AI · [architecture][rag-knowledge-conflict][inference-time][representation-editing][parametric-knowledge][noisy-retrieval][conflict-aware][care][latent-editing-direction][intermediate-layer][no-retraining][evidence-aligned][dahyun-jung][jaehyung-seo][heuiseok-lim][korea-university][open-domain-rag][robustness] · Dahyun Jung, Jaehyung Seo, Heuiseok Lim (고려대 추정). 검색 문서와 LLM 파라메트릭 지식의 충돌(knowledge conflict) 상황에서 LLM이 검색 증거를 무시하는 문제를 추론 시점 표현 편집으로 해결하는 CARE 방법론 제안. 중간 레이어 표현에서 "증거 정렬↔충돌 오류" 잠재 편집 방향 학습 후 추론 시점에 개입; 모델 재훈련 불필요. 검색 기반·충돌 완화·진실성 베이스라인 대비 답변 정확도 향상; 노이즈 검색 환경에서 개선폭 더 큼. (snippet-verified: arxiv.org/abs/2612.01132 + arxiv.org/html/2612.01132 + arxiv.org/pdf/2612.01132 + bytez.com/docs/arxiv/2612.01132/paper + syncai.news 5개 이상 독립 출처; 직접 URL 접근 불가)
+
+### 한국 — 금융·공공·RAG42+MRC42하이브리드RAG·기계독해·멀티파운데이션모델라우팅·예금보험공사·포티투마루·AX3개년로드맵 (2026-07-22)
+- [ZDNet Korea — 포티투마루, 예금보험공사 AX 핵심 인프라 구축한다](https://zdnet.co.kr/view/?no=20260722152454) · [이투데이 — 포티투마루, 예보 '데이터 관리체계 고도화ㆍ생성형 AI 구축' 본격 착수](https://www.etoday.co.kr/news/view/2605943) · [Businesskorea — 포티투마루, 예금보험공사 AI 기반 금융 안전망 고도화](https://www.businesskorea.co.kr/news/articleView.html?idxno=273365) · [서울경제 — 포티투마루, 예보 생성형AI 서비스 구축한다](https://www.sedaily.com/article/20070605) — 2026-07-22 착수 발표 · [korean][public-sector][finance][rag42][mrc42][hybrid-rag][machine-reading-comprehension][multi-foundation-model-routing][hallucination-guard][data-catalog][42maru][fdic-korea][deposit-insurance-corporation][ax-roadmap][intelligent-chatbot][financial-committee-document-search][클라비][지티원] · 포티투마루(42MARU) + 클라비 + 지티원 컨소시엄. 예금보험공사 AX 3개년 로드맵 1차년도 — ① 대국민 AI 챗봇 개편, ② 사내 업무 챗봇, ③ 금융위 안건자료 검색·요약, ④ 데이터 카탈로그 구축. RAG42+MRC42 2단계 하이브리드 RAG + 다층 가드레일 + 멀티 파운데이션 모델 오케스트레이션. (snippet-verified: zdnet.co.kr + etoday.co.kr + businesskorea.co.kr + sedaily.com 4개 이상 독립 출처; 직접 URL 접근 불가)
+
 ## 2026-12-01 일일 누적 추가 출처 (3건, 루프 #167)
 
 ### 한국 — 엔터프라이즈사내지식·에이전트·AgentCore·GitLabMR·코드문서동기화·Trust Boundary (라인게임즈 Nexus AI Phase 2, Games on AWS 2026, 2026-10-27)
