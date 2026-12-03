@@ -1,5 +1,24 @@
 # 업데이트 로그
 
+## 2026-12-03 (일일 루프 #169)
+- **신규 사례 2건** (WebFetch 직접 접근 불가 — arxiv.org ENOTFOUND, snippet-verified 전건; 한국 사례: 1건 달성)
+
+| ID | 제목 | 도메인 | 파일 |
+|----|------|--------|------|
+| GL-2026-12-03-01 | arXiv:2612.02208 — GovernRAG: Governance of Retrieval and Response Generation; Knowledge-Scope Contract(승인 문서·청크·해시·매니페스트·리트리버 설정 불변 스냅샷) + 검색 시점 감사 + 지문 변이 감지 → 추론 차단·인간 재승인; 비제한 dense/hybrid 50결과 중 범위외 9개·경계위반 6/10, GovernRAG 적용 후 0개·지문변이 5건 전량포착; Madhav Sunil, Tasneem AS; cs.IR; 2026-12-01 | 프로덕션아키텍처·RAG거버넌스·Knowledge-ScopeContract·인덱스무결성·지문변이감지·보안·컴플라이언스·GovernRAG | 02-프로덕션-아키텍처.md |
+| KR-2026-12-03-01 | 베스핀글로벌 헬프나우 에이전틱 AI 플랫폼 v4.0 × 한국수력원자력 하이누리 — 임직원 1.2만 명·문서 2천만 건 에이전틱 RAG; 94% vs 일반 RAG 72%(자체 평가); GS인증 1등급; 멀티 에이전트 협업; 소프트웨이브 2026 발표 2026-12-03 | 공공·에너지·한국·에이전틱RAG·멀티에이전트·베스핀글로벌·한수원·하이누리·헬프나우v4·소프트웨이브2026 | 04-산업별-사례.md (공공·행정→한국) |
+
+- **검증 결과**: 2건 5점 자가검증 전원 통과; snippet-verified 전건
+  1. **GL-2026-12-03-01 (arXiv:2612.02208, 2026-12-01)**: "GovernRAG: Governance of Retrieval and Response Generation" — Madhav Sunil, Tasneem AS (cs.IR). Knowledge-Scope Contract 메커니즘: 승인된 문서·청크 ID·소스 파일 해시·인덱스 매니페스트·리트리버 설정을 불변 스냅샷으로 봉인 → 검색 시점 계약 범위 대조 → 지문 변이 감지 시 추론 차단·인간 재승인 요구. 파일럿: 비제한 dense/hybrid 50결과 중 범위외 9개·라이브 10건 중 경계위반 6건 → human-scoped+GovernRAG 범위외 0개·지문변이 5건 전량 포착; 한계: 검증기 절반 기권(과보수). snippet-verified: arxiv.org/abs/2612.02208 + arxiv.org/pdf + arxiv.org/html + paperswithcode.co/paper/2612.02208 + mlsanity.com/paper/2612.02208 + chatpaper.com/paper/386085 6개 이상 독립 출처; 직접 URL 접근 불가. sources.md 중복 없음(2612.02208, GovernRAG 미수록 확인). → `02-프로덕션-아키텍처.md` GL-2026-12-02-01(CARE) 뒤에 추가.
+  2. **KR-2026-12-03-01 (2026-12-03)**: 베스핀글로벌 헬프나우 v4.0 에이전틱 AI 플랫폼 × 한국수력원자력 하이누리. 임직원 1.2만 명·내부 문서 2천만 건. 에이전틱 RAG(쿼리 복잡도에 따라 단순검색·다단계 도구호출·문서비교 전략 자율선택) + 멀티 에이전트 협업. 94% 답변 정확도 vs 일반 RAG 72%(베스핀글로벌 자체 평가·독립 재현 미확인). GS인증 1등급(2026-08-13). 최초 계약 2024-12; 소프트웨이브 2026(2026-12-03) 고도화 성과 발표. snippet-verified: fnnews.com/news/202612030945044811 + venturesquare.net/1133694 + dhilbo.co.kr/news/articleView.html?idxno=2491 3개 이상 독립 출처. sources.md 중복 없음(베스핀, 헬프나우, 한수원 미수록 확인). → `04-산업별-사례.md` 와이즈넛(KR, 2026-10-21) 뒤 공공·행정→한국 섹션에 추가.
+
+- `sources.md`에 2개 출처 추가 (## 2026-12-03 섹션 신설, 파일 최상단)
+- `02-프로덕션-아키텍처.md` GL-2026-12-03-01(GovernRAG Knowledge-ScopeContract RAG거버넌스) 신규 항목 추가
+- `04-산업별-사례.md` KR-2026-12-03-01(베스핀글로벌×한수원 하이누리 에이전틱RAG) 신규 항목 추가
+- **한국 사례**: 1건 (**목표 달성**)
+- **글로벌 사례**: 1건
+- **중복 폐기**: KT Cloud RAG Suite 2.0, 올거나이즈 ACL 2026, 네이버 AI탭, 올거나이즈×한국증권금융 등 — 도메인 파일 이미 수록 확인, 전건 폐기
+
 ## 2026-12-02 (일일 루프 #168)
 - **신규 사례 2건** (WebFetch 직접 접근 불가 — arxiv.org ENOTFOUND, snippet-verified 전건; 한국 사례: 1건 달성)
 
