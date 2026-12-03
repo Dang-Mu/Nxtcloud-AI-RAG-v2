@@ -1,5 +1,13 @@
 # 출처 목록
 
+## 2026-12-03 일일 누적 추가 출처 (2건, 루프 #169)
+
+### 글로벌 — 프로덕션아키텍처·RAG거버넌스·Knowledge-ScopeContract·인덱스무결성·지문변이감지·보안·컴플라이언스·GovernRAG (arXiv:2612.02208, 2026-12-01)
+- [arXiv:2612.02208 — GovernRAG: Governance of Retrieval and Response Generation](https://arxiv.org/abs/2612.02208) — 2026-12-01 제출 · cs.IR · [architecture][rag-governance][knowledge-scope-contract][immutable-snapshot][document-chunk-id][source-hash][index-manifest][retriever-config][retrieval-audit][fingerprint-mutation][inference-block][human-reapproval][out-of-scope-chunk][boundary-violation][pilot-experiment][dense-hybrid-retriever][index-poisoning][supply-chain-defense][madhav-sunil][tasneem-as][compliance][security][regulatory] · Madhav Sunil, Tasneem AS. 운영 RAG에서 "무엇을 검색할 수 있는가"를 계약으로 고정하는 GovernRAG 제안. Knowledge-Scope Contract: 승인 문서·청크 ID·소스 파일 해시·인덱스 매니페스트·리트리버 설정을 불변 스냅샷으로 봉인. 매 쿼리 검색 결과를 계약 범위와 대조(비허가 청크 플래그), 소스 파일 해시·인덱스 매니페스트 주기 재검산(지문 변이 시 추론 차단·인간 재승인). 파일럿: 비제한 dense/hybrid 50결과 중 범위외 9개·라이브 10건 중 경계위반 6건 → GovernRAG 적용 후 범위외 0개·지문변이 5건 전량 포착; 한계: 검증기 절반 기권(과보수). (snippet-verified: arxiv.org/abs/2612.02208 + arxiv.org/pdf/2612.02208 + arxiv.org/html/2612.02208 + paperswithcode.co/paper/2612.02208 + mlsanity.com/paper/2612.02208 + chatpaper.com/paper/386085 6개 이상 독립 출처; 직접 URL 접근 불가)
+
+### 한국 — 공공·에너지·에이전틱RAG·멀티에이전트·베스핀글로벌·한수원·하이누리·헬프나우v4·소프트웨이브2026 (2026-12-03)
+- [fnNews — 베스핀글로벌, 소프트웨이브 2026서 에이전틱 AI 솔루션 선보여](https://fnnews.com/news/202612030945044811) · [VentureSquare — 베스핀글로벌 헬프나우 v4.0 에이전틱 AI 플랫폼 한수원 하이누리 도입](https://venturesquare.net/1133694) · [딜보 — 베스핀글로벌, 한수원 하이누리 에이전틱 RAG 성과 발표](https://dhilbo.co.kr/news/articleView.html?idxno=2491) — 2026-12-03 발표(소프트웨이브 2026) · [korean][public-sector][energy][agentic-rag][multi-agent][helpnow-v4][bespin-global][kepco-nuclear][korea-hydro-nuclear-power][hansu-won][hi-nuri][12000-employees][20million-documents][94-accuracy][gs-certification][softwave-2026][multi-cloud-msp][query-complexity-routing][tool-use][document-comparison] · 베스핀글로벌 헬프나우(HelpNow) v4.0 에이전틱 AI 플랫폼 × 한국수력원자력(한수원) 하이누리(Hi-Nuri) AI 업무 지원 시스템. 임직원 1만 2천 명·내부 문서 2천만 건 이상. 에이전틱 RAG(쿼리 복잡도에 따라 단순 검색·다단계 도구 호출·문서 비교 전략 자율선택) + 멀티 에이전트 협업(도메인별 전문 에이전트). 94% vs 일반 RAG 72%(베스핀글로벌 자체 평가·독립 재현 미확인). GS인증 1등급(2026-08-13). 최초 계약 2024-12(byline.network/2024/12/12-362). (snippet-verified: fnnews.com + venturesquare.net/1133694 + dhilbo.co.kr 3개 이상 독립 출처)
+
 ## 2026-12-02 일일 누적 추가 출처 (2건, 루프 #168)
 
 ### 글로벌 — 프로덕션아키텍처·RAG지식충돌·추론시점표현편집·파라메트릭지식·노이즈검색·충돌인식·CARE (arXiv:2612.01132, 2026-12-01)
