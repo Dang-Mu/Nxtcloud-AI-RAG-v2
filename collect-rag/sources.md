@@ -1,5 +1,10 @@
 # 출처 목록
 
+## 2026-12-04 일일 누적 추가 출처 (1건, 루프 #170)
+
+### 글로벌 — 프로덕션아키텍처·RAG서빙·KVcache재사용·선택적재계산·TTFT·CacheBlend·EntityLinkedPlanner·PositionAwareKVScaling·vLLM·CARVE (arXiv:2612.01288, 2026-12)
+- [arXiv:2612.01288 — CARVE: Efficient Cache-Fused RAG with Task-Aware Recomputation and KV-Scaling](https://arxiv.org/abs/2612.01288) — 2026-12 제출 · cs.IR · [architecture][rag-serving][kv-cache-reuse][selective-recomputation][ttft][cacheblend][entity-linked-planner][position-aware-kv-scaling][vllm][offline-entity-graph][query-conditioned-planner][chunk-pair][value-vector-rescaling][distraction-reduction][f1-improvement][latency][yanting-chen][high-frequency-rag][enterprise-knowledge-base][document-search] · Yanting Chen 외 5명. RAG 서빙에서 KV 캐시 재사용 시 발생하는 품질↔지연 트레이드오프를 선택적 재계산 + KV 보정으로 해결하는 CARVE 프레임워크 제안. Entity-Linked Planner: 오프라인 엔티티-청크 관계 그래프 사전 계산 후 온라인 쿼리 시점 query-conditioned로 재계산 필요 청크 쌍 선택. Position-Aware KV Scaling: 재사용 Value 벡터를 위치 의존적으로 재스케일링하여 distraction 감소. 플랫폼: vLLM prefill 경로. CacheBlend 대비 F1 +4.1점(3데이터셋×5모델, 동등 recompute 비율); TTFT 8.71–62.31× 단축 vs 전체 프롬프트 prefill. (snippet-verified: arxiv.org/abs/2612.01288 + arxiv.org/pdf/2612.01288 + arxiv.org/html/2612.01288 + aiwiki.equalexperts.ai 4개 이상 독립 출처; 직접 URL 접근 불가)
+
 ## 2026-12-03 일일 누적 추가 출처 (2건, 루프 #169)
 
 ### 글로벌 — 프로덕션아키텍처·RAG거버넌스·Knowledge-ScopeContract·인덱스무결성·지문변이감지·보안·컴플라이언스·GovernRAG (arXiv:2612.02208, 2026-12-01)

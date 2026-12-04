@@ -1,5 +1,21 @@
 # 업데이트 로그
 
+## 2026-12-04 (일일 루프 #170)
+- **신규 사례 1건** (WebFetch 직접 접근 불가 — arxiv.org ENOTFOUND, snippet-verified; 한국 사례: 0건 목표 미달)
+
+| ID | 제목 | 도메인 | 파일 |
+|----|------|--------|------|
+| GL-2026-12-04-01 | arXiv:2612.01288 — CARVE: Efficient Cache-Fused RAG with Task-Aware Recomputation and KV-Scaling; Entity-Linked Planner(오프라인 엔티티-청크 그래프 + 온라인 쿼리 조건 선택적 재계산) + Position-Aware KV Scaling(Value 벡터 재스케일링); CacheBlend 대비 F1 +4.1점(3데이터셋×5모델, 동등 recompute 비율); TTFT 8.71–62.31× 단축 vs 전체 prefill; vLLM 구현; Yanting Chen 외 5명; cs.IR; 2026-12 | 프로덕션아키텍처·RAG서빙·KVcache재사용·선택적재계산·TTFT·CacheBlend·EntityLinkedPlanner·PositionAwareKVScaling·vLLM·CARVE | 02-프로덕션-아키텍처.md |
+
+- **검증 결과**: 1건 5점 자가검증 통과; snippet-verified
+  1. **GL-2026-12-04-01 (arXiv:2612.01288, 2026-12)**: "CARVE: Efficient Cache-Fused RAG with Task-Aware Recomputation and KV-Scaling" — Yanting Chen 외 5명 (cs.IR). Entity-Linked Planner: 오프라인 엔티티-청크 관계 그래프 사전 계산 → 온라인 쿼리 시점 query-conditioned로 재계산 필요 청크 쌍 선택. Position-Aware KV Scaling: 재사용 Value 벡터 위치 의존적 재스케일링으로 distraction 감소. 플랫폼: vLLM prefill 경로. 결과: CacheBlend 대비 F1 +4.1점(3데이터셋×5모델, 동등 recompute 비율 조건); TTFT 8.71–62.31× 단축 vs 전체 프롬프트 prefill. snippet-verified: arxiv.org/abs/2612.01288 + arxiv.org/pdf/2612.01288 + arxiv.org/html/2612.01288 + aiwiki.equalexperts.ai 4개 이상 독립 출처; 직접 URL 접근 불가. 도메인 파일 중복 없음(CARVE, 2612.01288 미수록 확인). → `02-프로덕션-아키텍처.md` GL-2026-12-03-01(GovernRAG) 뒤에 추가.
+
+- `sources.md`에 1개 출처 추가 (## 2026-12-04 섹션 신설, 파일 최상단)
+- `02-프로덕션-아키텍처.md` GL-2026-12-04-01(CARVE KV캐시재사용최적화) 신규 항목 추가
+- **한국 사례**: 0건 (**목표 미달** — 최근 1–7일 내 한국 엔터프라이즈 RAG 신규 사례 미발견; 후보 조사: GS리테일 AIOps SRE 에이전트·삼성계정 Agentic AIOps 2부 — RAG 명시적 사용 미확인으로 폐기)
+- **글로벌 사례**: 1건
+- **중복 폐기**: Web-to-Table(2612.03623) — 독립 출처 2개 미만 폐기; PharmkGPT(2612.05509), Ontology-RAG(2612.05414) — 충분한 독립 출처 미확인 폐기; LG유플러스 Bedrock AgentCore, Yanolja AIOps — RAG 명시적 사용 미확인 폐기
+
 ## 2026-12-03 (일일 루프 #169)
 - **신규 사례 2건** (WebFetch 직접 접근 불가 — arxiv.org ENOTFOUND, snippet-verified 전건; 한국 사례: 1건 달성)
 
