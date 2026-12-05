@@ -1,5 +1,21 @@
 # 업데이트 로그
 
+## 2026-12-05 (일일 루프 #171)
+- **신규 사례 2건** (한국 1건 + 글로벌 1건; snippet-verified)
+
+| ID | 제목 | 도메인 | 파일 |
+|----|------|--------|------|
+| KR-2026-12-05-01 | KT 이음큐브 × 모두의AI — 과기정통부 주관 전국민 B2C RAG 기반 AI 서비스 출시 (2026-12-15); K-RAG(한국어 임베딩+리랭커) 기반 직방·무신사·EBS 실시간 DB 연동; 국산 AI 5종 멀티 라우팅; 6000만 MAU 접점; 코레일 MOU 2026-12-02 | 공공·행정·B2C·K-RAG·모두의AI·이음큐브·이음인사이드·전국민AI서비스 | 04-산업별-사례.md |
+| GL-2026-12-05-01 | arXiv:2612.01200 — EGBO: Execution-Grounded Blueprint Optimization via Reinforcement Learning for RAG; 실행 보정 1회 + GRPO 반복 정책 최적화 분리; 질문-로컬 유사성으로 proxy reward 전달; Planner만 업데이트(frozen reasoner 추가 호출 불필요); HotpotQA distractor 0.86 vs 2.33 참조; 6 QA 데이터셋 × 2 reasoner; cs.IR; 2026-12-02 | 프로덕션아키텍처·RAG파이프라인·Blueprint최적화·RL·GRPO·EGBO·PlannerPolicy | 02-프로덕션-아키텍처.md |
+
+- **검증 결과**: 2건 5점 자가검증 통과; snippet-verified
+  1. **KR-2026-12-05-01 (KT 이음큐브 × 모두의AI, 2026-12-15 출시)**: "실제 데이터베이스(DB) 기반의 검색증강생성(RAG) 기술" — CEO 직접 발언 (byline.network/2026/09/0904-6/). 과기정통부 2026-12-02 공식 발표: 모두의AI 3개 컨소시엄 2026-12-15 동시 출시 확정 (byline.network/2026/12/2-504/). 코레일 MOU 2026-12-02 (etoday.co.kr). K-RAG: 한국어 임베딩+리랭커 기반, 직방·무신사·EBS·기가지니 실시간 DB 연동, 국산 AI 5종 멀티 라우팅. 6000만 MAU 접점. snippet-verified: byline.network 2건 + inews24.com + etoday.co.kr + nate.com 5개 이상 독립 출처. 도메인 파일 중복 없음(기존 K-RAG 엔터프라이즈 사내 사례와 다른 B2C 공공 서비스 사례). → `04-산업별-사례.md` 베스핀글로벌(KR-2026-12-03-01) 뒤에 추가.
+  2. **GL-2026-12-05-01 (arXiv:2612.01200, 2026-12-02)**: "EGBO: Execution-Grounded Blueprint Optimization via Reinforcement Learning for RAG" — cs.IR. One-time execution calibration + GRPO 반복 정책 최적화 분리. 질문-로컬 유사성 매칭으로 캐시된 실행 유틸리티를 새 롤아웃에 proxy reward로 전달. Planner만 업데이트 (frozen reasoner 추가 호출 불필요). 결과: 6개 QA 데이터셋 × 2개 frozen reasoner macro-avg EM/F1 개선; HotpotQA distractor 환경 0.86 vs 2.33 참조 수. snippet-verified: Ep11phany/DailyArXiv #417 + chatpaper.com/chatpaper/paper/386094 2개 독립 출처; 직접 arxiv.org 접근 불가. 도메인 파일 중복 없음(EGBO, 2612.01200 미수록 확인). → `02-프로덕션-아키텍처.md` CARVE(GL-2026-12-04-01) 뒤에 추가.
+
+- `sources.md`에 2개 출처 추가 (## 2026-12-05 섹션 신설, 파일 최상단)
+- `04-산업별-사례.md` KR-2026-12-05-01(KT 이음큐브 × 모두의AI B2C RAG) 신규 항목 추가
+- `02-프로덕션-아키텍처.md` GL-2026-12-05-01(EGBO RL Blueprint 최적화) 신규 항목 추가
+
 ## 2026-12-04 (일일 루프 #170)
 - **신규 사례 1건** (WebFetch 직접 접근 불가 — arxiv.org ENOTFOUND, snippet-verified; 한국 사례: 0건 목표 미달)
 

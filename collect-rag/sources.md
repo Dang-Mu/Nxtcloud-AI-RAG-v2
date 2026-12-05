@@ -1,5 +1,16 @@
 # 출처 목록
 
+## 2026-12-05 일일 누적 추가 출처 (2건, 루프 #171)
+
+### 한국 — 공공·행정·B2C·K-RAG·모두의AI·이음큐브·전국민AI서비스 (KT 이음큐브 × 모두의AI, 2026-12-15)
+- [byline.network — KT 이음큐브 K-RAG 차별점·CEO 발언](https://byline.network/2026/09/0904-6/) — 2026-09 · [rag-b2c][k-rag][korean-embedding][reranker][moduai][eumcube][eum-inside][real-time-db][jibbang][musinsa][ebs][gigagenie][domestic-llm-routing][public-ai-service] · KT CEO 직접 발언 "실제 DB 기반의 검색증강생성(RAG) 기술을 차별점"; 직방·무신사·EBS·기가지니 실시간 DB 연동; 국산 AI 5종 멀티 라우팅; 이음인사이드 전략. (snippet-verified)
+- [byline.network — 모두의AI 12-15 출시·코레일 MOU](https://byline.network/2026/12/2-504/) — 2026-12-02 · [moduai][eumcube][korail-mou][launch-date][msit-announcement][skt-aidatol][kakao-talkdoc] · 과기정통부 공식 발표: 2026-12-15 모두의AI 3개 컨소시엄 동시 출시 확정; 코레일 KTX 예매 MOU 2026-12-02 체결. (snippet-verified)
+- [inews24 — 모두의AI 출시 발표](https://inews24.com/view/1999015) — 2026-12 · [moduai][eumcube][rag][public-ai-service] · 모두의AI 출시 발표 보조 출처. (snippet-verified)
+- [etoday — 코레일 MOU 체결](https://etoday.co.kr/news/view/2634658) — 2026-12-02 · [korail-mou][ktx-reservation][eumcube] · 코레일 MOU 체결 세부 보조 출처. (snippet-verified)
+
+### 글로벌 — 프로덕션아키텍처·RAG파이프라인·Blueprint최적화·RL·GRPO·EGBO·PlannerPolicy (arXiv:2612.01200, 2026-12-02)
+- [arXiv:2612.01200 — EGBO: Execution-Grounded Blueprint Optimization via Reinforcement Learning for RAG](https://arxiv.org/abs/2612.01200) — 2026-12-02 제출 · cs.IR · [rl][grpo][blueprint-optimization][rag-pipeline][planner][frozen-reasoner][execution-calibration][proxy-reward][question-local-similarity][hotpotqa][macro-avg-em-f1][wsdm-2027] · One-time execution calibration + GRPO 반복 정책 최적화 분리. 캐시된 실행 유틸리티를 질문-로컬 유사성으로 proxy reward 전달. Planner만 업데이트(frozen reasoner 추가 호출 불필요). HotpotQA distractor: 0.86 vs 2.33 참조 수. 6 QA 데이터셋 × 2 frozen reasoner macro-avg EM/F1 개선. (snippet-verified: Ep11phany/DailyArXiv #417 + chatpaper.com/chatpaper/paper/386094 2개 독립 출처; 직접 URL 접근 불가)
+
 ## 2026-12-04 일일 누적 추가 출처 (1건, 루프 #170)
 
 ### 글로벌 — 프로덕션아키텍처·RAG서빙·KVcache재사용·선택적재계산·TTFT·CacheBlend·EntityLinkedPlanner·PositionAwareKVScaling·vLLM·CARVE (arXiv:2612.01288, 2026-12)
