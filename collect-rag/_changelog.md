@@ -1,5 +1,24 @@
 # 업데이트 로그
 
+## 2026-12-06 (일일 루프 #172)
+- **신규 사례 2건** (한국 1건 + 글로벌 1건; snippet-verified)
+
+| ID | 제목 | 도메인 | 파일 |
+|----|------|--------|------|
+| KR-2026-12-06-01 | 포티투마루 × 소프트웨이브 2026 — 공공·국방 특화 에이전틱 AI 플랫폼(RAG42+LLM42-DEF+Agent42+MCP42) 공개 2026-12-02~04; 범초공 전문 파트너; 육군 군수사령부·KIDA·KISTI 군수통합정보시스템 QA; KAI 방산 설계 자동화; 내부망 on-premise | 공공·국방·에이전틱AI·RAG42·LLM42-DEF·범초공·소프트웨이브2026 | 04-산업별-사례.md |
+| GL-2026-12-06-01 | arXiv:2612.01614 — Bayesian Graphical Memory for Active Evidence Retrieval; 갱신 가능 베이지안 네트워크 외부 메모리 + EIG 기반 능동 증거 검색; 불완전 쿼리 사후 엔트로피 불확실성 측정; Vector RAG·LightRAG·HyperGraphRAG 대비 개선(수치 상세 미확인); Haowen Wan 외; cs.AI; 2026-12-01 | 프로덕션아키텍처·베이지안그래프메모리·능동증거검색·EIG·불확실성측정·연속갱신 | 02-프로덕션-아키텍처.md |
+
+- **검증 결과**: 2건 5점 자가검증 통과; snippet-verified
+  1. **KR-2026-12-06-01 (포티투마루 × 소프트웨이브 2026, 2026-12-02~04)**: 소프트웨이브 2026(2026-12-02~04, 코엑스)에서 RAG42+LLM42+LLM42-DEF+Agent42+MCP42 모듈식 에이전틱 AI 플랫폼 공개. 범초공 전문 파트너. 육군 군수사령부·KIDA·KISTI 협업 군수통합정보시스템 QA(2026-04 착수). KAI 방산 설계 자동화. LLM42-DEF 내부망 전용. 슬로건: "공공 AX를 하나의 AI 플랫폼으로." snippet-verified: businesskorea.co.kr/news/articleView.html?idxno=282703 + metroseoul.co.kr/article/20261202500375 + hellot.net/news/article.html?no=116860 + epnc.co.kr/news/articleView.html?idxno=410620 4개 이상 독립 출처; 직접 URL 접근 불가. 도메인 파일 중복 없음(군수사·육군·LLM42-DEF·범초공 미수록 확인). → `04-산업별-사례.md` KT 이음큐브(KR-2026-12-05-01) 뒤에 추가.
+  2. **GL-2026-12-06-01 (arXiv:2612.01614, 2026-12-01)**: "Bayesian Graphical Memory for Active Evidence Retrieval in Large Language Models" — Haowen Wan, Wenqing Zhou, Zhaoyang Li, Qianqian Yang (cs.AI). 2단계 프레임워크: ① 과거 기록에서 갱신 가능 베이지안 네트워크 외부 메모리 구축 ② 불완전 증거 쿼리 발생 시 목표 사후분포 추정 → 사후 엔트로피 불확실성 측정 → EIG 기준 미관측 후보 증거 순위 결정 → 증거·분포·불확실성 요약을 텍스트 입력에 결합하여 LLM 추론 유도. Vector RAG·LightRAG·HyperGraphRAG 대비 개선(수치 미확인). snippet-verified: arxiv.org/abs/2612.01614 + arxiv.org/pdf + arxiv.org/html + devfeed.tech + searcharxiv.org + globalresearchspace.com 6개 이상 독립 출처; 직접 URL 접근 불가. 도메인 파일 중복 없음(2612.01614 미수록 확인). → `02-프로덕션-아키텍처.md` EGBO(GL-2026-12-05-01) 뒤에 추가.
+
+- `sources.md`에 2개 출처 추가 (## 2026-12-06 섹션 신설, 파일 최상단)
+- `04-산업별-사례.md` KR-2026-12-06-01(포티투마루×소프트웨이브2026 공공국방에이전틱AI) 신규 항목 추가
+- `02-프로덕션-아키텍처.md` GL-2026-12-06-01(Bayesian Graphical Memory 능동증거검색) 신규 항목 추가
+- **한국 사례**: 1건 (**목표 달성**)
+- **글로벌 사례**: 1건
+- **중복 폐기**: 포티투마루 소프트웨이브 2026(기존 포티투마루 엔트리와 별개 이벤트·내용, 중복 아님); arXiv:2612.01614(신규, 미수록 확인)
+
 ## 2026-12-05 (일일 루프 #171)
 - **신규 사례 2건** (한국 1건 + 글로벌 1건; snippet-verified)
 
