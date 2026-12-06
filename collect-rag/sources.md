@@ -1,5 +1,13 @@
 # 출처 목록
 
+## 2026-12-06 일일 누적 추가 출처 (2건, 루프 #172)
+
+### 한국 — 공공·국방·에이전틱AI·RAG42·LLM42-DEF·Agent42·MCP42·범초공·육군군수사·KAI·소프트웨이브2026 (포티투마루 × 소프트웨이브 2026, 2026-12-02~04)
+- [Businesskorea — 포티투마루, '소프트웨이브 2026'서 공공·국방 특화 에이전틱 AI 플랫폼 선보여](https://www.businesskorea.co.kr/news/articleView.html?idxno=282703) · [MetroSeoul — 포티투마루, '소프트웨이브 2026'서 공공·산업 AX 사례 소개](https://www.metroseoul.co.kr/article/20261202500375) · [헬로티 — 포티투마루, 소프트웨이브 2026서 공공·국방 특화 에이전틱 AI 플랫폼 공개](https://www.hellot.net/news/article.html?no=116860) · [EPNC — 포티투마루, 소프트웨이브서 공공·국방 특화 에이전틱 AI 플랫폼 공개한다](https://www.epnc.co.kr/news/articleView.html?idxno=410620) — 2026-12-02~04 발표(소프트웨이브 2026, 코엑스) · [korean][public-sector][defense][agentic-rag][rag42][llm42][llm42-def][agent42][mcp42][closed-network][internal-network][fortytwoMaru][42maru][범초공][army-logistics-command][KIDA][KISTI][KAI][korea-aerospace][softwave-2026][modular-ai-platform][domain-specific-llm][enterprise-ax][public-ax] · 포티투마루(42MARU) 소프트웨이브 2026(2026-12-02~04, 코엑스)에서 공공·국방 특화 에이전틱 AI 플랫폼 공개. RAG42+LLM42+LLM42-DEF(국방 내부망)+Agent42+MCP42 모듈식 구조. 범초공 전문 파트너. 육군 군수사령부·KIDA·KISTI 협업 군수통합정보시스템 QA(2026-04 착수), KAI 방산 설계 자동화. (snippet-verified: businesskorea.co.kr + metroseoul.co.kr + hellot.net + epnc.co.kr 4개 이상 독립 출처; 직접 URL 접근 불가)
+
+### 글로벌 — 프로덕션아키텍처·베이지안그래프메모리·능동증거검색·기대정보이득·불확실성측정·LightRAG·HyperGraphRAG (arXiv:2612.01614, 2026-12-01)
+- [arXiv:2612.01614 — Bayesian Graphical Memory for Active Evidence Retrieval in Large Language Models](https://arxiv.org/abs/2612.01614) — 2026-12-01 제출 · cs.AI · [architecture][rag-memory][bayesian-network][graphical-model][active-retrieval][expected-information-gain][posterior-entropy][uncertainty-measurement][continual-updating][passive-to-active][knowledge-incomplete][evidence-retrieval][haowen-wan][wenqing-zhou][zhaoyang-li][qianqian-yang][lightrag][hypergraphrag][vector-rag][predictive-accuracy][retrieval-efficiency][external-memory] · Haowen Wan, Wenqing Zhou, Zhaoyang Li, Qianqian Yang. 갱신 가능 베이지안 네트워크로 RAG 외부 메모리 구축, 불완전 증거 쿼리에서 기대정보이득(EIG) 기준 능동 증거 검색. Vector RAG·LightRAG·HyperGraphRAG 대비 예측 정확도·검색 효율·연속 갱신 개선(수치 상세 미확인). (snippet-verified: arxiv.org/abs/2612.01614 + arxiv.org/pdf/2612.01614 + arxiv.org/html/2612.01614 + devfeed.tech/articles/bayesian-graphical-memory-for-active-evidence-retrieval-in-large-language-models-165677 + searcharxiv.org/abs/2612.01614 + globalresearchspace.com 6개 이상 독립 출처; 직접 URL 접근 불가)
+
 ## 2026-12-05 일일 누적 추가 출처 (2건, 루프 #171)
 
 ### 한국 — 공공·행정·B2C·K-RAG·모두의AI·이음큐브·전국민AI서비스 (KT 이음큐브 × 모두의AI, 2026-12-15)
