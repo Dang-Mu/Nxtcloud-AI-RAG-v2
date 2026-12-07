@@ -1,5 +1,25 @@
 # 업데이트 로그
 
+## 2026-12-07 (일일 루프 #173)
+- **신규 사례 2건** (한국 1건 + 글로벌 1건; snippet-verified)
+
+| ID | 제목 | 도메인 | 파일 |
+|----|------|--------|------|
+| KR-2026-12-07-01 | 국사편찬위원회 × 나라지식정보 — NIPA 공공AX 과제 OCR·LLM·RAG 기반 근대 역사자료 AI 서비스 공개 (2026-12-07); 1876~1945 근대 문서 20만+ 건; 다문자(한문·일본어·필기체) 전용 AI-OCR + 역사 도메인 LLM + RAG 의미검색; TTA Recall@5 86%(자체 평가); ailab.history.go.kr | 공공·문화·역사·OCR+LLM+RAG·NIPA공공AX·나라지식정보·국사편찬위원회·근대역사자료·다문자AI-OCR·의미검색 | 04-산업별-사례.md |
+| GL-2026-12-07-01 | arXiv:2612.06892 — Reranking Misses the Bridge: GBR(Grounded-Bridge Reranking) — 멀티홉 RAG 리랭킹 실패 진단 + 훈련 불필요 브리지-패시지 복원 리랭커; Raondata(한국)×성균관대; AAAI-27; 4 리트리버×6 벤치마크 전 조합 Recall@5 1위; 미리랭킹 대비 최대 +15 Recall@5; 리스트와이즈 대비 토큰 ~3.5× 절감; 2026-12-04 | 프로덕션아키텍처·멀티홉RAG·브리지패시지리랭킹·GBR·훈련불필요·Recall@5·MuSiQue·HotpotQA·AAAI2027·Raondata·성균관대 | 02-프로덕션-아키텍처.md |
+
+- **검증 결과**: 2건 5점 자가검증 통과; snippet-verified
+  1. **KR-2026-12-07-01 (국사편찬위원회 × 나라지식정보, 2026-12-07)**: 과학기술정보통신부 + NIPA 공공AX 과제 17번 2차년도. 나라지식정보 컨소시엄이 개발. 1876~1945 근대 역사자료(한문·일본어·조선어·필기체 혼합, 20만+ 건)를 다문자 전용 AI-OCR + 역사 도메인 LLM + RAG 의미검색 체계로 개방. ailab.history.go.kr 공개 서비스. TTA 성능검증(200건) Recall@5 86%(자체 평가·독립 재현 미확인). 오류 가능성 및 법적 효력 없음 명시. snippet-verified: gosiweek.com + kcenews.kr + newstong.co.kr + supple.kr + aitimes.com + etnews.com 6개 이상 독립 출처; 직접 URL 접근 불가. 도메인 파일 중복 없음(국사편찬위원회, 나라지식정보, ailab.history.go.kr 미수록 확인). → `04-산업별-사례.md` 포티투마루×소프트웨이브2026(KR-2026-12-06-01) 뒤에 추가.
+  2. **GL-2026-12-07-01 (arXiv:2612.06892, 2026-12-04)**: "Reranking Misses the Bridge: Diagnosing Multi-Hop RAG Failures with Grounded-Bridge Reranking" — Jeewoo Yoon(Raondata·한국 AI 스타트업), Seong Choi(Raondata), Jinyoung Han(성균관대); AAAI 2027 Main Technical Track 채택. 멀티홉 질의에서 표준 리랭커가 "브리지 패시지(bridge passage)"를 선택 실패하는 문제 진단. GBR: 2단계 훈련 불필요 사후 검색 리랭커 — ① LLM으로 인용 기반 추론 체인·브리지 엔티티 도출 ② 코퍼스 명사구 인덱스 + 특이도 게이트로 브리지 패시지 그라운딩·top-k 삽입. 4개 1차 리트리버 × 6개 벤치마크 전 조합 Recall@5 1위. 미리랭킹 대비 최대 +15 Recall@5. 리스트와이즈 대비 토큰 ~3.5× 절감. snippet-verified: arxiv.org/abs/2612.06892 + arxiv.org/pdf + arxiv.org/html + github.com/jeewooyoon-raondata/GBR-AAAI27 + dev.to/igoreduardoai + syncai.news 6개 이상 독립 출처; 직접 URL 접근 불가. 도메인 파일 중복 없음(2612.06892 미수록 확인). → `02-프로덕션-아키텍처.md` GL-2026-12-06-01(Bayesian Graphical Memory) 뒤에 추가.
+
+- `sources.md`에 2개 출처 추가 (## 2026-12-07 섹션 신설, 파일 최상단)
+- `04-산업별-사례.md` KR-2026-12-07-01(국사편찬위원회×나라지식정보 근대역사자료 AI 서비스) 신규 항목 추가
+- `02-프로덕션-아키텍처.md` GL-2026-12-07-01(GBR 멀티홉RAG 브리지패시지 리랭킹) 신규 항목 추가
+- **한국 사례**: 1건 (**목표 달성**)
+- **글로벌 사례**: 1건
+- **중복 폐기**: 없음
+- **단언 톤다운**: "국내 최초" 미사용; "공공 디지털 아카이브 + RAG 연계의 국내 선행 사례" 표현 유지(1차 출처 명시 없어 톤다운 적용)
+
 ## 2026-12-06 (일일 루프 #172)
 - **신규 사례 2건** (한국 1건 + 글로벌 1건; snippet-verified)
 
