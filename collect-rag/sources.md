@@ -1,5 +1,13 @@
 # 출처 목록
 
+## 2026-12-08 일일 누적 추가 출처 (2건, 루프 #174)
+
+### 한국 — 법률·리걸테크·사내지식AI검색·문서분류자동화·자연어검색·근거원문·BKL프리즘·태평양·멘타트 (법무법인 태평양 × 멘타트, 2026-12-01)
+- [헤럴드경제 — 법무법인 태평양, 지식 검색 AI 'BKL 프리즘' 출시](https://biz.heraldcorp.com/article/10956330) · [조세금융신문 — 법무법인 태평양, AI 'BKL 프리즘' 오픈…수십 년 법률 노하우 담았다](https://www.tfmedia.co.kr/news/article.html?no=209438) · [한국경제](https://www.hankyung.com/article/202612024186i) · [주간한국](https://weekly.hankooki.com/news/articleView.html?idxno=7196740) · [아시아경제](https://view.asiae.co.kr/article/2026120208512982866) · [서플](https://supple.kr/news/cmx5fv6l4ln7hqv7i81tvuntl) · [서울경제 영문 — Bae, Kim & Lee Launches In-House Legal AI Search Tool](https://en.sedaily.com/society/2026/12/02/bae-kim-lee-launches-in-house-legal-ai-search-tool) · [네이트뉴스](https://m.news.nate.com/view/20261202n06277) — 2026-12-01 정식 오픈 · 2026-12-02 보도 · [korean][legal][enterprise-knowledge][legal-ai][ai-labeling][document-classification][semantic-search][source-grounding][bkl-prism][bae-kim-lee][mentat-ai][harvey][chatgpt-enterprise][law-firm][closed-network][expert-review][no-rag-explicit] · 법무법인 태평양(Bae, Kim & Lee) × 멘타트(Mentat AI). 로펌 사내 의견서·계약서·법률검토·선례 자료를 자연어 질의로 탐색하고 근거 원문을 함께 제시하는 AI 지식 검색 플랫폼. AI 레이블링 기반 대규모 문서 분류 자동화. 2026-09 베타 → 2026-12-01 정식 오픈. "RAG" 명시 출처 미발견 — 자연어 검색+근거 원문 구조는 RAG와 부합. (snippet-verified: 8개 이상 독립 출처; 직접 URL 접근 불가)
+
+### 글로벌 — 프로덕션아키텍처·인지왜곡인식검색단위·정서지원RAG·PsyQA·ESC·전략시퀀스·훈련불필요·Co-RAG (arXiv:2612.11526, 2026-12)
+- [arXiv:2612.11526 — Co-RAG: Cognitive-Distortion-Aware Retrieval-Augmented Generation for Emotional Support](https://arxiv.org/abs/2612.11526) — 2026-12 제출 · cs.CL · cs.AI · [architecture][rag-retrieval-unit][emotional-support-conversation][cognitive-distortion][support-strategy-sequence][psyqa][lightrag][naive-rag][training-free][domain-specific-indexing][mental-health][counseling-ai][retrieval-unit-design][blinded-evaluation][qi-chen][dexi-liu] · Qi Chen, Dexi Liu. 정서 지원 대화(ESC)에서 "사례 전체" 대신 인지왜곡 단위(cognitive-distortion unit)+출처 증거+전략 시퀀스로 RAG 검색 항목 재정의. 왜곡 인식 검색 → 전략 시퀀스 가이드. 도메인 특화 파인튜닝 불필요. PsyQA 자동 평가 + 블라인드 평가 2개 생성기 × 3개 데이터셋에서 Naive-RAG·LightRAG 대비 우위. (snippet-verified: arxiv.org/abs/2612.11526 + arxiv.org/html/2612.11526 + arxiv.org/pdf/2612.11526 + arxivsignals.io/papers/2612.11526 + zerohour.day + syncai.news 6개 이상 독립 출처; 직접 URL 접근 불가)
+
 ## 2026-12-07 일일 누적 추가 출처 (2건, 루프 #173)
 
 ### 한국 — 공공·문화·역사·OCR+LLM+RAG·NIPA공공AX·나라지식정보·국사편찬위원회·근대역사자료·다문자AI-OCR·의미검색 (국사편찬위원회 × 나라지식정보, 2026-12-07)
