@@ -1,5 +1,28 @@
 # 업데이트 로그
 
+## 2026-12-09 (일일 루프 #175)
+- **신규 사례 3건** (한국 2건 + 글로벌 1건; snippet-verified)
+
+| ID | 제목 | 도메인 | 파일 |
+|----|------|--------|------|
+| KR-2026-12-09-01 | 비드래프트 ColdWeight — 추론 시점 사실 추출·연결로 RAG 대비 한국어 지식 QA +17.6점; MultiLoKo RAG top-5 대비 67.2점; 모델 재학습 없는 추론 시점 개입; Darwin-35B; NVIDIA DGX Spark; 2026-12-09 | 프로덕션아키텍처·RAG대안·추론시점사실주입·ColdWeight·비드래프트·VIDRAFT·한국어지식QA·MultiLoKo·KorQuAD | 02-프로덕션-아키텍처.md |
+| KR-2026-12-09-02 | 포티투마루 K-DEX 2026 — 방산 특화 LLM42-DEF(자기증류학습·방산 지식 2배·내부망) + 군수 교범 RAG 기반 AHAI 솔루션; 고양 킨텍스; 2026-12-08~11 | 공공·국방·방산특화LLM·LLM42-DEF·AHAI·군수데이터RAG·교범자연어조회·출처표시·K-DEX2026·포티투마루 | 04-산업별-사례.md |
+| GL-2026-12-09-01 | arXiv:2612.12984 — Biolab at TREC 2026 RAG Track: 클레임 추출 vs 원문 비교; GPT-5.6 Terra(원문) > Gemma 4 31B(클레임) 119개 중 116개; 생성기 품질 > 증거 형식; LLM judge 일관성 한계; Yun Wang; cs.IR; 2026-12-08 | 프로덕션아키텍처·TREC2026RAG·증거형식비교·클레임추출·생성기선택·LLMjudge순서일관성·GPT5.6Terra·Gemma4 | 02-프로덕션-아키텍처.md |
+
+- **검증 결과**: 3건 5점 자가검증 통과; snippet-verified
+  1. **KR-2026-12-09-01 (비드래프트 ColdWeight, 2026-12-09)**: 비드래프트(VIDRAFT)가 추론 시점 사실 주입 아키텍처 'ColdWeight'를 공개. 모델 재학습 없이 한국어 지식 정답률을 대폭 향상. MultiLoKo 한국어 Exact Match: RAG top-5 대비 49.6점 → 67.2점(+17.6점). KorQuAD 1.0: 단독 14.0% → 81.2%. MultiLoKo 전체: 단독 17.2% → 80.6%(비교 조건 상이, 직접 비교 주의). 모든 수치는 비드래프트 자체 평가. 단언("4.7배 향상") 출처 표현 그대로 사용하되 자체 평가·독립 재현 미확인 명시. snippet-verified: zdnet.co.kr + dev.to(2건) + wpnews.pro + pulseaugur.com + promppy.com + huggingface.co 7개 이상 독립 출처; 직접 URL 접근 불가. 도메인 파일 중복 없음(비드래프트·ColdWeight·VIDRAFT 미수록 확인). → `02-프로덕션-아키텍처.md` GL-2026-12-08-01(Co-RAG) 뒤에 추가.
+  2. **KR-2026-12-09-02 (포티투마루 K-DEX 2026, 2026-12-08~11)**: 포티투마루(42MARU)가 K-DEX 2026(고양 킨텍스 제2전시장, 2026-12-08~11)에서 방산 특화 LLM42-DEF와 군수 데이터·교범 RAG 기반 AHAI 솔루션 공개. LLM42-DEF: 방산 문서 지도학습+자기증류 학습, 방산 지식 정답률 2배 이상 향상(자체 평가). AHAI: 군수 데이터·교범 자연어 질의 RAG, 출처 교범 나란히 표시. 군 현장 정식 도입 전 도입 타진 단계. KR-2026-12-06-01(소프트웨이브 2026)과 다른 행사·다른 제품 공개(AHAI 신규 발표). 단언("방산 지식 정답률 2배 이상") 자체 평가 명시. snippet-verified: itdaily.kr + businesskorea.co.kr + epnc.co.kr + fnnews.com + zdnet.co.kr + weekly.hankooki.com + segye.com + asiae.co.kr + sandtimes.co.kr 9개 이상 독립 출처; 직접 URL 접근 불가. 도메인 파일 중복 없음(K-DEX·AHAI 미수록 확인). → `04-산업별-사례.md` KR-2026-12-07-01(국사편찬위원회×나라지식정보) 뒤에 추가.
+  3. **GL-2026-12-09-01 (arXiv:2612.12984, 2026-12-08)**: "Biolab at TREC 2026 RAG Track: Evidence Preparation and Generator Choice After Retrieval" — Yun Wang. TREC 2026 RAG Track 출품. 검색·리랭킹 고정, 생성기(GPT-5.6 Terra vs Gemma 4 31B) × 증거 형식(원문 vs 클레임 추출) 교차 실험. 클레임 추출 형식이 두 생성기 모두에서 선호(비슷한 margin). 그러나 생성기 품질이 증거 형식보다 결정적: GPT-5.6 Terra(원문) > Gemma 4 31B(클레임) 119개 중 116개. LLM judge 순서 일관성 한계 발견. snippet-verified: arxiv.org/abs/2612.12984 + arxiv.org/pdf/2612.12984 + arxivsignals.io/papers/2612.12984 + chatpaper.com/paper/390222 4개 이상 독립 출처; 직접 URL 접근 불가. 도메인 파일 중복 없음(2612.12984 미수록 확인). → `02-프로덕션-아키텍처.md` KR-2026-12-09-01 뒤에 추가.
+
+- `sources.md`에 3개 출처 추가 (## 2026-12-09 섹션 신설, 파일 최상단)
+- `02-프로덕션-아키텍처.md` KR-2026-12-09-01(비드래프트 ColdWeight 추론 시점 사실 주입 RAG 대안 아키텍처) 신규 항목 추가
+- `02-프로덕션-아키텍처.md` GL-2026-12-09-01(Biolab TREC 2026 RAG 클레임추출 vs 원문 비교) 신규 항목 추가
+- `04-산업별-사례.md` KR-2026-12-09-02(포티투마루 K-DEX 2026 AHAI 군수 데이터 RAG) 신규 항목 추가
+- **한국 사례**: 2건 (**목표 달성**)
+- **글로벌 사례**: 1건
+- **중복 폐기**: 없음
+- **단언 톤다운**: "방산 지식 정답률 2배 이상"·"4.7배 향상" → 자체 평가·독립 재현 미확인 명시
+
 ## 2026-12-08 (일일 루프 #174)
 - **신규 사례 2건** (한국 1건 + 글로벌 1건; snippet-verified)
 
