@@ -1458,3 +1458,20 @@ towardsdatascience agentic RAG failure modes, tensoria.fr, promptql.io 종합:
 - **주요 지적**: 빠른 산업 채택에도 불구하고 (1) 일관된 평가 방법론 부재, (2) 아키텍처 파편화, (3) 신뢰성 리스크 미해결이 세 가지 핵심 공백으로 남아 있음.
 - **실무 시사점**: 이 도메인에서 이미 관찰되는 실패 모드(retrieval thrash·context bloat·multi-hop 가정 오류)를 POMDP 제어 문제로 재구성하면, per-turn cap·confidence-based stopping이 결국 정책 제약(policy constraint)임을 체계적으로 설명할 수 있다.
 - **출처**: [arXiv 2603.07379](https://arxiv.org/abs/2603.07379)
+
+#### KR-2026-12-10-01 | arXiv:2612.16400 — B-MEM: 신념 기반 절차적 지식 사용으로 에이전트 RAG 환각 차단 (2026-12-10) [한국]
+
+> **"B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents"**
+> arXiv:2612.16400 · cs.AI · 2026-12-10 제출
+> Minsung Kim, Kyungjune Baek, Jangwon Suh, Hyunjung Shim (SNU Machine Intelligence Lab, 서울대학교·연세대학교)
+
+- **문제**: 기존 RAG 에이전트가 절차적 지식(how-to 스킬)을 검색할 때 컨텍스트에 직접 주입(direct injection)하면 에이전트가 현재 상태에서 불필요하거나 실행 불가능한 절차를 수행하는 오류 발생. 환경 상태와 무관하게 검색된 절차를 맹목적으로 따르는 "절차 추종 오류(procedural hallucination)" 문제.
+- **방법**: 신념(belief) 상태를 기반으로 검색된 스킬을 평가·적응하는 B-MEM(Belief-grounded Memory) 프레임워크 제안. 에이전트가 현재 환경 상태(belief)에 대한 추론을 거쳐 검색된 절차적 지식의 적용 가능성을 판단 후 실행.
+- **스택**: B-MEM 프레임워크 (신념 상태 기반 절차적 지식 평가 + 적응형 RAG). ALFWorld(텍스트 기반 가정 환경) + WebShop(웹 쇼핑 에이전트) 평가.
+- **결과**:
+  - ALFWorld: **98.8%** 성공률
+  - WebShop: **90.3** 점수
+  - ※ 모든 수치는 저자 자체 평가이며 독립 재현 미확인.
+- **코드**: [github.com/kms0805/B-Mem](https://github.com/kms0805/B-Mem) (공개)
+- **의의**: "RAG에서 검색된 지식을 에이전트가 현재 상태 맥락에서 비판적으로 평가해야 한다"는 에이전트 RAG 설계 원칙을 제안. 환경 인식 없는 직접 주입 RAG의 한계를 극복하는 신념 상태 기반 접근. SNU·연세대 한국 연구팀이 에이전틱 RAG 핵심 문제를 정의하고 평가 프레임워크를 공개한 사례.
+- **출처**: [arXiv:2612.16400 — B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents](https://arxiv.org/abs/2612.16400) · [arXiv HTML](https://arxiv.org/html/2612.16400) · [GitHub kms0805/B-Mem](https://github.com/kms0805/B-Mem) · [HuggingFace Papers](https://huggingface.co/papers/2612.16400) · [ArXivSignals](https://arxivsignals.io/papers/2612.16400) · [aipapers.ai](https://aipapers.ai) (2026-12-10 제출 · cs.AI · snippet-verified: arxiv.org/abs/2612.16400 + arxiv.org/html/2612.16400 + github.com/kms0805/B-Mem + huggingface.co/papers/2612.16400 + arxivsignals.io + aipapers.ai 6개 이상 독립 출처; 직접 URL 접근 불가)

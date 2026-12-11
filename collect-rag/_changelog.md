@@ -1,5 +1,28 @@
 # 업데이트 로그
 
+## 2026-12-11 (일일 루프 #177)
+- **신규 사례 3건** (한국 2건 + 글로벌 1건; snippet-verified)
+
+| ID | 제목 | 도메인 | 파일 |
+|----|------|--------|------|
+| KR-2026-12-11-01 | 에이아이티스토리 × 고려대의료원 — 환자안전관리규정 AI 챗봇; 안암·구로·안산 3개 병원; 금융 RAG 엔진 의료 도메인 적용; 조항 미발견 시 환각 차단; 내부망 전용; 2027-02 말 완료 목표 | 의료·규정RAG·환각차단·내부망·금융→의료이전·에이아이티스토리·고려대의료원·휴니버스글로벌 | 04-산업별-사례.md |
+| GL-2026-12-07-01 | arXiv:2612.10638 — 학생 인식 증류: 리트리버-학생 불일치를 조인트 파인튜닝으로 해결; PopQA+HotPotQA perplexity 개선; cs.CL; 2026-12-07 | 프로덕션아키텍처·RAG증류·리트리버학생불일치·조인트파인튜닝·학생인식리트리버·경량모델RAG | 02-프로덕션-아키텍처.md |
+| KR-2026-12-10-01 | arXiv:2612.16400 — B-MEM: 신념 기반 절차적 지식 사용; ALFWorld 98.8%·WebShop 90.3; SNU Machine Intelligence Lab; cs.AI; 2026-12-10 | 에이전트·툴유즈·MCP·신념기반RAG·절차적지식·에이전트RAG·SNU·B-MEM·ALFWorld·WebShop | 03-에이전트-툴유즈-MCP.md |
+
+- **검증 결과**: 3건 5점 자가검증 통과; snippet-verified
+  1. **KR-2026-12-11-01 (에이아이티스토리 × 고려대의료원, 2026-12-11)**: 에이아이티스토리가 고려대학교의료원(안암·구로·안산 3개 병원) 대상 환자안전관리규정 AI 챗봇 구축 사업 수주. 주사업자 휴니버스글로벌(IT 인프라·데이터), 에이아이티스토리(챗봇 개발·운영). 금융권에서 검증한 RAG 엔진을 의료 규정 도메인에 적용. 조항 미발견 시 환각 차단 메커니즘, 내부망 전용 운영. 2027-02 말 완료 목표. 단언("최초", "유일" 등) 없음 — 톤다운 불필요. snippet-verified: supple.kr + news.nate.com + sportalkorea.com 3개 이상 독립 출처; 직접 URL 접근 불가. 도메인 파일 중복 없음(에이아이티스토리·고려대의료원·환자안전관리규정AI챗봇 미수록 확인). → `04-산업별-사례.md` arXiv:2609.03454(숙명여대·KENTECH 선택적RAG) 뒤에 추가.
+  2. **GL-2026-12-07-01 (arXiv:2612.10638, 2026-12-07)**: "Student-Aware Distillation for Retrieval-Augmented Generation via Joint Fine-Tuning" (cs.CL, cs.AI). 교사 모델에 최적화된 리트리버가 학생 모델에 맞지 않는 "리트리버-학생 불일치" 문제를 조인트 증류 목적함수로 해결. 리트리버와 학생 LLM 동시 파인튜닝. PopQA + HotPotQA에서 perplexity 개선(자체 평가). 저자 정보 직접 확인 불가 — snippet-verified. 단언 없음. snippet-verified: arxiv.org/abs/2612.10638 + arxiv.org/html/2612.10638 + readsearch.ai + arxivsignals.io + syncai.news + aimodels.fyi 6개 이상 독립 출처; 직접 URL 접근 불가. 도메인 파일 중복 없음(2612.10638 미수록 확인). → `02-프로덕션-아키텍처.md` GL-2026-12-08-02(Noesis) 뒤, "이 도메인의 공통 패턴" 직전에 추가.
+  3. **KR-2026-12-10-01 (arXiv:2612.16400, 2026-12-10)**: "B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents" (cs.AI). Minsung Kim et al. (SNU Machine Intelligence Lab). 에이전트 RAG에서 직접 컨텍스트 주입이 불필요/불가능한 절차 수행을 유발하는 문제를 신념 상태 기반 절차적 지식 평가·적응으로 해결. ALFWorld 98.8%·WebShop 90.3(자체 평가). GitHub 공개(github.com/kms0805/B-Mem). 모든 수치 자체 평가·독립 재현 미확인 명시. snippet-verified: arxiv.org/abs/2612.16400 + arxiv.org/html/2612.16400 + github.com/kms0805/B-Mem + huggingface.co/papers/2612.16400 + arxivsignals.io + aipapers.ai 6개 이상 독립 출처; 직접 URL 접근 불가. 도메인 파일 중복 없음(2612.16400·B-MEM 미수록 확인). → `03-에이전트-툴유즈-MCP.md` 참조 논문 최하단(SoK: Agentic RAG 뒤)에 추가.
+
+- `sources.md`에 3개 출처 추가 (## 2026-12-11 섹션 신설, 파일 최상단)
+- `04-산업별-사례.md` KR-2026-12-11-01(에이아이티스토리×고려대의료원 환자안전규정 RAG 챗봇) 신규 항목 추가
+- `02-프로덕션-아키텍처.md` GL-2026-12-07-01(arXiv:2612.10638 학생 인식 조인트 증류 RAG) 신규 항목 추가
+- `03-에이전트-툴유즈-MCP.md` KR-2026-12-10-01(arXiv:2612.16400 B-MEM 신념 기반 에이전트 RAG) 신규 항목 추가
+- **한국 사례**: 2건 (**목표 달성**)
+- **글로벌 사례**: 1건
+- **중복 폐기**: 없음
+- **단언 톤다운**: 없음 (모든 수치 자체 평가·독립 재현 미확인으로 명시)
+
 ## 2026-12-10 (일일 루프 #176)
 - **신규 사례 2건** (한국 1건 + 글로벌 1건; snippet-verified)
 
