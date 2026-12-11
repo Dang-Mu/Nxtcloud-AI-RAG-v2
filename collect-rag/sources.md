@@ -1,5 +1,16 @@
 # 출처 목록
 
+## 2026-12-11 일일 누적 추가 출처 (3건, 루프 #177)
+
+### 한국 — 의료·규정RAG·환각차단·내부망·금융→의료이전·에이아이티스토리·고려대의료원·휴니버스글로벌 (에이아이티스토리 × 고려대의료원, 2026-12-11)
+- [서플뉴스 — 에이아이티스토리, 고려대의료원에 'AI 환자안전관리 규정 챗봇' 공급](https://supple.kr/news/cmxir9epl9c59vrxhcvpwptf1) · [네이트뉴스](https://news.nate.com/view/20261211n27254) · [스포탈코리아](https://sportalkorea.com) — 2026-12-11 보도 · [korean][medical][patient-safety][rag-regulation][hallucination-block][internal-network][finance-to-medical-transfer][ai-chatbot][ai-tistory][korea-university-medical-center][univers-global][closed-network][february-2027-target][3-hospitals][anam-guro-ansan] · 에이아이티스토리 × 고려대의료원. 고려대학교의료원(안암·구로·안산 3개 병원) 환자안전관리규정 AI 챗봇 구축. 금융권 검증 RAG 엔진을 의료 규정 도메인에 적용. 조항 미발견 시 환각 차단, 내부망 전용 운영. 2027-02 말 완료 목표. (snippet-verified: supple.kr + news.nate.com + sportalkorea.com 3개 이상 독립 출처; 직접 URL 접근 불가)
+
+### 글로벌 — 프로덕션아키텍처·RAG증류·리트리버학생불일치·조인트파인튜닝·학생인식리트리버·경량모델RAG (arXiv:2612.10638, 2026-12-07)
+- [arXiv:2612.10638 — Student-Aware Distillation for Retrieval-Augmented Generation via Joint Fine-Tuning](https://arxiv.org/abs/2612.10638) · [arXiv HTML](https://arxiv.org/html/2612.10638) · [readsearch.ai](https://readsearch.ai) · [ArXivSignals](https://arxivsignals.io/papers/2612.10638) · [syncai.news](https://syncai.news) · [aimodels.fyi](https://aimodels.fyi) — 2026-12-07 제출 · cs.CL · cs.AI · [architecture][rag-distillation][retriever-student-mismatch][joint-fine-tuning][student-aware-retriever][lightweight-rag][knowledge-distillation][popqa][hotpotqa][perplexity][teacher-student][retriever-optimization][joint-objective] · 저자 미확인. 교사 LLM에 최적화된 리트리버가 학생 LLM에 맞지 않는 "리트리버-학생 불일치" 문제를 조인트 증류 목적함수로 해결. 리트리버와 학생 LLM 동시 파인튜닝. PopQA + HotPotQA perplexity 개선(자체 평가). (snippet-verified: arxiv.org/abs/2612.10638 + arxiv.org/html/2612.10638 + readsearch.ai + arxivsignals.io + syncai.news + aimodels.fyi 6개 이상 독립 출처; 직접 URL 접근 불가)
+
+### 한국 — 에이전트·툴유즈·MCP·신념기반RAG·절차적지식·에이전트RAG·SNU·B-MEM·ALFWorld·WebShop (arXiv:2612.16400, 2026-12-10)
+- [arXiv:2612.16400 — B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents](https://arxiv.org/abs/2612.16400) · [arXiv HTML](https://arxiv.org/html/2612.16400) · [GitHub kms0805/B-Mem](https://github.com/kms0805/B-Mem) · [HuggingFace Papers](https://huggingface.co/papers/2612.16400) · [ArXivSignals](https://arxivsignals.io/papers/2612.16400) · [aipapers.ai](https://aipapers.ai) — 2026-12-10 제출 · cs.AI · [korean][agent][tool-use][belief-grounded][procedural-memory][b-mem][rag-agent][procedural-hallucination][alfworld][webshop][snu][kaist][machine-intelligence-lab][minsung-kim][open-source][github][huggingface][context-injection-alternative][state-aware-rag] · Minsung Kim et al. (SNU Machine Intelligence Lab). 에이전트 RAG에서 직접 컨텍스트 주입이 불필요/불가능한 절차 수행을 유발하는 "절차 추종 오류" 문제를 신념(belief) 상태 기반 평가·적응으로 해결. ALFWorld 98.8%·WebShop 90.3(자체 평가). GitHub 공개. (snippet-verified: arxiv.org/abs/2612.16400 + arxiv.org/html/2612.16400 + github.com/kms0805/B-Mem + huggingface.co/papers/2612.16400 + arxivsignals.io + aipapers.ai 6개 이상 독립 출처; 직접 URL 접근 불가)
+
 ## 2026-12-10 일일 누적 추가 출처 (2건, 루프 #176)
 
 ### 한국 — 금융·은행LLM평가·K-BankEval·RAG기반금융문서검색·은행업무적합성·ICAIF2026·AgentFoundry·신한은행·셀렉트스타 (신한은행 × 셀렉트스타, 2026-11-15)
