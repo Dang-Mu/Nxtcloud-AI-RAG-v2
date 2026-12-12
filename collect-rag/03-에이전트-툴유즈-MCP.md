@@ -1475,3 +1475,21 @@ towardsdatascience agentic RAG failure modes, tensoria.fr, promptql.io 종합:
 - **코드**: [github.com/kms0805/B-Mem](https://github.com/kms0805/B-Mem) (공개)
 - **의의**: "RAG에서 검색된 지식을 에이전트가 현재 상태 맥락에서 비판적으로 평가해야 한다"는 에이전트 RAG 설계 원칙을 제안. 환경 인식 없는 직접 주입 RAG의 한계를 극복하는 신념 상태 기반 접근. SNU·연세대 한국 연구팀이 에이전틱 RAG 핵심 문제를 정의하고 평가 프레임워크를 공개한 사례.
 - **출처**: [arXiv:2612.16400 — B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents](https://arxiv.org/abs/2612.16400) · [arXiv HTML](https://arxiv.org/html/2612.16400) · [GitHub kms0805/B-Mem](https://github.com/kms0805/B-Mem) · [HuggingFace Papers](https://huggingface.co/papers/2612.16400) · [ArXivSignals](https://arxivsignals.io/papers/2612.16400) · [aipapers.ai](https://aipapers.ai) (2026-12-10 제출 · cs.AI · snippet-verified: arxiv.org/abs/2612.16400 + arxiv.org/html/2612.16400 + github.com/kms0805/B-Mem + huggingface.co/papers/2612.16400 + arxivsignals.io + aipapers.ai 6개 이상 독립 출처; 직접 URL 접근 불가)
+
+#### KR-2026-12-12-01 | arXiv:2611.35619 — MARO: 한국 지역 정책 보고서 멀티에이전트 RAG QA 및 평가 프로토콜 민감성 (2026-11-26) [한국]
+
+> **"MARO: Multi-Agent Retrieval-Augmented Question Answering over Korean Policy Reports and Its Protocol-Sensitive Evaluation"**
+> arXiv:2611.35619 · cs.CL · cs.AI · 2026-11-26 제출
+> Saksonita Khoeurn, In Hwan Oh, Sovandara Chhoun, Phannet Pov, Wan-Sup Cho (충북대학교, 청주)
+
+- **목적**: 국내 지자체·공공기관 발간 정책 연구보고서 245개를 대상으로, 근거 인용 가능한 멀티에이전트 RAG QA 시스템 구축 및 평가 프로토콜 민감성 연구.
+- **배경**: 한국어 지역 정책 보고서를 대상으로 한 유형화된 질문·황금 근거·무응답 항목을 포함한 벤치마크가 존재하지 않는 공백에서 출발.
+- **스택**: 5-에이전트 RAG 시스템(MARO). BGE-M3 임베딩(1,024차원) + bge-reranker-v2-m3 리랭커(top-8 청크). 142,595 벡터 인덱스. 비교: vanilla RAG, LightRAG, MARO 단순화 변형.
+- **평가**: 100개 전문가 검토 질문(10개 무응답 포함). 평가 프로토콜(채점 방식·생성기 조합)에 따라 정확도 우위가 달라지는 "프로토콜 민감성(protocol sensitivity)" 현상 확인.
+- **결과**:
+  - MARO 답변은 vanilla RAG 대비 완성도(completeness) 우위
+  - 그러나 정확도 우위는 평가 프로토콜·생성기 조합에 따라 비일관적
+  - MARO 단순화 변형 대비 최소 **3.4배** 모델 호출 증가
+  - ※ 모든 수치는 저자 자체 평가이며 독립 재현 미확인
+- **의의**: 공공·정책 도메인 RAG에서 단순 의미 유사도 검색의 한계를 5-에이전트 협력 구조로 극복하려는 접근. 평가 프로토콜(채점 방식)이 RAG 시스템의 성능 비교 결과에 결정적 영향을 미친다는 실증적 경고 — RAG 벤치마크 설계의 중요성을 재확인. 한국어 정책 보고서 도메인의 RAG 적용 체계적 연구(충북대 주도). 한국어 RAG에서 BGE-M3 멀티링구얼 임베딩의 현장 적용 사례.
+- **출처**: [arXiv:2611.35619 — MARO: Multi-Agent Retrieval-Augmented Question Answering over Korean Policy Reports](https://arxiv.org/abs/2611.35619) · [arXiv HTML](https://arxiv.org/html/2611.35619) · [ArXivSignals](https://arxivsignals.io/papers/2611.35619) · [readsearch.ai](https://readsearch.ai/paper/arxiv/2611.35619v1) · [DevFeed](https://devfeed.tech/articles/maro-multi-agent-retrieval-augmented-question-answering-over-korean-policy-reports-and-its-protocol-sensitive-evaluation-160741) · [SyncAI.news](https://syncai.news/article/maro-multi-agent-retrieval-augmented-question-answering-over-korean-policy-repor-0f4d62) · [SearchArXiv](https://searcharxiv.org/abs/2611.35619) · [ArXivLens](https://arxivlens.com/paperview/details/maro-multi-agent-retrieval-augmented-question-answering-over-korean-policy-reports-and-its-protocol-sensitive-evaluation-8cfe35ec66301287) (2026-11-26 제출 · cs.CL · cs.AI · snippet-verified: arxiv.org + arcxiv.org + arxivsignals.io + readsearch.ai + devfeed.tech + syncai.news + searcharxiv.org + arxivlens.com 8개 이상 독립 출처; 직접 URL 접근 불가)

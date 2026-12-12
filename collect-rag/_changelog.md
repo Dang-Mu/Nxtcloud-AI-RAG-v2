@@ -1,5 +1,25 @@
 # 업데이트 로그
 
+## 2026-12-12 (일일 루프 #178)
+- **신규 사례 2건** (한국 1건 + 글로벌 1건; snippet-verified)
+
+| ID | 제목 | 도메인 | 파일 |
+|----|------|--------|------|
+| KR-2026-12-12-01 | arXiv:2611.35619 — MARO: 한국 지역 정책 보고서 5-에이전트 RAG QA; 충북대; BGE-M3 임베딩; 100 전문가 검토 질문; 평가 프로토콜 민감성 실증; 2026-11-26 | 에이전트·멀티에이전트·한국어정책RAG·충북대·BGE-M3·프로토콜민감성·MARO·공공도메인 | 03-에이전트-툴유즈-MCP.md |
+| GL-2026-12-12-01 | arXiv:2612.15364 — DP-RAG: 블랙박스 RAG 공급망 이중 데이터베이스 오염 공격; 91.5% ASR; Top-k 100% 침투; cs.CR; 2026-12-09 | 프로덕션아키텍처·보안·공급망오염·블랙박스공격·DP-RAG·이중DB | 02-프로덕션-아키텍처.md |
+
+- **검증 결과**: 2건 5점 자가검증 통과; snippet-verified
+  1. **KR-2026-12-12-01 (arXiv:2611.35619 MARO, 2026-11-26)**: Saksonita Khoeurn, In Hwan Oh, Sovandara Chhoun, Phannet Pov, Wan-Sup Cho (충북대학교 Chungbuk National University). 한국 지역 정책 보고서 245개 대상 5-에이전트 RAG QA 시스템. BGE-M3 임베딩(1,024차원) + bge-reranker-v2-m3(top-8), 142,595 벡터. 100개 전문가 검토 질문(10개 무응답 포함). vanilla RAG 대비 완성도 우위; 정확도 우위는 평가 프로토콜·생성기 조합에 따라 비일관적. 단순화 변형 대비 최소 3.4배 모델 호출. 단언("최초", "유일" 등) 없음. snippet-verified: arxiv.org + arcxiv.org + arxivsignals.io + readsearch.ai + devfeed.tech + syncai.news + searcharxiv.org + arxivlens.com 8개 이상 독립 출처; 직접 URL 접근 불가. 도메인 파일 중복 없음(2611.35619·MARO 미수록 확인). → `03-에이전트-툴유즈-MCP.md` B-MEM(KR-2026-12-10-01) 뒤에 추가.
+  2. **GL-2026-12-12-01 (arXiv:2612.15364 DP-RAG, 2026-12-09)**: Renugadevi N, Vignesh Kumar Kembu, Antonino Nocera, Mitul Bhavesh Sheth, Vinod P. 블랙박스 RAG 공급망 오염 프레임워크. 병렬 클린·오염 벡터 스토어(이중 데이터베이스). 세 가지 오염: 키워드 스터핑·자원 소진·유니코드 조작. 9.6% 적대적 문서 비율 → Top-k 100% 침투, ASR 91.5%, 평균 오염 순위 1.4(자체 보고). 교차 모델 패밀리 ASR 90%(자체 보고). 모든 수치 저자 자체 보고·독립 재현 미확인. 단언("91.5%", "100%") → 저자 자체 보고 명시. snippet-verified: arxiv.org/abs/2612.15364 + arxiv.org/html/2612.15364 + arcxiv.org + arxivsignals.io + readsearch.ai + syncai.news + sinoxiv.napstic.cn + hypepaper.app 8개 이상 독립 출처; 직접 URL 접근 불가. 도메인 파일 중복 없음(2612.15364·DP-RAG 공급망 오염 미수록 확인; 기수록된 DP-RAG 2609.27406은 차등프라이버시 별개 논문). → `02-프로덕션-아키텍처.md` GL-2026-12-07-01(학생 인식 증류) 뒤에 추가.
+
+- `sources.md`에 2개 출처 추가 (## 2026-12-12 섹션 신설, 파일 최상단)
+- `03-에이전트-툴유즈-MCP.md` KR-2026-12-12-01(MARO 한국 정책 보고서 5-에이전트 RAG) 신규 항목 추가
+- `02-프로덕션-아키텍처.md` GL-2026-12-12-01(DP-RAG 블랙박스 공급망 오염 공격) 신규 항목 추가
+- **한국 사례**: 1건 (**목표 달성**)
+- **글로벌 사례**: 1건
+- **중복 폐기**: 없음 (DP-RAG arXiv:2612.15364는 기수록 DP-RAG arXiv:2609.27406와 별개 논문 — 차등프라이버시 vs 공급망오염)
+- **단언 톤다운**: "91.5%", "100%", "90%", "3.4배" 모두 저자 자체 보고·독립 재현 미확인으로 명시
+
 ## 2026-12-11 (일일 루프 #177)
 - **신규 사례 3건** (한국 2건 + 글로벌 1건; snippet-verified)
 
