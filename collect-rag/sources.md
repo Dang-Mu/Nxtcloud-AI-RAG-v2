@@ -1,5 +1,13 @@
 # 출처 목록
 
+## 2026-12-13 일일 누적 추가 출처 (2건, 루프 #179)
+
+### 한국 — 공공·행정·병무행정·범정부AI공통기반·에이전트·CLOVAStudio·삼성SDSFabriX·워크메이트·인간게이팅·10만건·8종에이전트 (병무청 AI 워크메이트, 2026-12)
+- [뉴스1 — 병무청, 병무행정 전용 생성형 AI 도입…질병코드·신체등급도 안내](https://www.news1.kr/amp/diplomacy/defense-diplomacy/6250776) · [뉴스서울](https://newsseoul.co.kr/news/view/1065608421962127) · [코리아타임뉴스](https://koreatimenews.com/news/article.html?no=1223650) · [ZDNet Korea — 군 생활, 이제 AI에 묻는다](https://zdnet.co.kr/view/?no=20260928145250) · [뉴스토마토](https://newstomato.com/ReadNews.aspx?no=1309360) · [아주뉴스](https://www.ajunews.com/view/20260713094816128) — 2026-08-06 최초 발표 · 2026-12 전사 배포 · [korean][public-sector][military-manpower-administration][RAG][10만건][8-AI-agents][범정부AI공통기반][CLOVA-Studio-for-GOV][Samsung-SDS-FabriX][human-in-the-loop][complaint-draft][policy-docs][laws][manuals][disease-code][physical-grade][multilingual-translation][document-draft] · 병무청 직원 대상 내부 생성형 AI 'AI 워크메이트'. 범정부 AI 공통기반 기반 10만 건 병무행정 지식 RAG 인덱싱. 8종 업무특화 에이전트. 인간-게이팅(AI 초안→직원 검토·승인). (snippet-verified: news1.kr + newsseoul.co.kr + koreatimenews.com + zdnet.co.kr + newstomato.com + ajunews.com 6개 이상 독립 출처; 직접 URL 접근 불가)
+
+### 글로벌 — 프로덕션아키텍처·멀티모달RAG·그래프강화·통합임베딩·크로스모달·MRAGBench·UnicomAI·GMM-RAG (arXiv:2612.14382, 2026-12-09)
+- [arXiv:2612.14382 — GMM-RAG: A Cross-Modal Retrieval-Augmented Generation Framework via Graph Enhancement and Unified Multimodal Embedding](https://arxiv.org/abs/2612.14382) · [arXiv HTML](https://arxiv.org/html/2612.14382) · [arXiv PDF](https://arxiv.org/pdf/2612.14382v1) · [readsearch.ai](https://readsearch.ai/paper/arxiv/2612.14382v1) — 2026-12-09 제출 · cs.AI · [architecture][multimodal-rag][graph-enhancement][unified-multimodal-embedding][cross-modal-retrieval][mrag-bench][perspective-understanding][transformative-understanding][geographic-origin][spo-triple][community-reports][open-source][unicom-ai][wanwu-github][4.40-recall][gm-rag][gmm-rag][state-of-the-art-claim] · Jie Wang, Honghua Huang, Xi Ge, Jianhui Su, Wen Liu, Shiguo Lian (Unicom AI). 텍스트·이미지·영상 통합 임베딩 + 지식 그래프 강화 크로스-모달 RAG. MRAG-Bench 3개 태스크 자체 보고 SOTA. 그래프 강화 검색 Retrieval Recall 약 4.40% 향상(자체 보고·독립 재현 미확인). (snippet-verified: arxiv.org/abs/2612.14382 + arxiv.org/html/2612.14382 + arxiv.org/pdf/2612.14382v1 + readsearch.ai 4개 이상 독립 출처; 직접 URL 접근 불가)
+
 ## 2026-12-12 일일 누적 추가 출처 (2건, 루프 #178)
 
 ### 한국 — 에이전트·멀티에이전트·RAG·한국어정책보고서·공공도메인·충북대·BGE-M3·프로토콜민감성·MARO (arXiv:2611.35619, 2026-11-26)
