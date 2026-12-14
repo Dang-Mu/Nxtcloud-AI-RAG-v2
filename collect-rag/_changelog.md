@@ -1,5 +1,19 @@
 # 업데이트 로그
 
+## 2026-12-14 (일일 루프 #180)
+- **신규 사례 2건** (한국 1건 + 글로벌 1건; snippet-verified)
+
+| ID | 제목 | 도메인 | 파일 |
+|----|------|--------|------|
+| KR-2026-12-14-01 | 코난테크놀로지 × 대법원 법원행정처 — 재판지원 AI 시스템 4단계 구축; 하이브리드 검색+LLM+온톨로지+환각 차단; 온프레미스 완전 폐쇄망; 2025-07~2028-12; 1단계 2026-03 시범 운영; 코난 AI 서밋 2026-09-09 | 법률·한국·사법부·코난테크놀로지·대법원·온프레미스·하이브리드검색·온톨로지·환각차단·에이전틱AI | 04-산업별-사례.md |
+| GL-2026-12-14-01 | arXiv:2612.17804 — From Chatbot to Agent Fleet: 엔터프라이즈 LLM 6단계 배포 패턴 분류 체계; DPMM; NeurIPS 2026 Meta-Agents Workshop; cs.AI·cs.MA; 2026-12-11 | 프로덕션아키텍처·엔터프라이즈LLM·배포패턴·성숙도모델·멀티에이전트·거버넌스·NeurIPS2026 | 02-프로덕션-아키텍처.md |
+
+- **검증 결과**: 2건 5점 자가검증 통과; snippet-verified
+  1. **KR-2026-12-14-01 (코난테크놀로지 × 대법원, 2026-09-09)**: 코난테크놀로지(KonanTech) × 대법원 법원행정처. 사업 기간 2025-07~2028-12, 약 145억 원. 사법부 전용 LLM + 지능형 검색 엔진 기반 재판지원 AI 시스템. 하이브리드 검색 + LLM 답변 생성 + 온톨로지 기반 지식 그래프(법령·판례·문헌·주석서) + 환각 차단(기준 미달 시 재검색/답변 중단). 1단계(법률정보 검색) 2026-03 시범 운영 개시. 상용 클라우드 AI 미사용(완전 폐쇄망). 단언("최초", "유일" 등) 없음. snippet-verified: konantech.com × 2 + techsuda.com + aitimes.com + newspim.com + epnc.co.kr + globalnewsagency.kr 7개 이상 독립 출처; 직접 URL 접근 불가. 도메인 파일 중복 없음(코난테크놀로지·대법원·재판지원AI 미수록 확인). → `04-산업별-사례.md` ## 법률 > ### 한국 섹션 로앤컴퍼니 렉스팬드 AI 뒤에 추가.
+  2. **GL-2026-12-14-01 (arXiv:2612.17804 From Chatbot to Agent Fleet, 2026-12-11)**: Rudrendu Kumar Paul, Sourav Nandy. NeurIPS 2026 Workshop "Managing Agents that Manage Agents: Responsible Use of Meta-Agents". 엔터프라이즈 LLM 시스템 6단계 배포 패턴 분류 체계(챗봇→RAG 어시스턴트→워크플로 에이전트→멀티에이전트 오케스트레이션→내장형 코파일럿→자율 결정 에이전트). DPMM(Deployment Pattern Maturity Model) 제안 — 9개 지표 정성적 휴리스틱(실증 검증 완료 모델 아님 명시). 단계 건너뛰기는 관측성·감사 인프라 부재로 예측 가능한 실패 초래 주장. snippet-verified: arxiv.org/abs/2612.17804 + arxiv.org/html/2612.17804 + arxiv.org/pdf/2612.17804 + arcxiv.org + arxivsignals.io + syncai.news + the8088.com + aipapers.ai 8개 이상 독립 출처; 직접 URL 접근 불가. 도메인 파일 중복 없음(2612.17804·From Chatbot to Agent Fleet 미수록 확인). → `02-프로덕션-아키텍처.md` GL-2026-12-13-01(GMM-RAG) 뒤에 추가.
+
+- `sources.md`에 2개 출처 추가 (## 2026-12-14 섹션 신설, 파일 최상단)
+
 ## 2026-12-13 (일일 루프 #179)
 - **신규 사례 2건** (한국 1건 + 글로벌 1건; snippet-verified)
 
