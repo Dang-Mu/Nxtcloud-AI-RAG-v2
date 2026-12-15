@@ -1,5 +1,13 @@
 # 출처 목록
 
+## 2026-12-15 일일 누적 추가 출처 (2건, 루프 #181)
+
+### 한국 — 엔터프라이즈사내지식·건설업·P-GPT·RAG에이전트·문서인식·에이전트플랫폼as-a-Service·포스코DX·HL-D&I한라·AI-Fit·1300명 (포스코DX × HL D&I한라 AI Fit, 2026-12-15)
+- [헤럴드경제 — 포스코DX, HL D&I한라에 생성형 AI 공급](https://biz.heraldcorp.com/article/10969859) · [inews24](https://m.inews24.com/v/2037351) · [파이낸셜뉴스](https://www.fnnews.com/news/202612151020135308) · [ZDNet Korea](https://zdnet.co.kr/view/?no=20261215103207) · [테크월드(EPNC)](https://www.epnc.co.kr/news/articleView.html?idxno=411239) · [신아일보](https://www.shinailbo.co.kr/news/articleView.html?idxno=5095548) — 2026-12-15 보도 · [korean][enterprise][construction][p-gpt][rag-agent][document-extraction][agent-platform-as-a-service][posco-dx][hl-d&i-hanra][ai-fit][1300-employees][hybrid-rag][human-in-loop][white-label][sso][posco-group-56-companies-27000-users] · 포스코DX P-GPT 기반 AI Fit을 HL D&I한라(건설업, 임직원 1300명)에 공급. RAG 기반 사내 규정·업무 지식 에이전트 + 문서인식 에이전트. 포스코그룹 56개사·실사용자 2만7000명 규모 플랫폼의 외부 건설사 확장 사례. (snippet-verified: heraldcorp.com + inews24.com + fnnews.com + zdnet.co.kr + epnc.co.kr + shinailbo.co.kr + straightnews.co.kr + thepowernews.co.kr + sedaily.com + pointdaily.co.kr 10개 이상 독립 출처; 직접 URL 접근 불가)
+
+### 글로벌 — 프로덕션아키텍처·비영어권RAG벤치마크·인용인식·거부행동·폴란드어·멀티도메인·LLMasJudge·규칙기반평가·모델크기≠성능 (arXiv:2612.19069, 2026-12-15)
+- [arXiv:2612.19069 — PoliRAG-Bench](https://arxiv.org/abs/2612.19069) · [arXiv HTML](https://arxiv.org/html/2612.19069) · [arXiv PDF](https://arxiv.org/pdf/2612.19069) · [arcxiv.org](https://arcxiv.org/abs/2612.19069) · [ArXivSignals](https://arxivsignals.io/papers/2612.19069) — 2026-12-15 제출(arXiv ID 기준) · cs.IR · [rag-benchmark][polish][multilingual][citation-aware][refusal-behavior][multi-domain][administrative][financial][legal][encyclopedic][llm-as-judge][rule-based-eval][model-size-no-predictor][human-annotated][open-source] · 폴란드어 인용 인식·거부 행동 측정 RAG 벤치마크. 4개 도메인·6개 데이터셋·11개 모델(8B~671B). 모델 크기 단독으로는 성능 예측 불가. 비영어권 RAG 평가 체계의 선례. (snippet-verified: arxiv.org/abs/2612.19069 + arxiv.org/html/2612.19069 + arxiv.org/pdf/2612.19069 + arcxiv.org + arxivsignals.io 5개 이상 독립 출처; 직접 URL 접근 불가)
+
 ## 2026-12-14 일일 누적 추가 출처 (2건, 루프 #180)
 
 ### 한국 — 법률·사법부·코난테크놀로지·대법원법원행정처·재판지원AI·하이브리드검색·온톨로지·환각차단·온프레미스·에이전틱AI·145억원·4단계 (코난테크놀로지 × 대법원 재판지원 AI, 2026-09-09)
