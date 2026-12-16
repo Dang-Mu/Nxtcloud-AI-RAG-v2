@@ -1424,6 +1424,24 @@ RAG 기반 과학 문헌 탐색에서 검색·리랭킹·평가·필터링 단�
 - **의의**: RAG의 검색 단위를 "콘텐츠"에서 "추론 로직"으로 전환한 최초의 RL 기반 접근. KG 기반 RAG(KRAGEN, ArcRAG 등)와 달리 패턴 메모리를 외부 모듈로 분리해 재사용하는 구조가 차별점이다. 추론 집약적 도메인(법률·의료·금융 멀티홉 QA)으로의 적용 가능성이 열린다.
 - **출처**: neurips.cc/virtual/2026/poster/152560 (snippet-verified: 5회 이상 독립 검색; arXiv ID 미확인; 직접 URL 접근 불가)
 
+#### KR-2026-12-16-01 | 네이버 버드(Bird) — 에이전트N 로드맵의 소비자형 멀티서비스 AI 에이전트 정식 출시 (2026-12-16) [한국]
+
+> **네이버 AI 에이전트 '버드(Bird)' 출시 — 검색·예약·구매·길찾기를 단일 대화 흐름으로 처리**
+> 2026-12-16 정식 출시 · 네이버
+
+- **회사/팀**: 네이버
+- **목적**: 소비자(B2C) 대상 개인형 AI 에이전트 앱. 사용자가 자연어로 요청하면 에이전트가 Naver 서비스(검색·블로그·플레이스·쇼핑·예약·결제·지도·메일)를 조합해 작업을 완결하는 멀티서비스 에이전틱 RAG 플랫폼.
+- **데이터 소스**: 네이버 Search·Blog·Place·Shopping 실시간 API 데이터; 외부 서비스는 격리 브라우저 환경으로 접근.
+- **스택**: HyperCLOVA X 기반 프로덕트 네이티브 LLM(Product Native LLM) + 직접 Naver API 도구 호출 + OpenAI·Google AI 모델 태스크별 선택 활용. 소비자 앱(iOS·Android).
+- **아키텍처 특이점**:
+  - **API 직접 도구 호출(Direct API Tool Calling)**: 쇼핑·예약·결제는 네이버 자체 API를 직접 호출 — 웹 화면 스크래핑 방식 대비 속도 우위(네이버 자체 측정 일부 태스크 최대 8배 빠름). ※ 자체 측정·미독립 검증.
+  - **격리 브라우저 접근**: 외부(비-네이버) 서비스는 별도 격리 브라우저 환경에서 처리.
+  - **멀티모델 조합**: HyperCLOVA X + OpenAI + Google AI 멀티모델 조합. 태스크 특성에 따라 최적 모델 선택 — 모델 불가지론(model-agnostic) 에이전트 아키텍처.
+  - **안전 설계**: AI 보안 취약점 레드티밍(Red-teaming) 완료 후 출시. AI Safety Center(전담 AI 안전 조직) 위험 평가. 결제·예약 최종 확정 시 사용자 승인 필수(Human-in-the-loop).
+  - **에이전트N 로드맵 전개**: 네이버 AI탭(2026-06, 검색) → 쇼핑 AI 에이전트(2026-07, 커머스) → 버드(2026-12, 종합 소비자 에이전트)의 에이전트N 3단계 전개.
+- **결과·교훈**: 2026-12-16 정식 출시. 만 19세 이상 네이버 회원 대상, 단계적 초대 방식으로 사용자 확대. 직접 API 도구 호출이 범용 웹 크롤링 기반 에이전트 대비 도메인 특화 서비스 연동에서 갖는 속도·정확도 우위를 시사. 멀티모델 조합으로 단일 LLM의 한계를 보완하는 프로덕션 패턴 채택 사례.
+- **출처**: [머니투데이 — 네이버, AI 에이전트 '버드' 앱 출시](https://www.mt.co.kr/tech/2026/12/16/2026121608542431889) · [아시아경제](https://www.asiae.co.kr/article/2026121609332157977) · [byline.network](https://byline.network/2026/12/%EB%84%A4%EC%9D%B4%EB%B2%84-%EA%B0%9C%EC%9D%B8%ED%98%95-ai-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EB%B2%84%EB%93%9C-%EC%B6%9C%EC%8B%9C%EA%B2%80%EC%83%89%EB%B6%80%ED%84%B0/) · [navercorp.com 공식 보도자료](https://navercorp.com/media/pressReleasesDetail?seq=10035002) · [파이낸셜포스트](https://www.financialpost.co.kr/news/articleView.html?idxno=307113) · [서플](https://supple.kr/news/cmxpdvwj7s4zvvrxhlo59026i) · [네이트뉴스](https://m.news.nate.com/view/20261216n06636) · [뉴스1](https://www.news1.kr/it-science/internet-platform/6388261) · [데이터뉴스](https://www.datanews.co.kr/news/article.html?no=148213) · [글로벌이코노믹](https://www.g-enews.com/article/IT-Science/2026/12/202612161510238390638475ab2b_1) (2026-12-16 출시 · snippet-verified: mt.co.kr + asiae.co.kr + byline.network + navercorp.com + financialpost.co.kr + supple.kr + news.nate.com + news1.kr + datanews.co.kr + g-enews.com 10개 이상 독립 출처; 직접 URL 접근 불가)
+
 ## 이 도메인의 공통 패턴
 
 1. **"Retrieval = tool"의 일반화**. vector search든 SQL이든 web이든, LLM이 호출할 수 있는 함수로 노출하는 게 표준. MCP가 이 표준의 wire format.
