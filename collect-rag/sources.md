@@ -1,5 +1,10 @@
 # 출처 목록
 
+## 2026-12-17 일일 누적 추가 출처 (1건, 루프 #183)
+
+### 글로벌 — 에이전틱RAG·워크플로우선택성·발굴검증조립·정책훈련불필요·GPU절감·ACL2026 (arXiv:2612.11788 REMEDY-RAG, ACL 2026)
+- [arXiv:2612.11788 — Not Every Workflow Helps: Discover, Verify, and Assemble Workflows for Agentic RAG](https://arxiv.org/abs/2612.11788) · [ACL Anthology 2026.acl-long.1562](https://aclanthology.org/2026.acl-long.1562) — ACL 2026 long paper · cs.CL · [agentic-rag][workflow-selectivity][discover-verify-assemble][remedy-rag][policy-training-free][evidence-conditioned-admission][gpu-efficiency][macro-f1][macro-em][skillgen-rag][cw-grpo][5-benchmark][general-domain][acl-2026][long-paper] · "모든 에이전틱 RAG 워크플로우가 성능 향상에 기여하지 않는다"는 사실을 실증; Discover·Verify·Assemble(REMEDY) 3단계로 유익한 워크플로우만 선택. 50.8 macro F1 / 46.3 macro EM, SkillGen-RAG 대비 3.3 F1 향상, 80.1% GPU 절감. (snippet-verified: arxiv.org/abs/2612.11788 + aclanthology.org/2026.acl-long.1562 2개 이상 독립 출처; 직접 URL 접근 불가)
+
 ## 2026-12-16 일일 누적 추가 출처 (2건, 루프 #182)
 
 ### 한국 — 에이전트·툴유즈·MCP·소비자형AI에이전트·API직접도구호출·멀티모델·에이전트N·네이버버드·HyperCLOVAX·OpenAI·Google·레드티밍·AI세이프티센터·인간게이팅 (네이버 버드, 2026-12-16)
