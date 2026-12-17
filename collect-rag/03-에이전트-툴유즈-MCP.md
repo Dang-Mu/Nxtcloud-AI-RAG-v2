@@ -1494,6 +1494,22 @@ towardsdatascience agentic RAG failure modes, tensoria.fr, promptql.io 종합:
 - **의의**: "RAG에서 검색된 지식을 에이전트가 현재 상태 맥락에서 비판적으로 평가해야 한다"는 에이전트 RAG 설계 원칙을 제안. 환경 인식 없는 직접 주입 RAG의 한계를 극복하는 신념 상태 기반 접근. SNU·연세대 한국 연구팀이 에이전틱 RAG 핵심 문제를 정의하고 평가 프레임워크를 공개한 사례.
 - **출처**: [arXiv:2612.16400 — B-MEM: Belief-Grounded Procedural Knowledge Use for LLM Agents](https://arxiv.org/abs/2612.16400) · [arXiv HTML](https://arxiv.org/html/2612.16400) · [GitHub kms0805/B-Mem](https://github.com/kms0805/B-Mem) · [HuggingFace Papers](https://huggingface.co/papers/2612.16400) · [ArXivSignals](https://arxivsignals.io/papers/2612.16400) · [aipapers.ai](https://aipapers.ai) (2026-12-10 제출 · cs.AI · snippet-verified: arxiv.org/abs/2612.16400 + arxiv.org/html/2612.16400 + github.com/kms0805/B-Mem + huggingface.co/papers/2612.16400 + arxivsignals.io + aipapers.ai 6개 이상 독립 출처; 직접 URL 접근 불가)
 
+#### GL-2026-12-17-01 | arXiv:2612.11788 — REMEDY-RAG: 에이전틱 RAG에서 유익한 워크플로우만 발굴·검증·조립 (ACL 2026)
+
+> **"Not Every Workflow Helps: Discover, Verify, and Assemble Workflows for Agentic RAG"**
+> arXiv:2612.11788 · cs.CL · ACL 2026 long paper (aclanthology.org/2026.acl-long.1562)
+> 발표: ACL 2026 (long paper, snippet-verified)
+
+- **문제**: 에이전틱 RAG 워크플로우(다단계 검색·재작성·재랭킹 조합)가 모든 쿼리에 성능 향상을 보장하지 않음. 불필요하거나 역효과를 내는 워크플로우를 무분별하게 적용하면 오히려 정확도 하락 및 계산 비용 급증.
+- **방법**: **REMEDY-RAG** — 발굴(Discover)·검증(Verify)·조립(Assemble) 3단계로 워크플로우를 선택적으로 적용. 정책 훈련(policy training) 없이도 작동하며, 근거 조건부 허가(evidence-conditioned admission) 메커니즘이 글로벌 이득 검증 이후에도 추가적 가치를 제공.
+- **스택**: 에이전틱 RAG 워크플로우 프레임워크(Discover·Verify·Assemble), 5개 일반 도메인 벤치마크 평가. 비교 대상: SkillGen-RAG, CW-GRPO 등.
+- **결과** (저자 자체 평가, 독립 재현 미확인):
+  - **50.8 macro F1 / 46.3 macro EM** (executor frozen 조건)
+  - **SkillGen-RAG 대비 3.3 macro F1 포인트 향상** (5개 일반 도메인 벤치마크 평균)
+  - **80.1% GPU 시간 절감** vs CW-GRPO (27.8 GPU-hours vs 139.8 GPU-hours)
+- **의의**: "모든 워크플로우를 적용하는 것이 최선이 아니다"라는 반직관적 사실을 실증. 에이전틱 RAG 설계에서 워크플로우 선택성(selectivity)이 성능과 비용 모두에 결정적임을 ACL 2026 long paper로 공식화. 정책 훈련 없이도 워크플로우 발굴·검증이 가능함을 보여주는 경량 접근법.
+- **출처**: [arXiv:2612.11788 — Not Every Workflow Helps](https://arxiv.org/abs/2612.11788) · [ACL Anthology 2026.acl-long.1562](https://aclanthology.org/2026.acl-long.1562) (ACL 2026 long paper · snippet-verified: arxiv.org/abs/2612.11788 + aclanthology.org/2026.acl-long.1562 2개 이상 독립 출처; 직접 URL 접근 불가)
+
 #### KR-2026-12-12-01 | arXiv:2611.35619 — MARO: 한국 지역 정책 보고서 멀티에이전트 RAG QA 및 평가 프로토콜 민감성 (2026-11-26) [한국]
 
 > **"MARO: Multi-Agent Retrieval-Augmented Question Answering over Korean Policy Reports and Its Protocol-Sensitive Evaluation"**
