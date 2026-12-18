@@ -1,5 +1,13 @@
 # 출처 목록
 
+## 2026-12-18 일일 누적 추가 출처 (2건, 루프 #184)
+
+### 한국 — 에이전트·툴유즈·MCP·공공부문·RAG+MCP연동·솔트룩스·KT이음큐브·모두의AI·공공AI에이전트·비정형문서구조화·온프레미스하이브리드 (솔트룩스 × KT 이음큐브, 2026-12-16)
+- ZDNet Korea · EPNC(테크월드) · MSN · 인공지능신문 · 디지털투데이 · 네이트뉴스 · 한스경제 · ziksir.com — 2026-12-16 보도 · [korean][public-sector][rag+mcp][saltlux][kt-eumcube][moduai][public-ai-agent][document-studio][knowledge-studio][agent-studio][lucia-on][on-premise][hybrid-deployment][civil-servant-ai][national-portal-search][narajangteo][benefits-notification][civil-counseling][mcp-protocol][enterprise-rag][2027-expansion] · 솔트룩스가 KT 이음큐브 플랫폼 내 공공 AI 에이전트 컴포넌트를 개발·운영. 도큐먼트 스튜디오(문서 구조화)+날리지 스튜디오(의미·관계)+에이전트 스튜디오(MCP 연계)+루시아 온(내부망 어플라이언스) 4단 RAG+MCP 스택. 국민비서 민원상담·혜택알리미·나라장터 입찰공고 검색·제안요청서 요약 3개 서비스 운영. 2027년 서비스 확대 예정. (snippet-verified: ZDNet Korea + EPNC/테크월드 + MSN + 인공지능신문 + 디지털투데이 + 네이트뉴스 + 한스경제 + ziksir.com 8개 이상 독립 출처; 직접 URL 접근 불가)
+
+### 글로벌 — 프로덕션아키텍처·인과추론·SCM·구조적인과모델·레짐의존최적화·RAG파이프라인최적화·청킹전략·LM선택·반사실분석·비용공정성지연·Amazon (arXiv:2612.26285, 2026-12-16)
+- [arXiv:2612.26285 — Optimizing RAG Performance through Regime-Dependent Causal Modeling](https://arxiv.org/abs/2612.26285) · [arXiv PDF](https://arxiv.org/pdf/2612.26285) · [arXiv HTML](https://arxiv.org/html/2612.26285) · [ArXivSignals](https://arxivsignals.io/papers/2612.26285) · SyncAI.news · readsearch.ai · github.com/zippeurfou — 2026-12-16 제출 · cs.LG · [scm][structural-causal-model][regime-dependent][rag-optimization][discrete-architectural-choices][continuous-hyperparameters][counterfactual-analysis][covid-qa][315-configurations][lm-selection][chunking-strategy][constrained-optimization][latency-cost-fairness][amazon][interpretable-optimization][causal-reasoning][pipeline-tuning][black-box-grid-search] · Wioletta Stobieniecka 외 5인(Amazon). RAG 파이프라인을 SCM(구조적 인과 모델)로 모델링; 이산 선택이 운영 레짐 R=(Rc, Rr)을 정의하고 연속 하이퍼파라미터가 조건부로 작동. COVID-QA 315개 구성 평가. LM 선택이 평균 향상 폭 최대, 청킹 전략이 레짐 전반 개선 기회 최광범위. 제약 인과 최적화로 지연·비용·공정성 가중 최적화 가능. (snippet-verified: arxiv.org/abs/2612.26285 + arxiv.org/pdf/2612.26285 + arxiv.org/html/2612.26285 + arxivsignals.io/papers/2612.26285 + syncai.news + readsearch.ai + github.com/zippeurfou 7개 이상 독립 출처; 직접 URL 접근 불가)
+
 ## 2026-12-17 일일 누적 추가 출처 (1건, 루프 #183)
 
 ### 글로벌 — 에이전틱RAG·워크플로우선택성·발굴검증조립·정책훈련불필요·GPU절감·ACL2026 (arXiv:2612.11788 REMEDY-RAG, ACL 2026)

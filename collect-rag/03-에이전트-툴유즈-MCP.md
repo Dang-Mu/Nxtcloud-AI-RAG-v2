@@ -1527,3 +1527,16 @@ towardsdatascience agentic RAG failure modes, tensoria.fr, promptql.io 종합:
   - ※ 모든 수치는 저자 자체 평가이며 독립 재현 미확인
 - **의의**: 공공·정책 도메인 RAG에서 단순 의미 유사도 검색의 한계를 5-에이전트 협력 구조로 극복하려는 접근. 평가 프로토콜(채점 방식)이 RAG 시스템의 성능 비교 결과에 결정적 영향을 미친다는 실증적 경고 — RAG 벤치마크 설계의 중요성을 재확인. 한국어 정책 보고서 도메인의 RAG 적용 체계적 연구(충북대 주도). 한국어 RAG에서 BGE-M3 멀티링구얼 임베딩의 현장 적용 사례.
 - **출처**: [arXiv:2611.35619 — MARO: Multi-Agent Retrieval-Augmented Question Answering over Korean Policy Reports](https://arxiv.org/abs/2611.35619) · [arXiv HTML](https://arxiv.org/html/2611.35619) · [ArXivSignals](https://arxivsignals.io/papers/2611.35619) · [readsearch.ai](https://readsearch.ai/paper/arxiv/2611.35619v1) · [DevFeed](https://devfeed.tech/articles/maro-multi-agent-retrieval-augmented-question-answering-over-korean-policy-reports-and-its-protocol-sensitive-evaluation-160741) · [SyncAI.news](https://syncai.news/article/maro-multi-agent-retrieval-augmented-question-answering-over-korean-policy-repor-0f4d62) · [SearchArXiv](https://searcharxiv.org/abs/2611.35619) · [ArXivLens](https://arxivlens.com/paperview/details/maro-multi-agent-retrieval-augmented-question-answering-over-korean-policy-reports-and-its-protocol-sensitive-evaluation-8cfe35ec66301287) (2026-11-26 제출 · cs.CL · cs.AI · snippet-verified: arxiv.org + arcxiv.org + arxivsignals.io + readsearch.ai + devfeed.tech + syncai.news + searcharxiv.org + arxivlens.com 8개 이상 독립 출처; 직접 URL 접근 불가)
+
+#### KR-2026-12-18-01 | 솔트룩스 × KT 이음큐브 — 공공 AI 에이전트 RAG+MCP 연동 운영 (2026-12-16) [한국 사례]
+
+> **솔트룩스(Saltlux), KT 이음큐브의 공공 AI 에이전트 컴포넌트 개발·운영**
+> 출처: ZDNet Korea, EPNC(테크월드), 인공지능신문, 디지털투데이 외 (2026-12-16 보도)
+
+- **회사/팀**: 솔트룩스(Saltlux) — 국내 AI 솔루션 기업. KT 이음큐브(정부 'AI 컴퓨팅 센터' 사업) 협력사로서 공공 AI 에이전트 컴포넌트를 개발·운영.
+- **목적**: 행정·공공 데이터를 AI 에이전트로 연결하는 '모두의 AI' 국가 이니셔티브의 에이전트 서비스 구현. 국민비서 민원상담, 혜택알리미, 나라장터 입찰공고 검색 및 제안요청서 요약 세 가지 서비스 제공.
+- **데이터 소스**: 공공기관 비정형 문서(공문·보고서·입찰공고 등), 나라장터 입찰 DB, 국민 대상 복지·행정 서비스 데이터.
+- **스택**: 도큐먼트 스튜디오(비정형 문서 구조화) + 날리지 스튜디오(의미·관계 그래프 구축) + 에이전트 스튜디오(업무시스템 MCP 연계) + 루시아 온(내부망 AI 어플라이언스). MCP 프로토콜로 공공기관 업무시스템과 AI 에이전트를 연결.
+- **아키텍처 특이점**: 비정형 공공 문서를 구조화하는 "도큐먼트 스튜디오" → 의미·관계 추출하는 "날리지 스튜디오" → MCP 기반 업무시스템 연계 "에이전트 스튜디오"의 3단계 RAG 파이프라인. 내부망 환경에서도 운영 가능한 온프레미스 어플라이언스(루시아 온) 병행 제공. 2027년부터 공공 AI 에이전트 서비스 확대 예정.
+- **결과·교훈**: KT 이음큐브 플랫폼 내 공공 AI 에이전트 서비스 운영 중. 비정형 공공 문서 처리와 MCP 기반 기관 시스템 연결을 통합한 한국 공공부문 RAG+에이전트 아키텍처 사례. 데이터 주권·보안 요건이 강한 공공 도메인에서 온프레미스 어플라이언스와 클라우드 에이전트 플랫폼을 병행하는 하이브리드 운영 모델이 실용적임을 시사.
+- **출처**: ZDNet Korea · EPNC(테크월드) · MSN · 인공지능신문 · 디지털투데이 · 네이트뉴스 · 한스경제 · ziksir.com (2026-12-16 보도 · snippet-verified: ZDNet Korea + EPNC/테크월드 + MSN + 인공지능신문 + 디지털투데이 + 네이트뉴스 + 한스경제 + ziksir.com 8개 이상 독립 출처; 직접 URL 접근 불가)
