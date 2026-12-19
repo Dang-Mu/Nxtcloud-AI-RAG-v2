@@ -1540,3 +1540,48 @@ towardsdatascience agentic RAG failure modes, tensoria.fr, promptql.io 종합:
 - **아키텍처 특이점**: 비정형 공공 문서를 구조화하는 "도큐먼트 스튜디오" → 의미·관계 추출하는 "날리지 스튜디오" → MCP 기반 업무시스템 연계 "에이전트 스튜디오"의 3단계 RAG 파이프라인. 내부망 환경에서도 운영 가능한 온프레미스 어플라이언스(루시아 온) 병행 제공. 2027년부터 공공 AI 에이전트 서비스 확대 예정.
 - **결과·교훈**: KT 이음큐브 플랫폼 내 공공 AI 에이전트 서비스 운영 중. 비정형 공공 문서 처리와 MCP 기반 기관 시스템 연결을 통합한 한국 공공부문 RAG+에이전트 아키텍처 사례. 데이터 주권·보안 요건이 강한 공공 도메인에서 온프레미스 어플라이언스와 클라우드 에이전트 플랫폼을 병행하는 하이브리드 운영 모델이 실용적임을 시사.
 - **출처**: ZDNet Korea · EPNC(테크월드) · MSN · 인공지능신문 · 디지털투데이 · 네이트뉴스 · 한스경제 · ziksir.com (2026-12-16 보도 · snippet-verified: ZDNet Korea + EPNC/테크월드 + MSN + 인공지능신문 + 디지털투데이 + 네이트뉴스 + 한스경제 + ziksir.com 8개 이상 독립 출처; 직접 URL 접근 불가)
+
+#### KR-2026-12-19-01 | 카카오 컨소시엄 — '톡톡박사' 전국민 AI 에이전트 (2026-12-14/15 출시) [한국 사례]
+
+> **카카오 컨소시엄, 카카오톡 기반 전국민 대상 AI 에이전트 서비스 '톡톡박사' 출시**
+> 출처: kakaocorp.com 공식 보도자료, ZDNet Korea, 파이낸셜뉴스, 비즈워치 외 (2026-12-14/15 보도)
+
+- **회사/팀**: 카카오 컨소시엄 — 카카오(카나나) + LG AI연구원(엑사원) + LG유플러스 등 15개 파트너. 과학기술정보통신부 '모두의 AI' 사업자로 선정.
+- **목적**: 5000만 카카오톡 이용자를 기반으로 한 전국민 대상 B2C AI 에이전트 서비스. 별도 앱 설치 없이 카카오톡에서 일상 생활·공공 서비스 에이전트 기능 제공.
+- **데이터 소스 / API 연동**: ① 공공기관 연계 — 행정안전부 등 4개 기관(재난문자·정부 혜택·공공시설 예약·전자증명서 120종·국민연금 조회·공공시설 예약) + 코레일(KTX 조회·예매). ② 민간 에이전트 — 루닛(건강 상담·의약품 정보)·삼쩜삼(연말정산·세금 환급)·원더풀플랫폼(돌봄). ③ 카카오 생태계 도구 — 카카오맵·카카오 선물하기·카카오 예약 직접 호출.
+- **스택**: 카카오 카나나(Kanana) 기반 프로덕트 네이티브 LLM + LG AI연구원 엑사원(EXAONE) + 카카오 도구 직접 API 호출(Kakao Tools) + 국민비서 등 공공 API 연계. 카카오톡 친구·채팅·더보기 탭 및 PC 웹 멀티채널. 2027-02부터 LG유플러스 전화 연동, LG전자 스마트TV 앱 예정.
+- **아키텍처 특이점**: "말하면 끝까지 해낸다"는 실행형 에이전트 지향 — 단순 질의응답이 아닌 열차 예매·증명서 발급 등 태스크를 대행하는 방식. 국산 AI 모델 2종(카나나+엑사원) 협력 아키텍처. 카카오 생태계 도구(카카오맵·선물하기·예약) 직접 호출로 서드파티 의존 없이 쇼핑·예약·결제 처리. 2027년부터 국산 AI 반도체 단계적 도입 계획.
+- **결과·교훈**: 2026-12-15 정식 운영 개시. 대형 메신저 플랫폼(카카오톡 5000만 이용자)을 AI 에이전트 채널로 직접 전환한 한국 최대 규모 소비자형 AI 에이전트 출시 사례. 생태계 도구 통합(카나나·카카오 생태계)이 경쟁 차별점. SKT 에이닷올·KT 이음큐브와 함께 '모두의 AI' 3파전 구도 형성.
+- **출처**: [kakaocorp.com 공식 보도자료](https://www.kakaocorp.com/page/detail/12228) · [ZDNet Korea — 정신아 "말하면 끝까지 해낸다"](https://zdnet.co.kr/view/?no=20261214161503) · [파이낸셜뉴스](https://www.fnnews.com/news/202612141146545768) · [비즈워치](https://news.bizwatch.co.kr/article/mobile/2026/12/14/0016) · [inews24](https://inews24.com/view/2037033) · [MTN](https://news.mtn.co.kr/article/2026121415363422134) · [viva100](https://viva100.com/article/20261214500938) · [byline.network](https://byline.network/2026/12/2-504/) · [wikitree](https://www.wikitree.co.kr/articles/1183186) · [한국센터뉴스](https://www.koreancenter.or.kr/news/articleView.html?idxno=1453848) (2026-12-14/15 출시 · snippet-verified: kakaocorp.com + zdnet.co.kr + fnnews.com + news.bizwatch.co.kr + inews24.com + news.mtn.co.kr + viva100.com + byline.network + wikitree.co.kr + koreancenter.or.kr 10개 이상 독립 출처; 직접 URL 접근 불가)
+
+#### GL-2026-12-19-01 | arXiv:2612.27248 — Compile-on-Read vs Compile-on-Write: 에이전틱 검색을 위한 하이브리드 컨텍스트 그래프 (KDD Agent4IR 2026)
+
+> **"Compile-on-Read or Compile-on-Write? A Hybrid Context Graph for Agentic Retrieval"**
+> arXiv:2612.27248 · cs.AI · cs.IR · KDD Agent4IR 2026 Workshop (accepted)
+> Arun Menon, Jitesh Chandra Mishra, Himanshu Gupta (PayPal — Engram 시스템 운영)
+> ※ arXiv 초록 페이지 제출일 표기(2026-10-27)와 arXiv ID(2612) 간 불일치 확인됨 — ID 기준 2026-12 제출로 판단; 직접 접근 불가로 최종 확인 미완
+
+- **문제**: 에이전트 메모리·지식 그래프를 설계할 때 "도착하는 이벤트를 즉시 합성해 그래프로 저장(Compile-on-Write)" vs "원문 이벤트를 그대로 유지하고 검색 시점에 합성(Compile-on-Read)" 중 어느 방식이 적합한가. 두 방식 모두 단독으로는 한계가 있음.
+- **방법**: 두 방식을 **대립 선택지가 아닌 계층(layers)**으로 재정의. **Engram** 하이브리드 프레임워크 제안 — ① 불변 이벤트 원장(immutable event ledger): 원문 이벤트를 변경 없이 보존, ② 재생성 가능 그래프 프로젝션(regenerable graph projection): 원장에서 언제든 재생성 가능. 출처 보존(provenance-preserving) 그래프 스키마 + 모순 인식 검색 레이어(contradiction-aware retrieval: 충돌하는 신념을 병합하지 않고 유지).
+- **스택**: Engram 하이브리드 컨텍스트 그래프 (불변 원장 + 재생성 그래프). PayPal 에이전트 플랫폼에 프로덕션 배포. Memory Retention Pack 벤치마크로 평가.
+- **결과** (snippet-verified 범위 내 — 구체적 수치 직접 접근 미확인):
+  - 피어 그래프 기반 메모리 시스템 대비 검색 품질·근거 연결·지식 업데이트 정확도에서 개선 보고 (저자 자체 평가)
+- **의의**: 에이전트 메모리 시스템에서 "COR vs COW"를 이분법이 아닌 레이어로 처리하는 설계 원칙 제시. PayPal 프로덕션 에이전트 플랫폼 배포 사례라는 실증적 맥락. 모순 신념을 병합하지 않고 유지하는 검색 레이어는 금융·규제 도메인처럼 충돌 정보가 공존하는 환경에서 중요한 설계 패턴.
+- **출처**: [arXiv:2612.27248 — Compile-on-Read or Compile-on-Write?](https://arxiv.org/abs/2612.27248) · [arXiv HTML](https://arxiv.org/html/2612.27248) · [arXiv PDF](https://arxiv.org/pdf/2612.27248) · [AI Wiki (Equal Experts)](https://aiwiki.equalexperts.ai/entries/compile-on-read-or-compile-on-write-a-hybrid-context-graph-f) · [ArXivSignals](https://arxivsignals.io/papers/2612.27248) · [AGI Hunt — PayPal Engram](https://agihunt.info/en/p/1a28806500fe67ff76976cf337f) (KDD Agent4IR 2026 · snippet-verified: arxiv.org/abs/2612.27248 + arxiv.org/html/2612.27248 + arxiv.org/pdf/2612.27248 + aiwiki.equalexperts.ai + arxivsignals.io + agihunt.info 6개 이상 독립 출처; 직접 URL 접근 불가)
+
+#### GL-2026-12-19-02 | arXiv:2612.27276 — Reflect and Retrieve: 반성 에이전트 기반 멀티모달 에이전틱 검색 (cs.IR, AWS)
+
+> **"Reflect and Retrieve: Multimodal Agentic Retrieval with Reflection and Query Agents for Document Search"**
+> arXiv:2612.27276 · cs.IR · 2026-12 (listing: 2026-12-18 cs.AI 배치)
+> Tryambak Gangopadhyay 외 5인 (Amazon Web Services)
+> ※ arXiv 초록 페이지 제출일(2026-10-29)과 arXiv ID(2612) 간 불일치 확인됨 — ID 기준 2026-12 제출로 판단; 직접 접근 불가로 최종 확인 미완
+
+- **문제**: 시각적으로 풍부한 문서(PDF, 슬라이드 등)에서 멀티모달 RAG가 한 번의 검색으로 증거를 찾지 못하는 경우, 단순 반복 검색만으로는 부족 — 어떤 증거가 부족한지를 시각적으로 추론해 추가 검색 방향을 결정해야 함.
+- **방법**: **Reflect and Retrieve** 프레임워크 — ① **Query Agent**: 초기 검색 전 쿼리 재작성·분해, ② **Reflection Agent**: 멀티모달 LLM으로 검색된 페이지 이미지를 시각적으로 추론하고, 증거 충분성 판단 → 부족하면 오케스트레이터가 타겟 추가 검색 발동. 최적 임베딩 전략·VLM은 사전 평가로 선정.
+- **스택**: Query Agent + Reflection Agent (멀티모달 LLM 기반) + 반복 검색 도구. MMDocIR·ViDoRe V3 벤치마크.
+- **결과** (저자 자체 평가, 독립 재현 미확인):
+  - **MMDocIR** Recall@N: 0.628 → **0.663** (+5.6%)
+  - **ViDoRe V3** Recall@N: 0.566 → **0.644** (+13.8%)
+  - Reflection Agent가 두 벤치마크 모든 추론 모델에서 단일 단계 검색을 능가한 유일한 구성
+- **의의**: "한 번에 완벽한 검색" 대신 "불충분하면 시각적으로 추론해 재검색"이라는 에이전틱 멀티모달 RAG 패턴을 구체화. 실제 비즈니스 문서(PDF·슬라이드)에서의 복잡 질의에 적합. Amazon(AWS) 소속 연구팀이 프로덕션 문서 검색 문제로 Reflection Agent 접근을 제안한 사례.
+- **출처**: [arXiv:2612.27276 — Reflect and Retrieve](https://arxiv.org/abs/2612.27276) · [arXiv HTML](https://arxiv.org/html/2612.27276) · [arXiv PDF](https://arxiv.org/pdf/2612.27276) · [arcxiv.org](https://arcxiv.org/abs/2612.27276) · [ArXivSignals](https://arxivsignals.io/papers/2612.27276) · [SyncAI.news](https://syncai.news/article/reflect-and-retrieve-multimodal-agentic-retrieval-with-reflection-and-query-agen-eaeba8) (cs.IR · snippet-verified: arxiv.org/abs/2612.27276 + arxiv.org/html/2612.27276 + arxiv.org/pdf/2612.27276 + arcxiv.org + arxivsignals.io + syncai.news 6개 이상 독립 출처; 직접 URL 접근 불가)

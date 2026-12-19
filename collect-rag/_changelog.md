@@ -1,5 +1,27 @@
 # 업데이트 로그
 
+## 2026-12-19 (일일 루프 #185)
+- **신규 사례 3건** (한국 1건 + 글로벌 2건; snippet-verified)
+
+| ID | 제목 | 도메인 | 파일 |
+|----|------|--------|------|
+| KR-2026-12-19-01 | 카카오 컨소시엄 톡톡박사 — 카카오톡 기반 전국민 AI 에이전트; 카나나+엑사원 2종 국산 모델; 공공 API(KTX예매·증명서·정부혜택)+카카오 도구+민간에이전트; 2026-12-15 | 에이전트·툴유즈·MCP·한국·소비자형·API직접호출·멀티모델·모두의AI·카카오·카나나·LG엑사원·KTX예매 | 03-에이전트-툴유즈-MCP.md |
+| GL-2026-12-19-01 | arXiv:2612.27248 — Compile-on-Read vs Compile-on-Write 하이브리드 컨텍스트 그래프; PayPal Engram 프로덕션 배포; 불변 원장+재생성 그래프+모순 인식 검색; KDD Agent4IR 2026 | 에이전트·툴유즈·MCP·에이전트메모리·컨텍스트그래프·compile-on-read·compile-on-write·PayPal·Engram | 03-에이전트-툴유즈-MCP.md |
+| GL-2026-12-19-02 | arXiv:2612.27276 — Reflect and Retrieve: 반성 에이전트 기반 멀티모달 에이전틱 검색; MMDocIR Recall@N 0.628→0.663, ViDoRe V3 0.566→0.644; AWS Tryambak Gangopadhyay 외 | 에이전트·툴유즈·멀티모달RAG·에이전틱검색·반성에이전트·쿼리에이전트·증거충분성·AWS | 03-에이전트-툴유즈-MCP.md |
+
+- **검증 결과**: 3건 5점 자가검증 통과; snippet-verified
+  1. **KR-2026-12-19-01 (카카오 컨소시엄 톡톡박사, 2026-12-15)**: 카카오 컨소시엄이 2026-12-15 카카오톡 기반 전국민 AI 에이전트 '톡톡박사'를 정식 출시. 카나나(카카오) + 엑사원(LG AI연구원) 2종 국산 모델 협력 아키텍처. 별도 앱 없이 카카오톡 채널로 공공 서비스(KTX 예매·증명서 120종·정부 혜택)·민간 에이전트(루닛·삼쩜삼)·카카오 생태계 도구 직접 호출. 과학기술정보통신부 '모두의 AI' 사업자(LG유플러스 등 15개 파트너). 단언("최초", "유일" 등) 없음. snippet-verified: kakaocorp.com + zdnet.co.kr + fnnews.com + news.bizwatch.co.kr + inews24.com + news.mtn.co.kr + viva100.com + byline.network + wikitree.co.kr + koreancenter.or.kr 10개 이상 독립 출처; 직접 URL 접근 불가. 도메인 파일 중복 없음(톡톡박사·카카오 컨소시엄 AI 에이전트 미수록; 기수록 카카오엔터프라이즈 Koworker·카카오뱅크 AI 플레이그라운드·KT Cloud×카카오 RAG Suite는 별개 서비스). → `03-에이전트-툴유즈-MCP.md` KR-2026-12-18-01(솔트룩스×KT이음큐브) 뒤에 추가.
+  2. **GL-2026-12-19-01 (arXiv:2612.27248, KDD Agent4IR 2026)**: Arun Menon, Jitesh Chandra Mishra, Himanshu Gupta (PayPal). Compile-on-Read(원문 보존+검색 시 합성)와 Compile-on-Write(즉시 합성+그래프 저장)를 계층으로 처리하는 Engram 하이브리드 컨텍스트 그래프. 불변 이벤트 원장 + 재생성 가능 그래프 프로젝션 + 모순 인식 검색 레이어. PayPal 에이전트 플랫폼 프로덕션 배포. 단언 없음. ※ arXiv 초록 제출일(2026-10-27)과 ID(2612) 간 불일치 확인 — ID 기준 2026-12 판단, 직접 접근 불가. snippet-verified: arxiv.org/abs/2612.27248 + arxiv.org/html/2612.27248 + arxiv.org/pdf/2612.27248 + aiwiki.equalexperts.ai + arxivsignals.io + agihunt.info 6개 이상 독립 출처. 도메인 파일 중복 없음. → `03-에이전트-툴유즈-MCP.md` GL-2026-12-19-01로 추가.
+  3. **GL-2026-12-19-02 (arXiv:2612.27276, AWS)**: Tryambak Gangopadhyay 외 5인 (Amazon Web Services). Reflection Agent(멀티모달 LLM으로 페이지 이미지 추론·증거 충분성 판단) + Query Agent(쿼리 재작성·분해) 조합의 멀티모달 에이전틱 검색. MMDocIR Recall@N 0.628→0.663, ViDoRe V3 0.566→0.644 (저자 자체 평가). 단언 없음. ※ arXiv 초록 제출일(2026-10-29)과 ID(2612) 간 불일치 확인 — ID 기준 2026-12 판단, 직접 접근 불가. snippet-verified: arxiv.org/abs/2612.27276 + arxiv.org/html/2612.27276 + arxiv.org/pdf/2612.27276 + arcxiv.org + arxivsignals.io + syncai.news 6개 이상 독립 출처. 도메인 파일 중복 없음. → `03-에이전트-툴유즈-MCP.md` GL-2026-12-19-01 뒤에 추가.
+
+- `sources.md`에 3개 출처 추가 (## 2026-12-19 섹션 신설, 파일 최상단)
+- `03-에이전트-툴유즈-MCP.md` KR-2026-12-19-01(카카오 톡톡박사) + GL-2026-12-19-01(Compile-on-Read/Write) + GL-2026-12-19-02(Reflect and Retrieve) 3건 추가
+- **한국 사례**: 1건 (**목표 달성** — 카카오 컨소시엄 톡톡박사 전국민 AI 에이전트)
+- **글로벌 사례**: 2건 (PayPal Engram KDD Agent4IR 2026 + AWS Reflect and Retrieve)
+- **중복 폐기**: 없음
+- **단언 톤다운**: 0건
+- **발굴 시도 → 최종 채택**: 약 10건 시도 → 3건 채택
+
 ## 2026-12-18 (일일 루프 #184)
 - **신규 사례 2건** (한국 1건 + 글로벌 1건; snippet-verified)
 
