@@ -1,5 +1,23 @@
 # 업데이트 로그
 
+## 2026-12-20 (일일 루프 #186)
+- **신규 사례 1건** (한국 0건 + 글로벌 1건; snippet-verified)
+
+| ID | 제목 | 도메인 | 파일 |
+|----|------|--------|------|
+| GL-2026-12-20-01 | arXiv:2611.31266 — 단일 실행 평가는 엔터프라이즈 RAG 신뢰성 과장; 739질의×10회 멀티런; 검색 any-run 69.4% vs every-run 50.9%; 에이전트 계획 단계가 변동성 주원인; NeurIPS 2026 AABA4ET Workshop; Adobe | 프로덕션아키텍처·엔터프라이즈RAG·평가방법론·멀티런평가·신뢰성·에이전틱RAG·Adobe·NeurIPS2026 | 02-프로덕션-아키텍처.md |
+
+- **검증 결과**: 1건 5점 자가검증 통과; snippet-verified
+  1. **GL-2026-12-20-01 (arXiv:2611.31266, NeurIPS 2026 AABA4ET Workshop, Adobe)**: Karan Gupta, Sumit Bhatia, Yunyao Li (Adobe). 사내 배포 중인 제품 문서 기반 에이전틱 RAG 시스템에 739개 질의를 10회씩 실행(7,390회 총 실행). 검색 any-run rate 69.4% vs every-run rate 50.9% vs per-run rate 61.5% — 단일 실행 지표가 신뢰성 과장임을 프로덕션 데이터로 실증. 변동성 주요 원인은 에이전트의 계획(planning) 단계. 단언("최초", "유일" 등) 없음. snippet-verified: arxiv.org/abs/2611.31266 + arxiv.org/html + arxiv.org/pdf + github.com/onishimura/awesome-rag-resources/pull/17 + bytez.com + aiwiki.equalexperts.ai + arxivsignals.io 7개 이상 독립 출처; 직접 URL 접근 불가. 도메인 파일 중복 없음(2611.31266 미수록 확인). → `02-프로덕션-아키텍처.md` GL-2026-12-18-01(SCM RAG) 뒤, "이 도메인의 공통 패턴" 직전에 추가.
+
+- `sources.md`에 1개 출처 추가 (## 2026-12-20 섹션 신설, 파일 최상단)
+- `02-프로덕션-아키텍처.md` GL-2026-12-20-01(arXiv:2611.31266 Multi-Run Evaluation) 신규 항목 추가
+- **한국 사례**: 0건 (광범위 탐색에도 미발굴 — 최근 7일 내 미수록 한국 사례 없음; 코난 AI 서밋 2026 대법원·서부발전·서연이화 사례 9월 행사로 7일 창 외; 카카오·네이버·토스 등 12월 신규 RAG 블로그 없음)
+- **글로벌 사례**: 1건 (Adobe NeurIPS 2026 Workshop 멀티런 평가 연구)
+- **중복 폐기**: arXiv:2612.20834("Disentangled Agentic Search with Confidence Shaping") — 2회 WebSearch에서 독립 출처 미발견, snippet-verification 2개 미달 폐기
+- **단언 톤다운**: 0건
+- **발굴 시도 → 최종 채택**: 약 15건 시도 → 1건 채택
+
 ## 2026-12-19 (일일 루프 #185)
 - **신규 사례 3건** (한국 1건 + 글로벌 2건; snippet-verified)
 

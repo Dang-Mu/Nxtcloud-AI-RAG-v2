@@ -1,5 +1,10 @@
 # 출처 목록
 
+## 2026-12-20 일일 누적 추가 출처 (1건, 루프 #186)
+
+### 글로벌 — 프로덕션아키텍처·엔터프라이즈RAG·평가방법론·멀티런평가·신뢰성·에이전틱RAG·검색변동성·응답변동성·Adobe·NeurIPS2026 (arXiv:2611.31266, NeurIPS 2026 Workshop)
+- [arXiv:2611.31266 — Agentic Systems Need Multi-Run Evaluation: A Study of Retrieval and Response Variability in a Deployed Enterprise RAG System](https://arxiv.org/abs/2611.31266) · [arXiv HTML](https://arxiv.org/html/2611.31266) · [arXiv PDF](https://arxiv.org/pdf/2611.31266) · [github.com/onishimura/awesome-rag-resources PR#17](https://github.com/onishimura/awesome-rag-resources/pull/17) · [bytez.com](https://bytez.com/docs/arxiv/2611.31266/paper) · [AI Wiki (Equal Experts)](https://aiwiki.equalexperts.ai/entries/agentic-systems-need-multi-run-evaluation-a-study-of-retriev) · [ArXivSignals](https://arxivsignals.io/papers/2611.31266) — 2026-11 제출, NeurIPS 2026 AABA4ET Workshop 발표 · cs.IR · [enterprise-rag][production-deployment][multi-run-evaluation][retrieval-variability][response-variability][agentic-rag][single-run-evaluation][reliability][any-run-rate][every-run-rate][per-run-rate][planning-variance][739-queries][10-runs][adobe][sumit-bhatia][karan-gupta][yunyao-li][neurips-2026][aaba4et-workshop][product-documentation][evaluation-methodology] · Karan Gupta, Sumit Bhatia, Yunyao Li (Adobe). 사내 배포 엔터프라이즈 RAG에 739개 질의를 10회 반복 실행(7,390회)해 검색·응답 변동성 분석. 검색 any-run rate 69.4%, every-run rate 50.9%, per-run rate 61.5% — 단일 실행 평가가 신뢰성 과대평가를 유발함을 프로덕션 데이터로 실증. 변동성 원인: 에이전트 계획 단계 > 최종 답변 생성 단계. (snippet-verified: arxiv.org/abs/2611.31266 + arxiv.org/html/2611.31266 + arxiv.org/pdf/2611.31266 + github.com/onishimura/awesome-rag-resources/pull/17 + bytez.com + aiwiki.equalexperts.ai + arxivsignals.io 7개 이상 독립 출처; 직접 URL 접근 불가)
+
 ## 2026-12-19 일일 누적 추가 출처 (3건, 루프 #185)
 
 ### 한국 — 에이전트·툴유즈·소비자형AI에이전트·카카오·카나나·LG엑사원·모두의AI·전국민AI·카카오톡·공공API연동·카카오도구호출·KTX예매·실행형에이전트·B2C (카카오 컨소시엄 톡톡박사, 2026-12-14/15)
