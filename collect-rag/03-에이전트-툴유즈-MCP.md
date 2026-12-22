@@ -1585,3 +1585,16 @@ towardsdatascience agentic RAG failure modes, tensoria.fr, promptql.io 종합:
   - Reflection Agent가 두 벤치마크 모든 추론 모델에서 단일 단계 검색을 능가한 유일한 구성
 - **의의**: "한 번에 완벽한 검색" 대신 "불충분하면 시각적으로 추론해 재검색"이라는 에이전틱 멀티모달 RAG 패턴을 구체화. 실제 비즈니스 문서(PDF·슬라이드)에서의 복잡 질의에 적합. Amazon(AWS) 소속 연구팀이 프로덕션 문서 검색 문제로 Reflection Agent 접근을 제안한 사례.
 - **출처**: [arXiv:2612.27276 — Reflect and Retrieve](https://arxiv.org/abs/2612.27276) · [arXiv HTML](https://arxiv.org/html/2612.27276) · [arXiv PDF](https://arxiv.org/pdf/2612.27276) · [arcxiv.org](https://arcxiv.org/abs/2612.27276) · [ArXivSignals](https://arxivsignals.io/papers/2612.27276) · [SyncAI.news](https://syncai.news/article/reflect-and-retrieve-multimodal-agentic-retrieval-with-reflection-and-query-agen-eaeba8) (cs.IR · snippet-verified: arxiv.org/abs/2612.27276 + arxiv.org/html/2612.27276 + arxiv.org/pdf/2612.27276 + arcxiv.org + arxivsignals.io + syncai.news 6개 이상 독립 출처; 직접 URL 접근 불가)
+
+#### KR-2026-11-20-02 | LG AI연구원 — 기업용 컴퓨터 사용 에이전트(CUA) + 경험 기반 RAG(Experiential RAG): 데스크톱 작업 이력 기반 에이전틱 자동화 (2026-11-20) [한국 사례]
+
+> **LG AI연구원 미국 앤아버 센터, 기업용 CUA(Computer Use Agent) 초기 버전 공개 — 경험 기반 RAG 적용**
+> 출처: 뉴스핌, 네이트뉴스 (2026-11-20 보도)
+
+- **회사/팀**: LG AI연구원 (LG AI Research) 미국 미시간주 앤아버 센터. 엑사원(EXAONE) 기반 AI 에이전트 연구팀.
+- **목적**: 사람 대신 컴퓨터를 직접 조작해 반복 업무를 자동화하는 기업용 컴퓨터 사용 에이전트(CUA: Computer Use Agent) 구축. 계획(Plan)부터 실행(Execute), 결과 검증(Verify)까지 수행하는 자율 에이전트 시스템.
+- **데이터 소스**: 데스크톱 환경에서 수행된 작업 이력(task history) — 경험 기반 검색증강생성(Experiential RAG)의 검색 코퍼스로 활용. 이전 작업 완료 패턴을 검색해 현재 작업 처리에 참조.
+- **스택**: LG AI연구원 자체 모델 엑사원(EXAONE) + 경험 기반 RAG(Experiential RAG, 작업 이력 검색) + Planner(작업 계획 수립) + Actor(실제 작업 수행) + Action Checker(실행 결과 검증) 3-모듈 통합 시스템. 작업 기록·메모리·외부 도구 활용 기능 결합.
+- **아키텍처 특이점**: 일반적인 문서 RAG와 달리, **과거 에이전트 작업 이력을 검색 코퍼스**로 삼아 "유사한 과거 작업 → 현재 작업 패턴 참조"하는 Experiential RAG 적용. Planner → Actor → Action Checker의 3단계 루프로 에이전트 실행 오류를 단계별 검증. 미국 앤아버 센터가 초기 버전 구축 후 고도화 중.
+- **결과·교훈**: 기업용 CUA 초기 버전 완성 발표. 성능 수치 미공개. 향후 LG CNS 기업 솔루션(에이전틱웍스)과의 연계 계획. 경험 기반 RAG는 반복적 업무 자동화 에이전트에서 "도메인 지식 대신 작업 이력"을 검색 소스로 삼는 새로운 RAG 적용 패턴을 보여줌 — 특히 GUI 자동화·RPA 대체 에이전트에 적합.
+- **출처**: [뉴스핌 — LG, 사람 대신 컴퓨터 다루는 AI 개발…업무 자동화 본격화](https://www.newspim.com/news/view/20261120000461) · [네이트뉴스](https://m.news.nate.com/view/20261120n11565) (2026-11-20 보도 · snippet-verified: newspim.com + nate.com 2개 이상 독립 출처; 직접 URL 접근 불가)

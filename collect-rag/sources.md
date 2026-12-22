@@ -1,5 +1,13 @@
 # 출처 목록
 
+## 2026-12-22 일일 누적 추가 출처 (2건, 루프 #188)
+
+### 글로벌 — 금융·산업별·에이전틱RAG·도구보조·FinQA·TAT-QA·클로즈드북·직접RAG·inference-time·소형LLM·계산기도구·레이블민감성·엔터프라이즈금융AI (arXiv:2612.33978, 2026-12-21)
+- [arXiv:2612.33978 — Building Reliable Enterprise AI Systems: Retrieval, Tool Use and Agentic Decisions in Financial Reports](https://arxiv.org/abs/2612.33978) · [arXiv PDF](https://arxiv.org/pdf/2612.33978) · [arXiv HTML](https://arxiv.org/html/2612.33978) · [AI Wiki (Equal Experts)](https://aiwiki.equalexperts.ai/entries/building-reliable-enterprise-ai-systems-retrieval-tool-use-a) — 2026-12-21 제출 · cs.LG · [financial-rag][tool-augmented-rag][closed-book][direct-rag][finqa][tat-qa][inference-time-tools][calculator][table-parser][second-page-retrieval][label-sensitivity][small-llm][enterprise-ai][agentic-decisions][financial-reports][pilot-32][5x-improvement] · 금융 보고서 질의응답에서 클로즈드북·직접 RAG·도구 보조 RAG 3방식 체계 비교. FinQA 파일럿 32문항 엄격 평가: 직접 RAG 2/32 → 도구 보조 RAG 11/32(5.5배 향상). 에이전트 의사결정 레이블 민감성 확인. inference-time 도구 조합(훈련 불필요)으로 소형 모델이 클로즈드북 대형 모델을 능가. (snippet-verified: arxiv.org/abs/2612.33978 + arxiv.org/pdf/2612.33978 + arxiv.org/html/2612.33978 + aiwiki.equalexperts.ai 4개 이상 독립 출처; 직접 URL 접근 불가)
+
+### 한국 — 에이전트·툴유즈·CUA·기업용·컴퓨터사용에이전트·경험기반RAG·Experiential-RAG·작업이력검색·LG·엑사원·EXAONE·앤아버센터·Planner·Actor·ActionChecker·GUI자동화·RPA (뉴스핌·네이트뉴스, 2026-11-20)
+- [뉴스핌 — LG, 사람 대신 컴퓨터 다루는 AI 개발…업무 자동화 본격화](https://www.newspim.com/news/view/20261120000461) · [네이트뉴스](https://m.news.nate.com/view/20261120n11565) — 2026-11-20 보도 · [korean][agent][tool-use][cua][computer-use-agent][enterprise][experiential-rag][task-history-retrieval][lg-ai-research][exaone][ann-arbor-center][planner][actor][action-checker][gui-automation][rpa-replacement][lg-cns][agenticworks][lg-uplus] · LG AI연구원 미국 앤아버 센터가 기업용 컴퓨터 사용 에이전트(CUA) 초기 버전 공개. 엑사원(EXAONE) 기반 Planner→Actor→Action Checker 3단계 루프. 과거 에이전트 작업 이력을 검색 코퍼스로 삼는 경험 기반 RAG(Experiential RAG) 적용 — 문서가 아닌 작업 이력이 RAG 소스. (snippet-verified: newspim.com + nate.com 2개 이상 독립 출처; 직접 URL 접근 불가)
+
 ## 2026-12-21 일일 누적 추가 출처 (2건, 루프 #187)
 
 ### 한국 — 금융·에이전트·MCP·우리은행·삼성SDS·AI네이티브뱅크·기업여신·계정계·정보계·150개에이전트·인간게이팅·1000만건지식 (우리은행 AI 에이전트 현황 기자간담회, 2026-12-21)
