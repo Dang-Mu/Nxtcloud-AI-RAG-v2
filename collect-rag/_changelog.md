@@ -1,5 +1,23 @@
 # 업데이트 로그
 
+## 2026-12-23 (일일 루프 #189)
+- **신규 사례 2건** (한국 1건 + 글로벌 1건; snippet-verified)
+
+| ID | 제목 | 도메인 | 파일 |
+|----|------|--------|------|
+| KR-2026-11-20-01 | 미래에셋증권 × AWS — 금융상품 지식 AI 검색 서비스: GraphRAG + 온톨로지(Neptune 그래프DB + OpenSearch 벡터DB + Bedrock), 1만3000건 공시·리서치, 정답률 45% → 84.7%(자체 시험), 450명+ 임직원, 혁신금융서비스 지정 | 금융·한국·GraphRAG·온톨로지·금융상품지식검색 | 04-산업별-사례.md |
+| GL-2026-12-18-02 | arXiv:2612.30341 FISA — 반복 RAG 자율 검색 종료 판단(halting criterion) 자원 고갈 공격; FISA-SD/FISA-GSD; 검색 단계 4.04배·지연 3.85배 증가; Semantic Entropy Guard 방어; CAS+UCAS+Virginia Tech; ACL 2026 Findings | 프로덕션아키텍처·보안·자원고갈공격·반복RAG·에이전틱RAG보안 | 02-프로덕션-아키텍처.md |
+
+- **검증 결과**: 2건 5점 자가검증 통과; snippet-verified
+- **한국 사례**: 미래에셋증권 × AWS GraphRAG 금융상품 지식 AI 검색 (2026-11-20 발표). snippet-verified: fnnews.com + bloter.net + thefairnews.co.kr + newscj.com + weekly.hankooki.com + job-post.co.kr + aws.amazon.com + news.nate.com 8개 이상 독립 출처. → `04-산업별-사례.md` GL-2026-12-21-02 뒤, "### 금융 도메인 특이 패턴" 직전에 추가.
+- **글로벌 사례**: arXiv:2612.30341 FISA 반복 RAG 자원 고갈 공격 (2026-12-18, ACL 2026 Findings). snippet-verified: arxiv.org × 3 + aclanthology.org + github.com/GenAI-Security-Project + aipapers.ai + zerohour.day + arxivlens.com 8개 이상 독립 출처. → `02-프로덕션-아키텍처.md` GL-2026-12-21-01(WhatsApp WaOps) 뒤, "## 이 도메인의 공통 패턴" 직전에 추가.
+- **중복 폐기**: 에이아이티스토리 × 고려대의료원 (KR-2026-12-11-01로 기수록); 율촌 × BHSN 아이율 (기수록); IBK기업은행 × 한국딥러닝 VLM (RAG 적용 미확인); arXiv:2612.30830 (독립 출처 2개 미만); arXiv:2612.29987 (독립 출처 2개 미만)
+- **단언 톤다운**: 0건
+- **발굴 시도 → 최종 채택**: 약 15건 시도 → 2건 채택
+- `sources.md` 2개 출처 추가 (## 2026-12-23 섹션 신설)
+- `04-산업별-사례.md` KR-2026-11-20-01 추가
+- `02-프로덕션-아키텍처.md` GL-2026-12-18-02 추가
+
 ## 2026-12-22 (일일 루프 #188)
 - **신규 사례 2건** (한국 1건 + 글로벌 1건; snippet-verified)
 
