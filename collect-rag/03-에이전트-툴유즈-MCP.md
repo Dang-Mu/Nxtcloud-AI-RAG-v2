@@ -1598,3 +1598,21 @@ towardsdatascience agentic RAG failure modes, tensoria.fr, promptql.io 종합:
 - **아키텍처 특이점**: 일반적인 문서 RAG와 달리, **과거 에이전트 작업 이력을 검색 코퍼스**로 삼아 "유사한 과거 작업 → 현재 작업 패턴 참조"하는 Experiential RAG 적용. Planner → Actor → Action Checker의 3단계 루프로 에이전트 실행 오류를 단계별 검증. 미국 앤아버 센터가 초기 버전 구축 후 고도화 중.
 - **결과·교훈**: 기업용 CUA 초기 버전 완성 발표. 성능 수치 미공개. 향후 LG CNS 기업 솔루션(에이전틱웍스)과의 연계 계획. 경험 기반 RAG는 반복적 업무 자동화 에이전트에서 "도메인 지식 대신 작업 이력"을 검색 소스로 삼는 새로운 RAG 적용 패턴을 보여줌 — 특히 GUI 자동화·RPA 대체 에이전트에 적합.
 - **출처**: [뉴스핌 — LG, 사람 대신 컴퓨터 다루는 AI 개발…업무 자동화 본격화](https://www.newspim.com/news/view/20261120000461) · [네이트뉴스](https://m.news.nate.com/view/20261120n11565) (2026-11-20 보도 · snippet-verified: newspim.com + nate.com 2개 이상 독립 출처; 직접 URL 접근 불가)
+
+#### GL-2026-12-22-01 | arXiv:2612.37492 — HAT-RAG: 산업 지식 QA를 위한 계층적 에이전틱 RAG 프레임워크 (cs.MA, 2026-12-22)
+
+> **"HAT-RAG: Hierarchical Agentic RAG for Industrial Knowledge QA"**
+> arXiv:2612.37492 · cs.MA · 2026-12-22
+> Hanqi Su, Chenrui Fan, Jay Lee (소속 미확인)
+
+- **회사/팀**: Hanqi Su, Chenrui Fan, Jay Lee (소속 미확인)
+- **목적**: 비구조적 산업 문서에서 신뢰 가능한 지식 질의응답. 추가 파인튜닝 없이 도메인 특화 산업 문서 QA 성능 향상.
+- **데이터 소스**: IndustrialQA (50개 산업 문서, 550개 질문), BioPrintQA (200개 바이오프린팅 논문, 421개 질문)
+- **스택**: 4개 전문 에이전트 협력 아키텍처 — Extractor(문서 구조화+메타데이터 추출)·Parser(쿼리 해석)·Finder(정보 위치 특정)·Researcher(증거 기반 답변 작성). 추가 파인튜닝 불필요.
+- **아키텍처 특이점**: 단일 RAG 파이프라인 대신 역할이 분리된 4개 전문 에이전트가 계층적으로 협력. Extractor가 문서 구조와 메타데이터를 먼저 추출하고, Parser가 질의를 의미 단위로 분해, Finder가 관련 위치를 특정, Researcher가 증거 기반 최종 답변 생성. 일반 목적 LLM을 파인튜닝 없이 에이전트 역할 분화만으로 도메인 특화 성능 달성. 기존 RAG 대비 추가 계산 비용 발생은 단점.
+- **결과·교훈**:
+  - IndustrialQA: 정확도 96.00%, 정밀도 97.06% (550개 질문, 저자 보고)
+  - BioPrintQA: 정확도 87.65%, 정밀도 92.25% (421개 질문, 저자 보고)
+  - 모든 베이스라인 대비 성능 우위 보고 (저자 자체 평가, 독립 재현 미확인)
+  - 에이전틱 역할 분화(계층 구조)가 비구조적 산업 문서 QA에서 단일 RAG 대비 유효함을 실증
+- **출처**: [arXiv:2612.37492 — HAT-RAG](https://arxiv.org/abs/2612.37492) · [arcxiv.org](https://arcxiv.org/abs/2612.37492) · [ArXivSignals](https://arxivsignals.io/papers/2612.37492) · [GitHub — JyiHUO/arxiv_daily_recommendation_system](https://github.com/JyiHUO/arxiv_daily_recommendation_system/releases/tag/2612.37492) · [sinoxiv.napstic.cn](https://sinoxiv.napstic.cn/article/26649382) · [hypepaper.app](https://hypepaper.app/papers/91aaeed5) (cs.MA · snippet-verified: arxiv.org/abs/2612.37492 + arcxiv.org + arxivsignals.io + github.com/JyiHUO + sinoxiv.napstic.cn + hypepaper.app 6개 이상 독립 출처; 직접 URL 접근 불가)
