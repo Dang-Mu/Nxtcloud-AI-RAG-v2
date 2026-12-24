@@ -1,5 +1,20 @@
 # 업데이트 로그
 
+## 2026-12-24 (일일 루프 #190)
+- **신규 사례 1건** (한국 0건 + 글로벌 1건; snippet-verified)
+
+| ID | 제목 | 도메인 | 파일 |
+|----|------|--------|------|
+| GL-2026-12-22-01 | arXiv:2612.37492 HAT-RAG — 계층적 에이전틱 RAG 프레임워크로 산업 지식 QA; 4개 전문 에이전트(Extractor·Parser·Finder·Researcher); IndustrialQA 정확도 96.00%·정밀도 97.06%; BioPrintQA 정확도 87.65%·정밀도 92.25%; 파인튜닝 불필요; cs.MA | 에이전트·툴유즈·MCP·계층적에이전틱RAG·산업지식QA | 03-에이전트-툴유즈-MCP.md |
+
+- **검증 결과**: 1건 5점 자가검증 통과; snippet-verified
+- **한국 사례**: 0건 (검색 시도 다수, DNS 차단·단일 출처로 snippet-verified 기준 미충족; 2026-12-24 성탄절 전날로 신규 발표 최소)
+- **글로벌 사례**: arXiv:2612.37492 HAT-RAG 계층적 에이전틱 RAG (2026-12-22, cs.MA). snippet-verified: arxiv.org/abs/2612.37492 + arcxiv.org + arxivsignals.io + github.com/JyiHUO + sinoxiv.napstic.cn + hypepaper.app 6개 이상 독립 출처. → `03-에이전트-툴유즈-MCP.md` KR-2026-11-20-02(LG AI연구원 CUA) 뒤에 추가.
+- **중복 폐기**: 없음
+- **단언 톤다운**: 0건
+- **발굴 시도 → 최종 채택**: 7건 시도 → 1건 채택
+
+
 ## 2026-12-23 (일일 루프 #189)
 - **신규 사례 2건** (한국 1건 + 글로벌 1건; snippet-verified)
 

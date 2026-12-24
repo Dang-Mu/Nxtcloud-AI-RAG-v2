@@ -1,5 +1,11 @@
 # 출처 목록
 
+## 2026-12-24 일일 누적 추가 출처 (1건, 루프 #190)
+
+### 글로벌 — 에이전트·툴유즈·MCP·계층적에이전틱RAG·산업지식QA·HAT-RAG·IndustrialQA·BioPrintQA·cs.MA (GL-2026-12-22-01, 2026-12-22)
+- [arXiv:2612.37492 — HAT-RAG: Hierarchical Agentic RAG for Industrial Knowledge QA](https://arxiv.org/abs/2612.37492) · [arcxiv.org](https://arcxiv.org/abs/2612.37492) · [ArXivSignals](https://arxivsignals.io/papers/2612.37492) · [GitHub — JyiHUO/arxiv_daily_recommendation_system](https://github.com/JyiHUO/arxiv_daily_recommendation_system/releases/tag/2612.37492) · [sinoxiv.napstic.cn](https://sinoxiv.napstic.cn/article/26649382) · [hypepaper.app](https://hypepaper.app/papers/91aaeed5) — 2026-12-22 제출 · cs.MA · [hierarchical-agentic-rag][industrial-knowledge-qa][extractor][parser][finder][researcher][4-agent][no-fine-tuning][industrialqa][bioprintqa][96.00-accuracy][97.06-precision][87.65-accuracy][92.25-precision][550-questions][421-questions][50-documents][200-papers][hanqi-su][chenrui-fan][jay-lee] · Hanqi Su, Chenrui Fan, Jay Lee. 비구조적 산업 문서 QA를 위한 4개 전문 에이전트 계층 협력 아키텍처(HAT-RAG). IndustrialQA 정확도 96.00%·정밀도 97.06%, BioPrintQA 정확도 87.65%·정밀도 92.25% (저자 보고). 파인튜닝 불필요. (snippet-verified: arxiv.org/abs/2612.37492 + arcxiv.org + arxivsignals.io + github.com/JyiHUO + sinoxiv.napstic.cn + hypepaper.app 6개 이상 독립 출처; 직접 URL 접근 불가)
+
+
 ## 2026-12-23 일일 누적 추가 출처 (2건, 루프 #189)
 
 ### 한국 — 금융·GraphRAG·온톨로지·금융상품지식검색·미래에셋증권·AWS·Bedrock·Neptune·OpenSearch·혁신금융서비스 (KR-2026-11-20-01, 2026-11-20)
