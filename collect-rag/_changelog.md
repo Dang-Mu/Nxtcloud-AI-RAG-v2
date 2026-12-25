@@ -1,5 +1,27 @@
 # 업데이트 로그
 
+## 2026-12-25 (일일 루프 #191)
+- **신규 사례 2건** (한국 1건 + 글로벌 1건; snippet-verified)
+
+| ID | 제목 | 도메인 | 파일 |
+|----|------|--------|------|
+| KR-2026-12-08-02 | arXiv:2612.08102 — 로우코드 RAG 에이전트 서비스 운영 자동화: 진단·개선 가이던스; Heeyong Eun 외 (KPMG Korea 서울); 표준화 실행 추적 + RAG 특화 진단; 평균 품질 점수 24.49 → 56.53; 200 RAG 실행·800 진단 보고서; cs.IR·cs.AI | 프로덕션아키텍처·RAG운영자동화·로우코드·진단·개선가이던스·KPMG·Korea·cs.IR | 02-프로덕션-아키텍처.md |
+| GL-2026-12-23-01 | arXiv:2612.39857 — GRAM: 그래프 인식 관계 조건부 멀티모달 검색으로 KG-RAG 개선; Haji Gul 외; 훈련-불필요; Exact Match 최대 +15.6%; 복구/손실 쿼리 3.2배; MKG-RAG-Bench-G 25,517 트리플렛; cs.AI | 프로덕션아키텍처·멀티모달RAG·지식그래프·그래프인식검색·관계조건부·훈련불필요·CLIP·cs.AI | 02-프로덕션-아키텍처.md |
+
+- **검증 결과**: 2건 5점 자가검증 통과; snippet-verified
+  1. **KR-2026-12-08-02 (arXiv:2612.08102, KPMG Korea, 2026-12-08 추정)**: Heeyong Eun, Seungyeon Chung, Hyejee Park (KPMG Korea, 서울). 엔터프라이즈 로우코드 RAG 에이전트 서비스 운영 자동화. 표준화 실행 추적 + RAG 특화 진단으로 개선 가이던스 자동 생성. 200개 통제 RAG 실행(HotpotQA 100문항), 4조건 × 800개 진단 보고서. 평균 품질 점수: 베이스라인 24.49 → 로그 형식 표준화 23.84 → RAG 특화 진단 36.73 → 제안 방법 56.53(저자 보고). 단언("최초", "유일" 등) 없음. snippet-verified: arxiv.org/abs + arxiv.org/html + arxiv.org/pdf + arxivsignals.io + syncai.news + chatpaper.com + pith.science + globalresearchspace.com 8개 이상 독립 출처; 직접 URL 접근 불가. 도메인 파일 중복 없음(2612.08102·KPMG Korea RAG 운영 미수록 확인). → `02-프로덕션-아키텍처.md` GL-2026-12-18-02(FISA) 뒤에 추가.
+  2. **GL-2026-12-23-01 (arXiv:2612.39857 GRAM, 2026-12-23)**: Haji Gul, Debayan Banerjee, Ricardo Usbeck. 멀티모달 지식 그래프 RAG에서 관계 의미·그래프 위상 활용 훈련-불필요 검색 프레임워크. 3개 모듈: Structural Context Verbalization + Relation-Conditioned Cross-Modal Alignment + Graph-Constrained Reranking. 동결 CLIP 인코더 위 스코어 합성만으로 작동. MKG-RAG-Bench-G(25,517 트리플렛)에서 Exact Match 최대 +15.6%·복구/손실 쿼리 3.2배·처리량 오버헤드 5~8%(저자 보고). 단언("최초", "유일" 등) 없음. snippet-verified: arxiv.org/abs + arxiv.org/html + arxiv.org/pdf + arcxiv.org + syncai.news + aiwiki.equalexperts.ai 6개 이상 독립 출처; 직접 URL 접근 불가. 도메인 파일 중복 없음(2612.39857·GRAM 미수록 확인). → `02-프로덕션-아키텍처.md` KR-2026-12-08-02(KPMG Korea) 뒤에 추가.
+
+- **한국 사례**: KPMG Korea (서울) arXiv:2612.08102 RAG 운영 자동화 진단 가이던스 (2026-12-08 추정)
+- **글로벌 사례**: arXiv:2612.39857 GRAM 멀티모달 KG-RAG 훈련-불필요 검색 (2026-12-23)
+- **중복 폐기**: 카카오 tech.kakao.com/posts/855 (독립 출처 2개 미만, snippet-verified 기준 미충족; 단일 도메인 출처만 확인); arXiv:2612.27320 "From Assistants to Coworkers" (RAG 특화 내용 미확인)
+- **단언 톤다운**: 0건
+- **발굴 시도 → 최종 채택**: 7건 시도 → 2건 채택
+- `sources.md` 2개 출처 추가 (## 2026-12-25 섹션 신설)
+- `02-프로덕션-아키텍처.md` KR-2026-12-08-02, GL-2026-12-23-01 추가
+- `00-요약-트렌드.md` MKG-RAG-Bench 항목에 GRAM 갱신 내용 추가
+
+
 ## 2026-12-24 (일일 루프 #190)
 - **신규 사례 1건** (한국 0건 + 글로벌 1건; snippet-verified)
 
