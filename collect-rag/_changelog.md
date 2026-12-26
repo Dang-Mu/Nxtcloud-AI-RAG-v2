@@ -1,5 +1,25 @@
 # 업데이트 로그
 
+## 2026-12-26 (일일 루프 #192)
+- **신규 사례 2건** (한국 1건 + 글로벌 1건; snippet-verified)
+
+| ID | 제목 | 도메인 | 파일 |
+|----|------|--------|------|
+| KR-2026-12-24-01 | arXiv:2612.40121 — LG Uplus 그래프 DB 없는 GraphRAG 이중 인덱스 트리플렛 검색; Yeongji Noh 외; 고객지원 KB 26,044문서; Recall@10 +9.1pp; 답변정확도 +4.6pp; 지연시간 오버헤드 0.3~0.9%; cs.IR | 프로덕션아키텍처·GraphRAG·이중인덱스·트리플렛검색·그래프DB없이·LGUplus·한국·cs.IR | 02-프로덕션-아키텍처.md |
+| GL-2026-12-22-02 | arXiv:2612.36676 — GubRAG 화학 공정 산업 도메인 KG 통합 RAG; Zahra Bayramli 외; KG를 검색소스+필터 겸용; 계층적 하이브리드 검색; GuBench 91.7% 정확도; +23.4pp vs KG단독; cs.IR | 산업별사례·제조·공정·화학·KG통합RAG·도메인KG·계층적하이브리드검색·GubRAG·GuBench·cs.IR | 04-산업별-사례.md |
+
+- **검증 결과**: 2건 5점 자가검증 통과; snippet-verified
+  1. **KR-2026-12-24-01 (arXiv:2612.40121, LG Uplus, 2026-12-24)**: Yeongji Noh, Mintae Kim, Youngsub Han, Byoung-Ki Jeon, Sangyeob Lee (LG Uplus, 한국). 그래프 DB 없이 표준 하이브리드 검색 엔진에서 LLM 추출 (S,R,O) 트리플렛을 별도 인덱스로 색인해 GraphRAG 효과 구현. 고객지원 한국어 KB 26,044문서 대상. Recall@10 +9.1pp(762 쿼리), 답변 정확도 +4.6pp(GPT-5.1, n=170), 지연시간 오버헤드 0.3~0.9%. 단언("최초", "유일" 등) 없음. snippet-verified: arxiv.org/abs + arxiv.org/html + arxiv.org/pdf + bytez.com + readsearch.ai + arxivsignals.io + arxivlens.com + agihunt.info 8개 이상 독립 출처; 직접 URL 접근 불가. 도메인 파일 중복 없음(2612.40121·LG Uplus 이중인덱스 미수록 확인). → `02-프로덕션-아키텍처.md` 2607.24165(LG Uplus) 뒤에 추가.
+  2. **GL-2026-12-22-02 (arXiv:2612.36676, GubRAG, 2026-12-22)**: Zahra Bayramli, Elvin Mammadov, Ilhama Novruzova, Kamila Aliyeva, Mirakram Aghalarov. 화학 공정 산업 도메인 KG를 검색 소스 겸 의미 필터로 활용하는 Graph-Unified Bridge RAG(GubRAG). GuBench 전체 정확도 91.7%, 계층적 하이브리드 검색이 KG 통합 RAG 단독 대비 +23.4pp(저자 보고). 단언("최초", "유일" 등) 없음. snippet-verified: arxiv.org/abs + arxiv.org/html + arxiv.org/pdf + arxivsignals.io + readsearch.ai + globalresearchspace.com + hypepaper.app + arxivlens.com + arcxiv.org 9개 이상 독립 출처; 직접 URL 접근 불가. 도메인 파일 중복 없음(2612.36676·GubRAG 미수록 확인). → `04-산업별-사례.md` SuSi-RAG(2611.30588) 뒤 `### 한국` 앞에 추가.
+
+- **한국 사례**: LG Uplus arXiv:2612.40121 그래프 DB 없는 GraphRAG 이중 인덱스 트리플렛 검색 (2026-12-24)
+- **글로벌 사례**: arXiv:2612.36676 GubRAG 화학 공정 산업 KG 통합 RAG (2026-12-22)
+- **중복 폐기**: 한화생명 M365 Copilot (RAG 미확인); LS증권 (2026-09 발표, 7일 범위 외)
+- **단언 톤다운**: 0건
+- **발굴 시도 → 최종 채택**: 6건 시도 → 2건 채택
+- `sources.md` 2개 출처 추가 (## 2026-12-26 섹션 신설)
+- `00-요약-트렌드.md` 섹션 1.3 짧게 갱신 (LG Uplus 이중 인덱스, "전용 그래프 인프라 장벽 낮추기" 흐름 강화)
+
 ## 2026-12-25 (일일 루프 #191)
 - **신규 사례 2건** (한국 1건 + 글로벌 1건; snippet-verified)
 

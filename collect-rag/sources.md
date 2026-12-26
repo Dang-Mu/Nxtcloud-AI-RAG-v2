@@ -1,5 +1,14 @@
 # 출처 목록
 
+## 2026-12-26 일일 누적 추가 출처 (2건, 루프 #192)
+
+### 한국 — 프로덕션아키텍처·GraphRAG·이중인덱스·트리플렛검색·그래프DB없이·LGUplus·고객지원KB·cs.IR (KR-2026-12-24-01, 2026-12-24)
+- [arXiv:2612.40121 — GraphRAG Without a Graph Database: Dual-Index Triplet Retrieval on a Standard Search Engine](https://arxiv.org/abs/2612.40121) · [arXiv HTML](https://arxiv.org/html/2612.40121) · [arXiv PDF](https://arxiv.org/pdf/2612.40121) · [bytez.com](https://bytez.com/docs/arxiv/2612.40121/paper) · [readsearch.ai](https://readsearch.ai/paper/arxiv/2612.40121v1) · [ArXivSignals](https://arxivsignals.io/papers/2612.40121) · [ArXivLens](https://arxivlens.com/paperview/details/graphrag-without-a-graph-database-dual-index-triplet-retrieval-on-a-standard-search-engine-40a93e223eaaabfe) · [AGI Hunt](https://agihunt.info/en/p/1a2abe7437fba9f8dcc98a0b664) — 2026-12-24 제출 · cs.IR · [graphrag][dual-index][triplet-retrieval][knowledge-graph][no-graph-db][bm25][dense-retrieval][reranker][hybrid-search][customer-support-kb][26044-documents][recall10+9.1pp][accuracy+4.6pp][0.3-0.9-latency][yeongji-noh][mintae-kim][youngsub-han][byoung-ki-jeon][sangyeob-lee][lg-uplus][korea] · Yeongji Noh, Mintae Kim, Youngsub Han, Byoung-Ki Jeon, Sangyeob Lee (LG Uplus, 한국). 그래프 DB 없이 표준 하이브리드 검색 엔진에서 (S,R,O) 트리플렛 별도 인덱스로 GraphRAG 효과 구현. 고객지원 한국어 KB 26,044문서. Recall@10 +9.1pp, 답변 정확도 +4.6pp(GPT-5.1). (snippet-verified: 8개 이상 독립 출처; 직접 URL 접근 불가)
+
+### 글로벌 — 산업별사례·제조·공정산업·화학·KG통합RAG·도메인KG·계층적하이브리드검색·GubRAG·GuBench·cs.IR (GL-2026-12-22-02, 2026-12-22)
+- [arXiv:2612.36676 — GubRAG: Graph-Unified Bridge for Retrieval-Augmented Generation in Process Industry Settings](https://arxiv.org/abs/2612.36676) · [arXiv HTML](https://arxiv.org/html/2612.36676) · [arXiv PDF](https://arxiv.org/pdf/2612.36676) · [ArXivSignals](https://arxivsignals.io/papers/2612.36676) · [readsearch.ai](https://readsearch.ai/paper/arxiv/2612.36676v1) · [globalresearchspace.com](https://globalresearchspace.com/arxiv/2612.36676) · [hypepaper.app](https://hypepaper.app/paper/2612.36676) · [ArXivLens](https://arxivlens.com/paperview/details/gubrag-graph-unified-bridge-for-retrieval-augmented-generation-in-process-industry-settings) · [arcxiv.org](https://arcxiv.org/abs/2612.36676) — 2026-12-22 제출 · cs.IR · [gubrag][graph-unified-bridge][knowledge-graph][domain-kg][process-industry][chemical-engineering][hierarchical-hybrid-search][gubench][91.7-accuracy][23.4pp-gain][zahra-bayramli][elvin-mammadov][ilhama-novruzova][kamila-aliyeva][mirakram-aghalarov] · Zahra Bayramli, Elvin Mammadov 외. 화학 공정 엔지니어링 도메인 KG를 검색 소스+의미 필터로 겸용하는 GubRAG. GuBench 91.7% 정확도, 계층적 하이브리드 검색 +23.4pp vs KG 단독(저자 보고). (snippet-verified: 9개 이상 독립 출처; 직접 URL 접근 불가)
+
+
 ## 2026-12-25 일일 누적 추가 출처 (2건, 루프 #191)
 
 ### 한국 — 프로덕션아키텍처·RAG운영자동화·로우코드·진단·개선가이던스·KPMG Korea·서울·cs.IR·cs.AI (KR-2026-12-08-02, 2026-12-08)
