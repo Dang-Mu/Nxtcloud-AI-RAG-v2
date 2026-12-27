@@ -1616,3 +1616,20 @@ towardsdatascience agentic RAG failure modes, tensoria.fr, promptql.io 종합:
   - 모든 베이스라인 대비 성능 우위 보고 (저자 자체 평가, 독립 재현 미확인)
   - 에이전틱 역할 분화(계층 구조)가 비구조적 산업 문서 QA에서 단일 RAG 대비 유효함을 실증
 - **출처**: [arXiv:2612.37492 — HAT-RAG](https://arxiv.org/abs/2612.37492) · [arcxiv.org](https://arcxiv.org/abs/2612.37492) · [ArXivSignals](https://arxivsignals.io/papers/2612.37492) · [GitHub — JyiHUO/arxiv_daily_recommendation_system](https://github.com/JyiHUO/arxiv_daily_recommendation_system/releases/tag/2612.37492) · [sinoxiv.napstic.cn](https://sinoxiv.napstic.cn/article/26649382) · [hypepaper.app](https://hypepaper.app/papers/91aaeed5) (cs.MA · snippet-verified: arxiv.org/abs/2612.37492 + arcxiv.org + arxivsignals.io + github.com/JyiHUO + sinoxiv.napstic.cn + hypepaper.app 6개 이상 독립 출처; 직접 URL 접근 불가)
+
+#### GL-2026-12-23-02 | arXiv:2612.39079 — RM³CHM: 인과적 하이퍼그래프 메모리 기반 자기진화 멀티모달·다국어 에이전틱 RAG (2026-12-23) [cs.IR]
+
+> **"Causal Hypergraph Memory for Self-Evolving Multimodal Multilingual Agentic RAG"**
+> arXiv:2612.39079 · cs.IR · 2026-12-23
+> Tendai Mukande, Blessed Ziyambe, Ruvimbo Maud Munetsi, Noel O'Connor
+
+- **회사/팀**: Tendai Mukande, Blessed Ziyambe, Ruvimbo Maud Munetsi, Noel O'Connor (소속 미확인)
+- **목적**: 저자원(low-resource) 언어를 포함한 멀티모달·다국어 환경에서 에이전틱 RAG의 자기진화(self-evolving) 능력을 갖춘 메모리 아키텍처 RM³CHM 제안.
+- **데이터 소스**: 멀티모달(텍스트+이미지)·다국어(저자원 언어 포함) 벤치마크 대상.
+- **스택**: RM³CHM — 인과적 하이퍼그래프 메모리(Causal Hypergraph Memory). Self-RAG, CRAG(Corrective RAG) 계열 대비 성능 향상 보고. GitHub: JyiHUO/RM3CHM.
+- **아키텍처 특이점**: 기존 에이전틱 RAG 메모리 구조(단순 벡터 저장 또는 선형 메모리)와 달리, **하이퍼그래프(hypergraph) 구조**로 멀티 엔티티 간 인과 관계를 표현. 이미지·텍스트 등 이기종(heterogeneous) 모달리티 정보를 하나의 통합 인과 그래프에 저장하고, 에이전트가 새 정보를 획득할 때 메모리 그래프를 자기진화적으로 갱신(self-evolving). 저자원 언어 환경에서도 인과 관계 추론이 가능하도록 설계. Self-RAG/CRAG 계열 대비 멀티모달·다국어 처리에서 추가 성능 달성.
+- **결과·교훈**:
+  - Self-RAG, CRAG 대비 성능 향상 보고 (저자 자체 평가, 독립 재현 미확인)
+  - 저자원 언어를 포함한 다국어 멀티모달 에이전틱 RAG에서 인과적 하이퍼그래프 메모리의 유효성 실증
+  - 에이전틱 RAG 메모리 설계에서 단순 벡터 메모리 대신 인과 관계 그래프 활용이 멀티모달·다국어 처리 품질 향상에 기여함을 시사.
+- **출처**: [arXiv:2612.39079 — Causal Hypergraph Memory for Self-Evolving Multimodal Multilingual Agentic RAG](https://arxiv.org/abs/2612.39079) · [arXiv PDF](https://arxiv.org/pdf/2612.39079) · [arXiv HTML](https://arxiv.org/html/2612.39079) · [arcxiv.org](https://arcxiv.org/abs/2612.39079) · [ArXivSignals](https://arxivsignals.io/papers/2612.39079) · [readsearch.ai](https://readsearch.ai/paper/arxiv/2612.39079) · [GitHub JyiHUO](https://github.com/JyiHUO) (2026-12-23 제출 · cs.IR · snippet-verified: 7개 이상 독립 출처; 직접 URL 접근 불가)
