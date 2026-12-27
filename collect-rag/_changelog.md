@@ -1,5 +1,27 @@
 # 업데이트 로그
 
+## 2026-12-27 (일일 루프 #193)
+- **신규 사례 3건** (한국 1건 + 글로벌 2건; snippet-verified)
+
+| ID | 제목 | 도메인 | 파일 |
+|----|------|--------|------|
+| GL-2026-12-22-03 | arXiv:2612.40789 — Rewriting the Attack Surface; Yixing Dai 외; 쿼리 재작성(Query2doc·HyDE·Iter-RetGen·RAG-Fusion)이 RAG 지식 추출 공격 최대 +6.5pp 증폭; 블랙박스 4도메인×5LLM; cs.CR/cs.IR | 보안·공격표면·쿼리재작성·지식추출공격·블랙박스·cs.CR | 02-프로덕션-아키텍처.md |
+| KR-2026-12-12-01 | arXiv:2612.19745 — DiPoison (SKKU); Joonhyung Park 외 (성균관대 보안연구실); RL 기반 분산 RAG 포이즈닝으로 유사도 기반 방어(RAGDefender) 우회; AAAI-27 채택; cs.CR | 보안·포이즈닝공격·분산공격·유사도기반방어우회·RL·AAAI-27·성균관대·한국·cs.CR | 02-프로덕션-아키텍처.md |
+| GL-2026-12-23-02 | arXiv:2612.39079 — RM³CHM; Tendai Mukande 외; 인과적 하이퍼그래프 메모리 기반 자기진화 멀티모달·다국어 에이전틱 RAG; Self-RAG·CRAG 대비 성능 향상; cs.IR | 에이전틱RAG·인과적하이퍼그래프·자기진화·멀티모달·다국어·저자원언어·cs.IR | 03-에이전트-툴유즈-MCP.md |
+
+- **검증 결과**: 3건 5점 자가검증 통과; snippet-verified
+  1. **GL-2026-12-22-03 (arXiv:2612.40789, 2026-12-22)**: Yixing Dai, Xinghai Wei, Ruixi Yu, Hecheng Cai. 쿼리 재작성(Query2doc·HyDE·Iter-RetGen·RAG-Fusion) 기법이 RAG 지식 추출 공격을 블랙박스 환경에서 최대 +6.5pp 증폭. 4개 지식 도메인 × 5개 LLM 테스트. 단언 없음. snippet-verified: arxiv.org/abs × 1 + arxiv.org/html × 1 + arxiv.org/pdf × 1 + arxivsignals.io + arcxiv.org + mindpattern.ai + readsearch.ai + globalresearchspace.com + arxivlens.com 9개 이상 독립 출처; 직접 URL 접근 불가. → `02-프로덕션-아키텍처.md` GRAM(GL-2026-12-23-01) 뒤, 공통 패턴 섹션 앞에 추가.
+  2. **KR-2026-12-12-01 (arXiv:2612.19745, 2026-12-12)**: Joonhyung Park, Yena Cho, Byungchan Choi, Hyoungshick Kim (성균관대 SKKU-SecLab). DiPoison — RL 정책으로 쿼리 관련성·임베딩 분산 공동 최적화. 군집 기반 RAGDefender 우회 실증. AAAI-27 채택. 소속: seclab.skku.edu 교차 확인. 단언 없음. snippet-verified: arxiv.org/abs × 2 + arxiv.org/html + arxiv.org/pdf + arcxiv.org + arxivlens.com 6개 이상 독립 출처; 직접 URL 접근 불가. 도메인 파일 중복 없음(2612.19745·DiPoison 미수록 확인). → `02-프로덕션-아키텍처.md` GL-2026-12-22-03 뒤에 추가.
+  3. **GL-2026-12-23-02 (arXiv:2612.39079, 2026-12-23)**: Tendai Mukande, Blessed Ziyambe, Ruvimbo Maud Munetsi, Noel O'Connor. RM³CHM — 인과적 하이퍼그래프 메모리로 멀티모달·다국어 에이전틱 RAG 자기진화. 저자원 언어 대상. Self-RAG·CRAG 대비 성능 향상(저자 보고). 단언 없음. snippet-verified: arxiv.org/pdf + arxiv.org/html + arcxiv.org + arxivsignals.io + readsearch.ai + github.com/JyiHUO 7개 이상 독립 출처; 직접 URL 접근 불가. 도메인 파일 중복 없음(2612.39079·RM³CHM 미수록 확인). → `03-에이전트-툴유즈-MCP.md` HAT-RAG(GL-2026-12-22-01) 뒤에 추가.
+
+- **한국 사례**: 성균관대 arXiv:2612.19745 DiPoison 분산 RAG 포이즈닝 (2026-12-12, AAAI-27)
+- **글로벌 사례**: arXiv:2612.40789 쿼리 재작성 RAG 지식 추출 증폭 (2026-12-22); arXiv:2612.39079 RM³CHM 인과적 하이퍼그래프 메모리 에이전틱 RAG (2026-12-23)
+- **중복 폐기**: 2612.19745 (arXiv:2612.19745 최초 소속 불명 → SKKU 확인 후 KR로 채택); 여기어때 Agentic RAG (7일 범위 외); 삼성 Agentic Search (7일 범위 외)
+- **단언 톤다운**: 0건
+- **발굴 시도 → 최종 채택**: 7건 시도 → 3건 채택
+- `sources.md` 3개 출처 추가 (## 2026-12-27 섹션 신설)
+- `00-요약-트렌드.md` 보안 섹션 갱신 (쿼리 재작성 공격 표면 + SKKU RAG 포이즈닝)
+
 ## 2026-12-26 (일일 루프 #192)
 - **신규 사례 2건** (한국 1건 + 글로벌 1건; snippet-verified)
 
