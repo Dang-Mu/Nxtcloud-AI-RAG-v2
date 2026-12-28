@@ -1,5 +1,13 @@
 # 출처 목록
 
+## 2026-12-28 일일 누적 추가 출처 (2건, 루프 #194)
+
+### 글로벌 — 프로덕션 보안·벡터인덱스·사이드채널·멀티테넌시·cs.CR (GL-2026-12-16-02, 2026-12-16)
+- [arXiv:2612.27538 — What Did You Retrieve? Recovering Query Routing from Shared RAG Vector Indices](https://arxiv.org/abs/2612.27538) · 2026-12-16 · cs.CR · 02-프로덕션-아키텍처 · Flush+Reload 타이밍 채널로 공유 벡터 인덱스의 RAG 쿼리 라우팅 복원 (snippet-verified)
+
+### 글로벌 — 법률·복잡도인식라우팅·증거최적화·cs.IR (GL-2026-12-15-02, 2026-12-15)
+- [arXiv:2612.14550 — ALEX: Adaptive Legal RAG via Complexity-Aware Routing and Coherence-Driven Evidence Optimization](https://arxiv.org/pdf/2612.14550) · 2026-12-15 · cs.IR · 04-산업별-사례(법률) · 쿼리 복잡도 3단계 분류·라우팅 + 일관성 기반 증거 최적화로 법률 RAG 성능 대폭 향상 (snippet-verified)
+
 ## 2026-12-27 일일 누적 추가 출처 (3건, 루프 #193)
 
 ### 글로벌 — 보안·공격표면·쿼리재작성·지식추출공격·블랙박스·cs.CR/cs.IR (GL-2026-12-22-03, 2026-12-22)

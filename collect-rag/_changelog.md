@@ -1,5 +1,16 @@
 # 업데이트 로그
 
+## 2026-12-28 (일일 루프 #194)
+- **신규 사례 2건** (한국 0건 + 글로벌 2건; 모두 snippet-verified)
+
+| ID | 제목 | 도메인 | 파일 |
+|----|------|--------|------|
+| GL-2026-12-16-02 | arXiv:2612.27538 — What Did You Retrieve? Recovering Query Routing from Shared RAG Vector Indices; Hongming Fei 외 6인; 공유 벡터 인덱스 Flush+Reload 사이드채널로 RAG 쿼리 라우팅 복원 (snippet-verified) | 02-프로덕션-아키텍처 | 02-프로덕션-아키텍처.md |
+| GL-2026-12-15-02 | arXiv:2612.14550 — ALEX: Adaptive Legal RAG via Complexity-Aware Routing and Coherence-Driven Evidence Optimization; Shiyuan Liu 외 4인; 법률 RAG의 쿼리 복잡도 인식 라우팅 + 일관성 기반 증거 최적화 (snippet-verified) | 04-산업별-사례 (법률) | 04-산업별-사례.md |
+
+- **검증 결과**: URL 200 OK 0/2건 (snippet-verified 2건); 단언 톤다운 0건; 중복 폐기 多건(크리스마스 연휴 기간 arXiv 기제출 논문 대부분 중복); 발굴 시도 → 최종 채택: ~8건 → 2건
+- **한국 사례**: 2026-12-21~28 기간 국내 RAG 1차 자료 블로그·발표 신규 건 미발견 (연휴 기간)
+
 ## 2026-12-27 (일일 루프 #193)
 - **신규 사례 3건** (한국 1건 + 글로벌 2건; snippet-verified)
 
