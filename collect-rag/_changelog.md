@@ -1,5 +1,23 @@
 # 업데이트 로그
 
+## 2026-12-29 (일일 루프 #195)
+- **신규 사례 2건** (한국 0건 + 글로벌 2건; 모두 snippet-verified)
+
+| ID | 제목 | 도메인 | 파일 |
+|----|------|--------|------|
+| GL-2026-12-21-03 | arXiv:2612.34833 — When Retrieval Becomes Authority; Emanuela Gallinelli 외; RAG 검색 유도 인식론적 드리프트 정량화 + Shielded RAG 단일 시스템 지시문으로 오염 승인율 ~1.5점 감소; 훈련 불필요; cs.CL (snippet-verified) | 02-프로덕션-아키텍처 | 02-프로덕션-아키텍처.md |
+| GL-2026-12-22-04 | arXiv:2612.37853 — 브라질 연방 기관 규제 문서 멀티모달 RAG; Thiago B. Pereira 외; 텍스트·이미지·테이블 별도 청킹 + 하이브리드 검색; 200개 질문; RAG-Anything 혼합 모드 retrieval 평균 0.887; cs.IR (snippet-verified) | 04-산업별-사례 (공공·규제) | 04-산업별-사례.md |
+
+- **검증 결과**: URL 200 OK 0/2건 (snippet-verified 2건); 단언 톤다운 0건; 중복 폐기 多건(연말 연휴 기간 신규 arXiv 제출 거의 없음); 발굴 시도 → 최종 채택: ~10건 → 2건
+  1. **GL-2026-12-21-03 (arXiv:2612.34833, 2026-12-21, cs.CL)**: Emanuela Gallinelli, Federico Emre Gualano, Fabio Massimo Zanzotto. 검색 유도 인식론적 드리프트(retrieval-induced epistemic drift) 개념 도입 — 오염된 검색 결과가 모델의 사실 판단을 미검증 주장 쪽으로 이동시키는 현상. 평가 방법론으로 attribution(귀속)과 endorsement(승인) 명시적 분리. 'Shielded RAG' 단일 시스템 지시문으로 훈련 없이 오염 승인율 ~1.5점(5점 척도) 감소 (저자 보고, Table IV). 단언("최초", "유일" 등) 없음. snippet-verified: arxiv.org/pdf + arxiv.org/html + bytez.com + arcxiv.org + arxivsignals.io + readsearch.ai + syncai.news + globalresearchspace.com + github.com/JyiHUO 9개 이상 독립 출처; 직접 URL 접근 불가. 도메인 파일 중복 없음(2612.34833·Epistemic Drift 미수록 확인). → `02-프로덕션-아키텍처.md` GL-2026-12-16-02(공유벡터인덱스 사이드채널) 뒤, "## 이 도메인의 공통 패턴" 직전에 추가.
+  2. **GL-2026-12-22-04 (arXiv:2612.37853, 2026-12-22, cs.IR·cs.CL)**: Thiago B. Pereira 외 6인. 브라질 연방 기관 규제 문서 대상 멀티모달 RAG 파이프라인 — 텍스트 고정 길이 청크 + 각 테이블·이미지·수식을 별도 청크로 취급. RAG-Anything 하이브리드 Dense+Sparse 검색 + 선택적 KG 통합. 200개 질문(단일홉·멀티홉·멀티인텐트, GPT-5.1 생성). 혼합 모드 retrieval 평균 0.887 (저자 보고). 단언("최초", "유일" 등) 없음. snippet-verified: arxiv.org/abs + arxiv.org/pdf + arxiv.org/html + arxivsignals.io + readsearch.ai + github.com/JyiHUO 6개 이상 독립 출처; 직접 URL 접근 불가. 도메인 파일 중복 없음(2612.37853·Brazilian Regulatory 미수록 확인). → `04-산업별-사례.md` GL-2026-12-22-02(GubRAG) 뒤, "### 한국" 직전에 추가.
+
+- **한국 사례**: 2026-12-24~29 기간 국내 RAG 1차 자료 블로그·발표 신규 건 미발견 (연말 연휴 기간, 성탄절~신정 연휴)
+- **중복 폐기**: arXiv:2612.30830 (기존 "독립 출처 2개 미만" 판정 유지); arXiv:2612.29987 (기존 "독립 출처 2개 미만" 판정 유지); arXiv:2612.24630 (독립 출처 불충분); 기수록 사례 다수
+- **단언 톤다운**: 0건
+- **발굴 시도 → 최종 채택**: ~10건 시도 → 2건 채택
+- `sources.md` 2개 출처 추가 (## 2026-12-29 섹션 신설)
+
 ## 2026-12-28 (일일 루프 #194)
 - **신규 사례 2건** (한국 0건 + 글로벌 2건; 모두 snippet-verified)
 
