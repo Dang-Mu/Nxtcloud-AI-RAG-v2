@@ -1,5 +1,23 @@
 # 업데이트 로그
 
+## 2026-12-30 (일일 루프 #196)
+- **신규 사례 2건** (한국 0건 + 글로벌 2건; 모두 snippet-verified)
+
+| ID | 제목 | 도메인 | 파일 |
+|----|------|--------|------|
+| GL-2026-12-23-03 | arXiv:2612.38516 — BayesianRAG; Tingkai Mu 외; 커뮤니티 그라운딩 믿음 전파 적응형 멀티홉 RAG; EPI 기준 검색 노드 선택; 4개 멀티홉 QA 벤치마크 개선; cs.CL (snippet-verified) | 02-프로덕션-아키텍처 | 02-프로덕션-아키텍처.md |
+| GL-2026-12-23-04 | arXiv:2612.39410 — E-LongRAG; Pranav Vinodh; 22M MiniLM 크로스인코더 사후-검색 필터링; 프롬프트 70% 단축·지연 1.8× 감소·F1 25→34%; HotpotQA 200문; cs.CL (snippet-verified) | 02-프로덕션-아키텍처 | 02-프로덕션-아키텍처.md |
+
+- **검증 결과**: URL 200 OK 0/2건 (snippet-verified 2건); 단언 톤다운 0건; 중복 폐기 多건(연말연휴 기간 신규 제출 거의 없음); 발굴 시도 → 최종 채택: ~8건 → 2건
+  1. **GL-2026-12-23-03 (arXiv:2612.38516, 2026-12-23, cs.CL)**: Tingkai Mu, Lesen Zhao, Jun Xu. BayesianRAG — 멀티홉 RAG를 쿼리 트리 위의 적응형 답변 가능성 추정으로 정식화. 그래프 커뮤니티 기반 쿼리 분해 + 믿음 전파(belief propagation) + EPI(Expected Posterior Improvement) 기준 검색 노드 선택. 4개 멀티홉 QA 벤치마크에서 강력 베이스라인 대비 답변 품질·증거 Recall 개선(저자 보고; 수치 세부 원문 확인 필요). 단언("최초", "유일" 등) 없음. snippet-verified: arxiv.org/abs + arxiv.org/html + arxiv.org/pdf + arcxiv.org + arxivsignals.io + readsearch.ai + syncai.news 7개 이상 독립 출처; 직접 URL 접근 불가. 도메인 파일 중복 없음(2612.38516·BayesianRAG 미수록 확인). → `02-프로덕션-아키텍처.md` GL-2026-12-21-03(Shielded RAG) 뒤, "## 이 도메인의 공통 패턴" 직전에 추가.
+  2. **GL-2026-12-23-04 (arXiv:2612.39410, 2026-12-23, cs.CL)**: Pranav Vinodh (단일 저자). E-LongRAG — LongRAG 계열 대형 청크 검색 + 22M-파라미터 MiniLM 크로스인코더 단락-수준 사후-검색 필터링. 쿼리-적응형 점수 임계값 τ(q) + 코사인 중복 제거 + 선택적 50% RRF 사전 필터. HotpotQA 200문 Qwen2.5-1.5B 기준: 프롬프트 길이 70% 단축, GPU 지연 1.8× 감소, EM 46.0% 유지, F1 25.0→34.0%, 컨텍스트 정밀도 20.4→60.7%, 필터 오버헤드 48.3ms. 단언("최초", "유일" 등) 없음. snippet-verified: arxiv.org/abs + arxiv.org/html + arxiv.org/pdf + arcxiv.org + sinoxiv.napstic.cn 5개 이상 독립 출처; 직접 URL 접근 불가. 도메인 파일 중복 없음(2612.39410·E-LongRAG 미수록 확인). → `02-프로덕션-아키텍처.md` GL-2026-12-23-03(BayesianRAG) 뒤에 추가.
+
+- **한국 사례**: 2026-12-24~30 기간 국내 RAG 1차 자료 블로그·발표 신규 건 미발견 (연말연휴 기간, 성탄절~신정 연휴 지속)
+- **중복 폐기**: arXiv:2612.28510 (QMMR, 2026-12-17 제출 — 7일 범위 외); arXiv:2612.28091 (Faithful or Silent, 제출일 불일치 — 범위 외 판정 보류); 기수록 사례 다수
+- **단언 톤다운**: 0건
+- **발굴 시도 → 최종 채택**: ~8건 시도 → 2건 채택
+- `sources.md` 2개 출처 추가 (## 2026-12-30 섹션 신설)
+
 ## 2026-12-29 (일일 루프 #195)
 - **신규 사례 2건** (한국 0건 + 글로벌 2건; 모두 snippet-verified)
 
