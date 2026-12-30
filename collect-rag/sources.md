@@ -1866,3 +1866,10 @@
 
 ### 글로벌 — 금융
 - [arXiv:2608.12335 — HC-RAG: Evidence-Centric Retrieval-Augmented Generation over Heterogeneous Financial Filings](https://arxiv.org/abs/2608.12335) — 2026-08 · [industry:금융] [architecture] [graph] [heterogeneous] [evidence-centric] · Siyuan Chen, Huaye Tan, You Li, Jiajun Liang (cs.CL · cs.MM). 금융 연간 보고서 특화 계층적 교차-모달 RAG. 유형화 금융 증거 그래프(문서·섹션·텍스트·표 단위·메타데이터 노드) + 문서-섹션-단위 경로 증거 검색 + 공유 검색 공간 텍스트-표 정렬. (snippet-verified: arXiv abs + arXiv html 2개 독립 출처)
+
+
+## 2026-12-30 일일 누적 추가 출처 (2건, 루프 #196)
+
+### 글로벌 — 아키텍처 (멀티홉 RAG · 장문 RAG 최적화)
+- [arXiv:2612.38516 — BayesianRAG: Community-Grounded Belief Propagation for Adaptive Multi-Hop Retrieval-Augmented Generation](https://arxiv.org/abs/2612.38516) — 2026-12-23 제출 · cs.CL · [architecture][multi-hop][belief-propagation][community-grounding][query-tree][expected-posterior-improvement][adaptive-retrieval][tingkai-mu][lesen-zhao][jun-xu] · Tingkai Mu, Lesen Zhao, Jun Xu. 멀티홉 RAG를 쿼리 트리 위 적응형 답변 가능성 추정으로 정식화. 그래프 커뮤니티 기반 쿼리 분해 + 믿음 전파 + EPI 기준 검색 노드 선택. 4개 멀티홉 QA 벤치마크 개선(저자 보고). (snippet-verified: arxiv.org/abs + arxiv.org/html + arxiv.org/pdf + arcxiv.org + arxivsignals.io + readsearch.ai + syncai.news 7개 이상 독립 출처)
+- [arXiv:2612.39410 — E-LongRAG: Adaptive Post-Retrieval Filtering for Efficient Long-Context Retrieval-Augmented Generation](https://arxiv.org/abs/2612.39410v1) — 2026-12-23 제출 · cs.CL · [architecture][long-context][post-retrieval-filtering][cross-encoder][minilm][query-adaptive-threshold][cosine-deduplication][rrf][hotpotqa][pranav-vinodh] · Pranav Vinodh. LongRAG + 22M MiniLM 크로스인코더 단락-수준 사후-검색 필터. HotpotQA 200문: 프롬프트 70% 단축·지연 1.8×·F1 25→34%·컨텍스트 정밀도 20.4→60.7%. (snippet-verified: arxiv.org/abs + arxiv.org/html + arxiv.org/pdf + arcxiv.org + sinoxiv.napstic.cn 5개 이상 독립 출처)
