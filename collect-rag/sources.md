@@ -1868,6 +1868,11 @@
 - [arXiv:2608.12335 — HC-RAG: Evidence-Centric Retrieval-Augmented Generation over Heterogeneous Financial Filings](https://arxiv.org/abs/2608.12335) — 2026-08 · [industry:금융] [architecture] [graph] [heterogeneous] [evidence-centric] · Siyuan Chen, Huaye Tan, You Li, Jiajun Liang (cs.CL · cs.MM). 금융 연간 보고서 특화 계층적 교차-모달 RAG. 유형화 금융 증거 그래프(문서·섹션·텍스트·표 단위·메타데이터 노드) + 문서-섹션-단위 경로 증거 검색 + 공유 검색 공간 텍스트-표 정렬. (snippet-verified: arXiv abs + arXiv html 2개 독립 출처)
 
 
+## 2026-12-31 일일 누적 추가 출처 (2건, 루프 #197)
+
+- [ReTempo: Deadline-Aware RAG Serving with Shared Retrieval over Evolving Knowledge Bases](https://arxiv.org/abs/2612.47942) — 2026-12-30 · 02-프로덕션-아키텍처 · 진화하는 지식베이스에서 RAG 서빙 시 동시 쿼리 검색 공유 + 마감 기한 인식 스케줄러로 LangChain 대비 최대 16.66× 가속 (snippet-verified)
+- [xSleep-RAG: Retrieval-Augmented Generation for Explainable Sleep Foundation Models](https://arxiv.org/abs/2612.47513) — 2026-12-30 · 04-산업별-사례(의료) · PSG 기반 수면 파운데이션 모델 질환 점수를 PubMed RAG로 설명 — Recall 79.40%·F1 68.94% (snippet-verified)
+
 ## 2026-12-30 일일 누적 추가 출처 (2건, 루프 #196)
 
 ### 글로벌 — 아키텍처 (멀티홉 RAG · 장문 RAG 최적화)
