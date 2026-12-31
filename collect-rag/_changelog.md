@@ -1,5 +1,23 @@
 # 업데이트 로그
 
+## 2026-12-31 (일일 루프 #197)
+- **신규 사례 2건** (한국 0건 + 글로벌 2건; 모두 snippet-verified)
+
+| ID | 제목 | 도메인 | 파일 |
+|----|------|--------|------|
+| GL-2026-12-30-01 | arXiv:2612.47942 — ReTempo; Xijiang Shen 외; 마감 기한 인식 RAG 서빙 + 공유 검색, LangChain 대비 최대 16.66×·평균 1.76× 가속, on-time 비율 39.9%→56.1%; cs.DC (snippet-verified) | 02-프로덕션-아키텍처 | 02-프로덕션-아키텍처.md |
+| GL-2026-12-30-02 | arXiv:2612.47513 — xSleep-RAG; Young-Seok Kweon, Gi-Hwan Shin; 수면 파운데이션 모델 질환 점수 → PubMed RAG 설명; 인용 Recall 79.40%·Precision 60.92%·F1 68.94%; BCI 2027; cs.CL (snippet-verified) | 04-산업별-사례 (의료) | 04-산업별-사례.md |
+
+- **검증 결과**: URL 200 OK 0/2건 (snippet-verified 2건); 단언 톤다운 0건; 중복 폐기 多건(크리스마스~신정 연휴 기간 arXiv 주요 신규 제출 거의 없음); 발굴 시도 → 최종 채택: ~10건 → 2건
+  1. **GL-2026-12-30-01 (arXiv:2612.47942, 2026-12-30, cs.DC)**: Xijiang Shen, Aoli Zhu, Yanbo Tan, Xiyuan Hu, Huailiang Tan. ReTempo — 진화하는 지식베이스 위 RAG 서빙에서 동시 쿼리의 검색 결과를 공유(Shared Retrieval)하고, 각 답변 마감 기한에서 검색·전달·생성 시간을 역산해 트리거 타이밍을 결정하는 마감 인식 스케줄러(ReTempo-EDF, ReTempo-LSF). 1,000만 벡터 인덱스 환경에서 LangChain 대비 최대 16.66×, 동일 공유 검색 LangChain 대비 평균 1.76× 가속. 제시간 답변 비율 39.9%→56.1% 향상(저자 보고). 단언 없음. snippet-verified: arxiv.org/abs + arxiv.org/html + arxiv.org/pdf + arcxiv.org + DailyArXiv issue #435 5개 이상 독립 출처; 직접 URL 접근 불가. 도메인 파일 중복 없음(2612.47942·ReTempo 미수록 확인). →  GL-2026-12-23-04(E-LongRAG) 뒤, "## 이 도메인의 공통 패턴" 직전에 추가.
+  2. **GL-2026-12-30-02 (arXiv:2612.47513, 2026-12-30, cs.CL)**: Young-Seok Kweon, Gi-Hwan Shin. xSleep-RAG — PSG 데이터 학습 수면 파운데이션 모델(SleepFM)이 출력하는 질환 위험 점수를 쿼리로 변환해 PubMed 임상 문헌에서 근거를 검색, LLM으로 설명 생성. 모델 재훈련 불필요. top-5 문헌 기준 인용 Recall 79.40%·Precision 60.92%·F1 68.94%(저자 보고). BCI 2027 채택(단일 출처, unverified). 단언 없음. snippet-verified: arxiv.org/abs + arxiv.org/pdf + arcxiv.org + syncai.news + hypepaper.app 5개 이상 독립 출처; 직접 URL 접근 불가. 도메인 파일 중복 없음(2612.47513·xSleep-RAG 미수록 확인). →  GL-2026-11-28-02(의료 RAG 역설) 뒤에 추가.
+
+- **한국 사례**: 2026-12-24~31 기간 국내 RAG 1차 자료 블로그·발표 신규 건 미발견 (성탄절~신정 연휴 기간 — 국내 테크 블로그 주요 발행사 모두 연휴). 이전 루프에서 반복 폐기된 NAVER D2 Haema 블로그(독립 출처 1개 미달) 동일 판정 유지. xSleep-RAG 저자(Young-Seok Kweon, Gi-Hwan Shin)는 한국계 추정이나 소속 명시 미확인 → GL 분류.
+- **중복 폐기**: arXiv:2612.30830 (기존 "독립 출처 2개 미만" 판정 유지); arXiv:2612.24630 (기존 "독립 출처 불충분" 판정 유지); Nature s41598-026-77694-0 (독립 출처 1개 미달); 기수록 사례 다수
+- **단언 톤다운**: 0건
+- **발굴 시도 → 최종 채택**: ~10건 시도 → 2건 채택
+- `sources.md` 2개 출처 추가 (## 2026-12-31 섹션 신설)
+
 ## 2026-12-30 (일일 루프 #196)
 - **신규 사례 2건** (한국 0건 + 글로벌 2건; 모두 snippet-verified)
 
