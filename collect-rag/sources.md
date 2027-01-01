@@ -1,5 +1,14 @@
 # 출처 목록
 
+## 2027-01-01 일일 누적 추가 출처 (2건, 루프 #198)
+
+### 글로벌 — 프로덕션아키텍처·보안·멀티언어RAG·언어할당포이즈닝·RAMPART·경계인식리랭킹·cs.CR (GL-2026-12-28-01, 2026-12-28)
+- [arXiv:2612.44789 — Language as an Attack Surface: Defending Multilingual RAG Against Language-Allocation Poisoning](https://arxiv.org/html/2612.44789) · [AlphaXiv (ZH)](https://www.alphaxiv.org/zh/abs/2612.44789) · [DailyArXiv Issue #434](https://github.com/Ep11phany/DailyArXiv/issues/434) · [DailyArXiv Issue #436](https://github.com/Ep11phany/DailyArXiv/issues/436) — 2026-12-28 제출 · cs.CR · [language-allocation-poisoning][multilingual-rag][rampart][boundary-aware-reranking][poisoning-defense][27.5pp-attack-increase][6-rerankers][query-language-match][language-attack-surface] · (저자 미확인). 멀티언어 RAG에서 포이즈닝 문서를 쿼리 언어와 일치시키면 6종 리랭커 모두에서 공격 성공률 최대 +27.5pp 증가. RAMPART 방어 프레임워크 제안. (snippet-verified: arxiv.org/html + alphaxiv.org/zh + DailyArXiv #434 + #436 4개 이상 독립 출처; 직접 URL 접근 불가)
+
+### 글로벌 — 프로덕션아키텍처·보안·프라이버시·멤버십추론·RAG코퍼스·목표사실복원·FaMIR·블랙박스·cs.CR (GL-2026-12-31-01, 2026-12-31)
+- [arXiv:2612.50902 — RAGossip: Inferring Document Membership in RAG through Target Fact Recovery](https://arxiv.org/abs/2612.50902) · [arXiv PDF](https://arxiv.org/pdf/2612.50902) · [arXiv HTML](https://arxiv.org/html/2612.50902) · [SyncAI.news](https://syncai.news/article/ragossip-inferring-document-membership-in-rag-through-target-fact-recovery-825cf7) · [ArXivLens](https://arxivlens.com/paperview/details/ragossip-inferring-document-membership-in-rag-through-target-fact-recovery-d15440b05977585d) · [DailyArXiv Issue #436](https://github.com/Ep11phany/DailyArXiv/issues/436) — 2026-12-31 제출 · cs.CR · [ragossip][membership-inference][rag-privacy][target-fact-recovery][famir-benchmark][black-box][2-queries][roc-auc-0.9801][2304-documents][3-corpora][zixuan-zhang][jinxin-zuo][yueming-lu][fenghua-li][corpus-privacy][document-membership] · Zixuan Zhang, Jinxin Zuo, Yueming Lu, Fenghua Li. RAG 코퍼스 내 특정 문서 포함 여부를 블랙박스 2-쿼리로 추론하는 멤버십 추론 공격 RAGossip. 매크로 ROC-AUC 0.9801. FaMIR 벤치마크 도입. (snippet-verified: arxiv.org/abs + arxiv.org/pdf + arxiv.org/html + syncai.news + arxivlens.com + DailyArXiv #436 6개 이상 독립 출처; 직접 URL 접근 불가)
+
+
 ## 2026-12-29 일일 누적 추가 출처 (2건, 루프 #195)
 
 ### 글로벌 — 프로덕션아키텍처·인식론적드리프트·검색권위·Shielded RAG·attribution-endorsement·훈련불필요·cs.CL (GL-2026-12-21-03, 2026-12-21)

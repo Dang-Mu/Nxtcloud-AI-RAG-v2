@@ -1,5 +1,24 @@
 # 업데이트 로그
 
+## 2027-01-01 (일일 루프 #198)
+- **신규 사례 2건** (한국 0건 + 글로벌 2건; 모두 snippet-verified)
+
+| ID | 제목 | 도메인 | 파일 |
+|----|------|--------|------|
+| GL-2026-12-28-01 | arXiv:2612.44789 — Language as an Attack Surface; 멀티언어 RAG 언어-할당 포이즈닝 공격 +27.5pp + RAMPART 방어; cs.CR (snippet-verified) | 02-프로덕션-아키텍처 | 02-프로덕션-아키텍처.md |
+| GL-2026-12-31-01 | arXiv:2612.50902 — RAGossip; Zixuan Zhang 외; 목표 사실 복원으로 RAG 코퍼스 멤버십 추론; ROC-AUC 0.9801, 2쿼리/문서; FaMIR 벤치마크; cs.CR (snippet-verified) | 02-프로덕션-아키텍처 | 02-프로덕션-아키텍처.md |
+
+- **검증 결과**: URL 200 OK 0/2건 (snippet-verified 2건); 단언 톤다운 0건; 중복 폐기 多건(신정 연휴 기간 및 기수록 다수); 발굴 시도 → 최종 채택: ~12건 → 2건
+  1. **GL-2026-12-28-01 (arXiv:2612.44789, 2026-12-28, cs.CR)**: (저자 미확인). Language as an Attack Surface — 멀티언어 RAG에서 포이즈닝 문서를 쿼리 언어와 일치시키는 언어-할당 포이즈닝 공격이 6종 리랭커 모두에서 공격 성공률 최대 +27.5pp 증가시킴을 체계적으로 측정. RAMPART(Boundary-Aware Multilingual Reranking) 방어 프레임워크 제안. 단언 없음. snippet-verified: arxiv.org/html + alphaxiv.org/zh + DailyArXiv #434 + #436 4개 이상 독립 출처; 직접 URL 접근 불가. 도메인 파일 중복 없음(2612.44789·RAMPART 미수록 확인). → GL-2026-12-30-01(ReTempo) 뒤에 추가.
+  2. **GL-2026-12-31-01 (arXiv:2612.50902, 2026-12-31, cs.CR)**: Zixuan Zhang, Jinxin Zuo, Yueming Lu, Fenghua Li. RAGossip — RAG 코퍼스 내 특정 문서 포함 여부를 블랙박스 2-쿼리로 추론하는 멤버십 추론 공격. 완전한 답변이 포함해야 할 사실들을 쿼리 전 선고정(Pre-fixed Target Facts)하고 응답의 사실 복원 정도로 멤버십 점수 산출. 2,304 문서 × 3 코퍼스, FaMIR 벤치마크 도입. 매크로 ROC-AUC 0.9801(문서당 2쿼리, 저자 보고). 단언 없음. snippet-verified: arxiv.org/abs + arxiv.org/pdf + arxiv.org/html + syncai.news + arxivlens.com + DailyArXiv #436 6개 이상 독립 출처; 직접 URL 접근 불가. 도메인 파일 중복 없음(2612.50902·RAGossip 미수록 확인). → GL-2026-12-28-01 뒤에 추가.
+
+- **한국 사례**: 2026-12-25~2027-01-01 기간 국내 RAG 1차 자료 블로그·발표 신규 건 미발견 (성탄절~신정 연휴 지속 — 국내 주요 테크 블로그 발행사 연휴).
+- **중복 폐기**: arXiv:2612.47942 (ReTempo, 기수록); arXiv:2612.47513 (xSleep-RAG, 기수록); arXiv:2612.38516 (BayesianRAG, 기수록); arXiv:2612.39410 (E-LongRAG, 기수록); arXiv:2610.25096 (RetailRAG, 기수록); arXiv:2611.35619 (MARO, 기수록); 기타 기수록 사례 다수
+- **단언 톤다운**: 0건
+- **발굴 시도 → 최종 채택**: ~12건 시도 → 2건 채택
+- sources.md 2개 출처 추가 (## 2027-01-01 섹션 신설)
+
+
 ## 2026-12-31 (일일 루프 #197)
 - **신규 사례 2건** (한국 0건 + 글로벌 2건; 모두 snippet-verified)
 
